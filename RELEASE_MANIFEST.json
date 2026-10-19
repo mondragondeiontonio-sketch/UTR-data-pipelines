@@ -1,8 +1,8 @@
 {
   "authority": "PUBLIC_RELEASE_MANIFEST.json",
-  "version": "NON_COM_R2_20261018",
-  "scope": "85 declared-source task handles and6 Rabani supplementary views; non-CoM only",
+  "version": "NON_COM_R3_SAMPLE_MERGED_20261019",
+  "scope": "81 non-CoM tasks plus6 supplementary Rabani views; Sample4 full libraries",
   "git_publication": "TARGET_NOT_SPECIFIED; NOT_RUN",
   "scientific_promotion": false,
-  "documentation_revision": "DATASET_CATALOG_20261019"
+  "documentation_revision": "R3_SAMPLE_MERGE_20261019"
 }

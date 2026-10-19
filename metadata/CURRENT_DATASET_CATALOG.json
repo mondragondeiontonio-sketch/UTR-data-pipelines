@@ -1,0 +1,12 @@
+{
+  "version": "SAMPLE_VARYING_MERGED_SUBSET_STRATIFIED_IID_20261019",
+  "families": 14,
+  "existing_task_handles": 81,
+  "supplementary_views": 6,
+  "total_task_versions": 87,
+  "catalog_json": "metadata/dataset_catalog_87.json",
+  "catalog_csv": "metadata/dataset_catalog_87.csv",
+  "task_index": "metadata/current81_integrated_index_R3.json",
+  "supersedes_catalog": "metadata/dataset_catalog_91.json",
+  "reason": "Five varying-length subset tasks merged into one full-library task; historical files retained"
+}

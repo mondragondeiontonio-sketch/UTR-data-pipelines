@@ -1,16 +1,14 @@
 {
-  "version": "NON_COM_R2_DATASET_CATALOG_20261019",
+  "version": "NON_COM_R3_SAMPLE_MERGED_20261019",
   "counts": {
     "families": 14,
-    "current_task_handles": 85,
-    "declared_source_layer_replay_pass": 85,
-    "public_source_verified_counterparts": 68,
-    "bundled_source_only": 17,
-    "extra_Rabani_Aplus_AM_versions": 2,
-    "extra_Rabani_median_beta_versions": 4,
-    "CoM_excluded": 21,
-    "old_versions_exactly_matched": 69,
-    "new_changed_versions": 16
+    "current_task_handles": 81,
+    "supplementary_Rabani_views": 6,
+    "task_versions": 87,
+    "sample_full_libraries": 4,
+    "existing_public_source_counterparts": 68,
+    "existing_bundled_only": 13,
+    "CoM_excluded": 21
   },
   "files": [
     {
@@ -50,28 +48,28 @@
     },
     {
       "path": "README.md",
-      "bytes": 26494,
-      "sha256": "77a55df5ccba76f94c3eef2f464015718347228a959db0fff4b0c54c545b2771"
+      "bytes": 16017,
+      "sha256": "45ac627adc4cd0aca17ee8224900cedf96be652f634790b323c5c84748883395"
     },
     {
       "path": "README_ZH.md",
-      "bytes": 5423,
-      "sha256": "2d6dcaa92a8fe0400248ba99decf92f12ef4aa53da4fcb0e70a28c25d71d25d4"
+      "bytes": 3661,
+      "sha256": "b08a05ac23c72780ba78b5b98794feeb6cb14372a5dd709c8d214a6c25cc7bb5"
     },
     {
       "path": "RELEASE_MANIFEST.json",
-      "bytes": 321,
-      "sha256": "5aaf40506e388ac16693e1565578fbba0620ad750344ed1898947be46b180e31"
+      "bytes": 331,
+      "sha256": "0ee24b33b5637b25f5db9337f5098868cc5e02d5cfd7a7cdcc0b59b6fa111c4d"
     },
     {
       "path": "RELEASE_STATUS.md",
-      "bytes": 1559,
-      "sha256": "0e916f020a6f38eb804d7d1e9e04a8e14627cf9be90dc4e83a5e9c684e33ea27"
+      "bytes": 2585,
+      "sha256": "a2f856d7b8ce11d1943b4f4c98d19fa800414304c3548c60c4597c13cd55cc25"
     },
     {
       "path": "SECURITY_SCAN.json",
-      "bytes": 745,
-      "sha256": "f8614fc14617dfca3ac6dca90a639c22396148b583e77d19e15d2496d749539a"
+      "bytes": 830,
+      "sha256": "f13f089d7bf35a3600e73f34008003506eaf5a0ecd60531935e77bfebdce193a"
     },
     {
       "path": "current/castillo/README.md",
@@ -165,13 +163,13 @@
     },
     {
       "path": "current/sample/README.md",
-      "bytes": 957,
-      "sha256": "a4866c2b7bd74e7f4b4ef3e74d53c84f236bf9387f3a935f0172b5e291e58723"
+      "bytes": 1081,
+      "sha256": "8f54e33f829b3e229df7c9c77290bff7d7f031489edb49c7ae806f8bcab1fcdc"
     },
     {
       "path": "current/sample/run.sh",
-      "bytes": 426,
-      "sha256": "9706e58106f966be37d96ba461d01c8902dd6f9bf85b3ae906eb8e350643072d"
+      "bytes": 549,
+      "sha256": "bd5e89ca58a514e935f9ac5d042370b97c10454ad8078e73f7e53c5177580e43"
     },
     {
       "path": "current/su/README.md",
@@ -225,8 +223,8 @@
     },
     {
       "path": "docs/DATASET_QC_REPRODUCIBILITY.md",
-      "bytes": 17093,
-      "sha256": "021c1b3bb56982cf363214bfdd3181e242d6d7d068c3dfe11f2a5317d23be080"
+      "bytes": 18419,
+      "sha256": "866674c9d490d1b4ec356d3ca048d7b3a89ba10543a029a1b3021cf11f75d0ba"
     },
     {
       "path": "docs/PHASE12_REVIEW.md",
@@ -307,6 +305,11 @@
       "path": "docs/history/R1_20261018_RELEASE_STATUS.md",
       "bytes": 859,
       "sha256": "7f3261dbdf65bb80739f8da1735cd66f826bc6c8e52ed08a472cadcbacd0b6b4"
+    },
+    {
+      "path": "docs/history/dataset_registry_85_before_sample_merge_20261019.csv",
+      "bytes": 20067,
+      "sha256": "67f3ac867ee0722792bb8d3f57558a8557f0c291871f8fffe84094333597a3ac"
     },
     {
       "path": "docs/reproducibility.md",
@@ -1185,8 +1188,8 @@
     },
     {
       "path": "integrations/profiles.json",
-      "bytes": 15659,
-      "sha256": "cd26ceedd11208e4b8b6b042e995fd783d1e172d50cef1a472cc76063f56b3f7"
+      "bytes": 18761,
+      "sha256": "6cf046b3962db2b3dab257d2ac07a8990d501a6eab4b7a06737cea0829473fbc"
     },
     {
       "path": "integrations/rabani_native_median/gse106677_decay_pipeline.py",
@@ -1252,6 +1255,26 @@
       "path": "integrations/sample_local/run.sh",
       "bytes": 210,
       "sha256": "5df5cf6d068adcff859d52a634085b3a41215e400a4eeb03bab9e07fa9ebbc16"
+    },
+    {
+      "path": "integrations/sample_varying_merged/README.md",
+      "bytes": 1040,
+      "sha256": "7d3d554cee438ca7fb676841f0fd7b0c31bfaffe2da583a3d728b3365ca667ee"
+    },
+    {
+      "path": "integrations/sample_varying_merged/config.json",
+      "bytes": 1982,
+      "sha256": "952b407b9510c1941747ac67fd102b2f01dce1345c1c8bbf4c4f8f964e783c2d"
+    },
+    {
+      "path": "integrations/sample_varying_merged/run.py",
+      "bytes": 8385,
+      "sha256": "58f206c1a46875972d3e20089f93c02c2a78df8c10b5169cbd9d11caa9c078fb"
+    },
+    {
+      "path": "integrations/sample_varying_merged/run.sh",
+      "bytes": 181,
+      "sha256": "e489695544831d8c7e8ad9a4109e726dbbc369adb2955620fbfef95d5e35b6ac"
     },
     {
       "path": "integrations/su_annotated/run.sh",
@@ -1384,14 +1407,19 @@
       "sha256": "62635aedecfb27ca8c8e5cbc7fe4d1c2a53edad105badfe522dbdfe18d782ce0"
     },
     {
+      "path": "metadata/CURRENT_DATASET_CATALOG.json",
+      "bytes": 516,
+      "sha256": "b8b659c15d2b7853615c3e45832c55e117cf8eade729479fc9c5d95e127f3291"
+    },
+    {
       "path": "metadata/additional_source_index.json",
       "bytes": 8522,
       "sha256": "40092920ed3e295a6a8e73b79aae9e67a2608812a65508a6a4142c47208d87fa"
     },
     {
       "path": "metadata/allowed_metadata_schemas.json",
-      "bytes": 6664,
-      "sha256": "564a2ca71a806b5af0275c2753eae13157dd7cb6a67db4d7cac6df2e6e77f72e"
+      "bytes": 7827,
+      "sha256": "4dcaf1a9918d5efdcb50b29946aae71f99f2ed9099a4c4d05f87403a11692abb"
     },
     {
       "path": "metadata/authorized_resources_20261018.json",
@@ -1404,9 +1432,24 @@
       "sha256": "ed9be9745e8bae79a55a3460a80fe6d246d8981548cae4d78f94e3e7cf12b152"
     },
     {
+      "path": "metadata/current81_integrated_index_R3.json",
+      "bytes": 69540,
+      "sha256": "a3433d62b72e4591e4e03b706efd47901c1ad03bc855bcf16d3a3e7ef8f7db06"
+    },
+    {
       "path": "metadata/current85_integrated_index_R2.json",
       "bytes": 72435,
       "sha256": "917f166e7e35297f9144fa27002a8ebc52b4e1817809470de5785dc443de4f66"
+    },
+    {
+      "path": "metadata/dataset_catalog_87.csv",
+      "bytes": 96169,
+      "sha256": "1a359efbd42bae34fe6267281a9a6e0c79f0e3dac991384356110cbce79df70c"
+    },
+    {
+      "path": "metadata/dataset_catalog_87.json",
+      "bytes": 181064,
+      "sha256": "a45b7da5fcdbdb6ec2c70b886a4b0e1099b8427fe784801fdb01c4e6e45ee812"
     },
     {
       "path": "metadata/dataset_catalog_91.csv",
@@ -1420,8 +1463,8 @@
     },
     {
       "path": "metadata/dataset_registry.csv",
-      "bytes": 20067,
-      "sha256": "67f3ac867ee0722792bb8d3f57558a8557f0c291871f8fffe84094333597a3ac"
+      "bytes": 19023,
+      "sha256": "72b19285a7527cd770d28f102ac62441f905fb74003d1bcb8be82e8165dda483"
     },
     {
       "path": "metadata/legacy_code_index.csv",
@@ -1989,6 +2032,11 @@
       "sha256": "1e519e9f6864d42001a5e0c91c777404d3f0dd6e8b4649fc48166d8b001becda"
     },
     {
+      "path": "tests/test_sample_varying_merged.py",
+      "bytes": 2479,
+      "sha256": "524a5ca57864ba673cc4557ce500d74de2e55b5b1b35924143fd2c24bcc40d93"
+    },
+    {
       "path": "tests/test_source_coverage.py",
       "bytes": 2431,
       "sha256": "d81b190768433f3d657fc9764f7f07c284a620e76a0a23b9227d90f6592948e1"
@@ -2015,8 +2063,8 @@
     },
     {
       "path": "tools/render_dataset_catalog.py",
-      "bytes": 6979,
-      "sha256": "7a02b36e452956627291f242a9c517d7ee97ee02d1d42e8cf62e51fd5d659ab7"
+      "bytes": 14666,
+      "sha256": "3c9751808d38a6c65ee42304d0567c36e86e5d3a89736f503c59f4fd78a9aeb7"
     },
     {
       "path": "tools/runner.py",
@@ -2048,6 +2096,9 @@
   "publication": "LOCAL_REVIEW_CANDIDATE_NOT_HOSTED",
   "training": false,
   "scientific_registry_or_official_manifest_replaced": false,
-  "previous_candidate_version": "NON_COM_R2_20261018",
-  "documentation_only_revision": true
+  "previous_candidate_version": "NON_COM_R2_DATASET_CATALOG_20261019",
+  "documentation_only_revision": false,
+  "sample_merge": "Researcher-approved union of5 subsets; zero native-label or current-IID-fold changes",
+  "current_candidate_Sample_task_registry_updated_by_explicit_user": true,
+  "historical_registries_and_frozen_split_references_preserved": true
 }

@@ -149,6 +149,28 @@ Current settings: [entrypoint](../current/castillo/run.sh) and [extension config
 
 Current bundled-input hashes and column mappings: [integration profiles](../integrations/profiles.json).
 
+
+### Merged varying-length library — 2026-10-19
+
+The former controls/human/no_uaugs/random/with_uaugs tasks are now one
+`F141__varying_length_25to100__rl` task: **106,530 retained unique sequences**.
+`subset` remains a row-level annotation, not five independent benchmark tasks.
+Counts: controls 1,017; human 16,739; no_uaugs 874; random 87,000;
+with_uaugs 900. Label values are unchanged native MRL; no z-score/rank.
+
+Random 10-fold IID is stratified by these five subsets by reusing each subset's
+already verified Random IID manifest. Every subset differs by at most one CV
+sample per fold. Eight human sequences retain their historical protected role;
+N_CV=106,522 and N_protected=8. Overall fold counts are
+10,653 / 10,652 / 10,652 / 10,652 / 10,652 / 10,653 / 10,653 / 10,651 /
+10,652 / 10,652. Labels, performance and test results are not inputs to allocation.
+All inherited IID fold assignments are unchanged; Group manifests are historical
+separate protocols. The [merged implementation](../integrations/sample_varying_merged/run.py)
+checks source SHA, cohort closure, subset uniqueness, all fold roles and label values.
+
+Sample now has four full-library tasks. The current release has 81 original-task
+handles plus 6 Rabani views (87 versions); prior 85/91 indexes are historical.
+
 ## danio
 
 **Study:** Reimão-Pinto / DaniO5P; [original paper](https://doi.org/10.1016/j.devcel.2024.12.038).
@@ -253,11 +275,11 @@ Pinned public input files, checksums and current QC settings: [current config](.
 
 | Scope | Public-source counterpart | Bundled-only layer | Total versions |
 |---|---:|---:|---:|
-| Existing task handles | 68 | 17 | 85 |
+| Existing task handles | 68 | 13 | 81 |
 | Supplementary Rabani views | 2 | 4 | 6 |
-| All listed versions | 70 | 21 | 91 |
+| All listed versions | 70 | 17 | 87 |
 
-The 68 count includes Su F029, whose current convenience route uses bundled annotation
+The 68 count (out of 81 current task handles) includes Su F029, whose current convenience route uses bundled annotation
 but whose independent public-source counterpart was verified. It does not mean that
 every current/ command downloads all inputs. None of these counts is a claim of raw
 read-to-benchmark reconstruction for all datasets.
@@ -272,7 +294,7 @@ are reused only after sequence/cohort closure; repaired/new cohorts have indepen
 versioned folds. Protected rows have no CV fold and must remain outside training and
 CV. N_CV + N_protected = N_samples. Penta lockbox membership is preserved.
 
-The catalog reports 0 crossfold exact-duplicate failures in all 91 versions. This
+The catalog reports 0 crossfold exact-duplicate failures in all 87 versions. This
 does not imply biological independence between related sequences or between task
 versions. Do not pool Rabani alternative aggregations as independent experiments.
 

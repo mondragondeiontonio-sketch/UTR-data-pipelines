@@ -1,15 +1,23 @@
-# Sample 2019 — current dataset route
+# Sample 2019 — four full-library tasks
 
-8 task versions; 5′UTR; H. sapiens (host); synthetic/human inserts.
+| Library | N_samples | N_unique_sequences | N_CV | Protected |
+|---|---:|---:|---:|---:|
+| Designed | 100,017 | 100,017 | 99,301 | 716 |
+| Unmodified eGFP | 308,882 | 308,882 | 308,882 | 0 |
+| mCherry | 210,641 | 210,641 | 210,641 | 0 |
+| Varying length 25–100 nt | 106,530 | 106,530 | 106,522 | 8 |
 
-Label: `AM_available_reps[AM_same-sequence-within-rep(author MRL)]`; MRL: author mean ribosome-load scale. Higher = greater reporter ribosome load.
-
-QC: Use supplied audited RL measurements. Unmodified eGFP and mCherry: first 50 nt, depth≥100. Designed/varying-length: finite valid measurements and supplied positive-depth checks, no invented depth≥100 gate. Library categories stay separate; no old read-weighted mean.
-
-See the [dataset catalog](../../README.md) and [source/QC protocol](../../docs/DATASET_QC_REPRODUCIBILITY.md#sample) for task counts, units and reproduction boundaries.
+Native author MRL is retained. The varying-length five categories are now the
+`subset` column of one merged task. Its existing verified per-subset Random IID
+folds are reused; protected rows remain excluded from CV/training. No label or
+model performance is used for fold allocation. Other three tasks are unchanged.
 
 ```bash
 bash current/sample/run.sh /path/to/new/sample_output
 ```
 
-Use a fresh output directory. Protected rows remain excluded from CV/training. Technical replay is separate from scientific admission; historical registries and splits are preserved.
+The command replays the approved bundled measurements for all four tasks and
+verifies their source, QC and folds. It does not claim raw-read reproduction.
+See [current catalog](../../README.md) and
+[QC/reproduction](../../docs/DATASET_QC_REPRODUCIBILITY.md#sample).
+Historical sample_local/profile and 85/91-task indexes remain historical evidence.
