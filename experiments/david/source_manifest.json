@@ -1,0 +1,57 @@
+{
+  "assets": [
+    {
+      "source_id": "sequence_level_data_Beas2B",
+      "url": "https://raw.githubusercontent.com/david-a-siegel/AU-Rich-Elements/master/sequence_level_data_Beas2B.csv",
+      "filename": "sequence_level_data_Beas2B.csv",
+      "bytes": 14507196,
+      "sha256": "39b8cd5fad482e3ddec5b07f6975ff8447b50976c134de966c6e285a520b0ca8",
+      "access": "PUBLIC_DIRECT",
+      "doi": "10.1093/g3journal/jkab404",
+      "version": "master bytes pinned by SHA256; discovery receipt retained internally",
+      "role": "author processed sequence measurement",
+      "data_rights": "DOWNLOAD_ONLY; independent redistribution license unresolved",
+      "code_rights": "No author code copied or executed"
+    },
+    {
+      "source_id": "sequence_level_data_Jurkat",
+      "url": "https://raw.githubusercontent.com/david-a-siegel/AU-Rich-Elements/master/sequence_level_data_Jurkat.csv",
+      "filename": "sequence_level_data_Jurkat.csv",
+      "bytes": 19012486,
+      "sha256": "4b3e1b3452a7753d8308e3eb1c8847c3f2692ff2a08d699ea1e072d52f150f66",
+      "access": "PUBLIC_DIRECT",
+      "doi": "10.1093/g3journal/jkab404",
+      "version": "master bytes pinned by SHA256; discovery receipt retained internally",
+      "role": "author processed sequence measurement",
+      "data_rights": "DOWNLOAD_ONLY; independent redistribution license unresolved",
+      "code_rights": "No author code copied or executed"
+    },
+    {
+      "source_id": "sequence_level_data_column_descriptions",
+      "url": "https://raw.githubusercontent.com/david-a-siegel/AU-Rich-Elements/master/sequence_level_data_column_descriptions.txt",
+      "filename": "sequence_level_data_column_descriptions.txt",
+      "bytes": 3321,
+      "sha256": "a42c5b425c3ca80855bb2c683bd7af4b397a4fe113ae172a50a58c9d21e66aef",
+      "access": "PUBLIC_DIRECT",
+      "doi": "10.1093/g3journal/jkab404",
+      "version": "master bytes pinned by SHA256; discovery receipt retained internally",
+      "role": "author public field/provenance documentation",
+      "data_rights": "DOWNLOAD_ONLY; independent redistribution license unresolved",
+      "code_rights": "No author code copied or executed"
+    },
+    {
+      "source_id": "README",
+      "url": "https://raw.githubusercontent.com/david-a-siegel/AU-Rich-Elements/master/README.md",
+      "filename": "README.md",
+      "bytes": 1082,
+      "sha256": "efcfc2e9756e7ed50e1d560d0b17fbaf03c1351539e359aa13fe7439cd972803",
+      "access": "PUBLIC_DIRECT",
+      "doi": "10.1093/g3journal/jkab404",
+      "version": "master bytes pinned by SHA256; discovery receipt retained internally",
+      "role": "author public field/provenance documentation",
+      "data_rights": "DOWNLOAD_ONLY; independent redistribution license unresolved",
+      "code_rights": "No author code copied or executed"
+    }
+  ],
+  "required_unresolved": []
+}

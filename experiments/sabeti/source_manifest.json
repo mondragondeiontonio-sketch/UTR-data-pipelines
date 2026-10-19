@@ -1,0 +1,16 @@
+{
+  "schema_version": "C0_DISCOVERY_NOT_ACTIVE_QC",
+  "experiment": "sabeti",
+  "access_state": "OFFICIAL_PAPER_ENDPOINT_UNRESOLVED",
+  "source_discovery": [
+    {
+      "requested_URL": "https://doi.org/10.1016/j.cell.2021.08.025",
+      "status": "METADATA_FETCHED",
+      "public_links": []
+    }
+  ],
+  "verified_or_failed_file_probes": [],
+  "known_missing": "Need public processed activity measurements plus released long reporter sequence/variant-context map; current two local processed extensions not independently tied to downloaded official full assets.",
+  "download_rights": "INTERNAL_RESEARCH_ONLY; redistribution unresolved",
+  "raw_assets_not_embedded": true
+}

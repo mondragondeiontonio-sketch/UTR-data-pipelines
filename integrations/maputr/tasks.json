@@ -1,0 +1,49 @@
+{
+  "version": "MAPUTR_PUBLIC_V2_UNIQUE_PHYSICAL_MEASUREMENT_AM_R2",
+  "tasks": [
+    {
+      "task_id": "F012A_REF",
+      "task_uid": "utr_48dffbe6728f694f",
+      "assay_dir": "F012A_MapUTR_gnomAD_HeLa",
+      "allele": "REF",
+      "unit": "ln RNA/DNA allele activity"
+    },
+    {
+      "task_id": "F010A_ALT",
+      "task_uid": "utr_858c00fea036e5c4",
+      "assay_dir": "F010A_MapUTR_COSMIC_HeLa",
+      "allele": "ALT",
+      "unit": "ln RNA/DNA allele activity"
+    },
+    {
+      "task_id": "F011A_REF",
+      "task_uid": "utr_85982374611f6ed4",
+      "assay_dir": "F011A_MapUTR_gnomAD_HEK293",
+      "allele": "REF",
+      "unit": "ln RNA/DNA allele activity"
+    },
+    {
+      "task_id": "F011A_ALT",
+      "task_uid": "utr_aeb310a32704b736",
+      "assay_dir": "F011A_MapUTR_gnomAD_HEK293",
+      "allele": "ALT",
+      "unit": "ln RNA/DNA allele activity"
+    },
+    {
+      "task_id": "F012A_ALT",
+      "task_uid": "utr_d5dfa822e3a0dab7",
+      "assay_dir": "F012A_MapUTR_gnomAD_HeLa",
+      "allele": "ALT",
+      "unit": "ln RNA/DNA allele activity"
+    },
+    {
+      "task_id": "F010A_REF",
+      "task_uid": "utr_ea0f7e0f771b6ff4",
+      "assay_dir": "F010A_MapUTR_COSMIC_HeLa",
+      "allele": "REF",
+      "unit": "ln RNA/DNA allele activity"
+    }
+  ],
+  "acquisition": "FRESH_PUBLIC_NETWORK",
+  "require_old_cohort": false
+}

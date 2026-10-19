@@ -1,0 +1,47 @@
+{
+  "experiment": "virus197",
+  "nodes": [
+    "official publication/accession",
+    "public asset identified and full-byte hash verified",
+    "construct/sequence orientation and condition join",
+    "author processed native endpoint or explicit approved fit",
+    "source-row QC and endpoint replicate aggregation",
+    "canonical sequence and stable IDs",
+    "approved backend fold generation",
+    "independent reference comparator"
+  ],
+  "implemented_edges": [],
+  "blocked_edges": [
+    "Paper exposes Zenodo 14789418/15041853/17077445 and Figshare 29614520; exact original secondary/mutation archive members and native label derivation need file-level verification; four backbones do not block IID."
+  ],
+  "task_definitions": [
+    {
+      "task_uid": "utr_15f4f2685e73ee3b",
+      "task_id": "F017____stability_score_36h_vs_0h",
+      "cell": "HEK293T (paper; verify exact screen condition)",
+      "UTR": "3UTR",
+      "label_formula": "log2((meanCPM36h+1)/(meanCPM0h+1))",
+      "unit": "log2 abundance ratio",
+      "split_action": "NEW_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_8b56610157c9069b",
+      "task_id": "F027____stability_score_36h_vs_0h",
+      "cell": "HEK293T (paper; verify exact screen condition)",
+      "UTR": "3UTR",
+      "label_formula": "log2((meanCPM36h+1)/(meanCPM0h+1))",
+      "unit": "log2 abundance ratio",
+      "split_action": "NEW_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    }
+  ],
+  "rights": "NOT_A_BLANKET_DATA_LICENSE",
+  "publish": "NOT_AUTHORIZED"
+}

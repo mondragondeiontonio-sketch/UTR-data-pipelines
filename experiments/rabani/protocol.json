@@ -1,0 +1,83 @@
+{
+  "experiment": "rabani",
+  "inventory_task_count": 2,
+  "implementation": "C2_RABANI",
+  "reconstruction_status": "NOT_EXECUTED",
+  "scientific_admission_status": "CANDIDATE_ONLY",
+  "public_release_authorization": false,
+  "reference_version": "IID_20261016_00A_A_MINUS",
+  "task_id": null,
+  "role": "A_MINUS_FIXED_REPORTER_HALF_LIFE",
+  "data_redistribution": "RIGHTS_UNRESOLVED",
+  "code_redistribution": "NOT_AUTHORIZED",
+  "dataset_version": "RABANI_00A_A_MINUS_REPLAY_C2",
+  "replay_level": "AUTHOR_PROCESSED_NORMALIZED_CURVES_TO_FIT_QC_LABEL",
+  "label_unit": "ln(half-life / 1 hour)",
+  "condition": "00A/A-",
+  "tasks": [
+    {
+      "task_id": "F018____stability_label",
+      "task_uid": "utr_0338603290677589",
+      "cell": "embryo",
+      "curve_ids": [
+        "GSE106677_seq0417.00A.txt",
+        "GSE106677_seq1022.00A.txt"
+      ]
+    },
+    {
+      "task_id": "F019____stability_label",
+      "task_uid": "utr_b4746eeacd4c33d5",
+      "cell": "oocyte",
+      "curve_ids": [
+        "GSE106677_seq0514.00A.txt"
+      ]
+    }
+  ],
+  "fit_protocol": {
+    "log_abundance_base": 2,
+    "UTR_start": 33,
+    "UTR_end": 143,
+    "full_length": 176,
+    "time_unit": "hour",
+    "replicate_time_columns": "within-file median ignoring NaN",
+    "scale": "audited EMPTY + first5 probe; negatives -> log2; mean>20 -> linear then log2(max(v,1e-10)); otherwise log2",
+    "min_timepoints": {
+      "embryo": 4,
+      "oocyte": 3
+    },
+    "late_min_timepoints": 5,
+    "min_r2": 0.7,
+    "min_dynamic_range_log2": 0.2,
+    "min_beta": 1e-06,
+    "half_life_bounds_hour": [
+      0.05,
+      100.0
+    ],
+    "BIC_delta": 2.0,
+    "solver": "numpy.linalg.lstsq(rcond=None)",
+    "numpy_version": "2.2.6",
+    "late_tie_break": "sorted grid; strictly lower BIC only; earliest breakpoint kept on exact tie",
+    "aggregation": "mean per-file mean of valid same-sequence ln(half-life/hour) endpoints; equal files"
+  },
+  "split_protocol": {
+    "method": "SORT_SHA256_MT19937_SEED42_MODULO10",
+    "seed": 42,
+    "folds": 10,
+    "R3_gate": "REQUIRED_EXTERNAL_LABEL_COHORT_COMPARISON_BEFORE_SPLIT",
+    "branch_evidence": "finalize_iid.py Aminus fresh independent branch"
+  },
+  "training_authorization": false,
+  "active_benchmark": false,
+  "frozen_logical_reference": {
+    "F018____stability_label": {
+      "N": 79759,
+      "logical_sha256": "7c501383645560d11ea696e5368384e9c3c52230a86180acb77f16e91eed8110",
+      "authority": "C2 isolated full legacy 00A comparison passed; oracle is verification-only, never row selection"
+    },
+    "F019____stability_label": {
+      "N": 66430,
+      "logical_sha256": "2dc1895100c8bec5f25ab5b40b4181de2dca0d3b7f81d94b1a876f11af8746ac",
+      "authority": "C2 isolated full legacy 00A comparison passed; oracle is verification-only, never row selection"
+    }
+  }
+}

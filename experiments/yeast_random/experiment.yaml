@@ -1,0 +1,26 @@
+{
+  "experiment": "yeast_random",
+  "inventory_task_count": 1,
+  "implementation": "PILOT",
+  "reconstruction_status": "NOT_EXECUTED",
+  "scientific_admission_status": "CANDIDATE_ONLY",
+  "public_release_authorization": "NOT_AUTHORIZED",
+  "reference_version": "G3D_CANDIDATE_SNAPSHOT_20261017",
+  "task_id": "F133____growth_rate",
+  "role": "GROWTH_PROXY",
+  "data_redistribution": "RIGHTS_UNRESOLVED",
+  "code_redistribution": "NOT_AUTHORIZED",
+  "task_uid": "utr_4bc9bba9ab45f17f",
+  "label_unit": "author_growth_enrichment",
+  "qc_protocol": "AUTHOR_PROCESSED_MAX50_EXACT_CONFLICT_WITHHOLD_V1",
+  "split_protocol": {
+    "authorized_engineering_only": true,
+    "canonical": "remove whitespace, upper, U to T",
+    "seed": 42,
+    "method": "SORT_SEQUENCE_SHA256_MT19937_FISHER_YATES_MIN_LOAD",
+    "group": "canonical exact sequence",
+    "folds": 10,
+    "historical_reproduction": "NOT_VERIFIED",
+    "authority": "researcher Phase B Random10 authorization; recovered generator semantic derivation; reference equality is separate"
+  }
+}

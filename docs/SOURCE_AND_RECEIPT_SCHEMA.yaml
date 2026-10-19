@@ -1,0 +1,41 @@
+{
+  "type": "object",
+  "required": [
+    "assets",
+    "required_unresolved"
+  ],
+  "asset_required": [
+    "source_id",
+    "filename",
+    "url",
+    "bytes",
+    "sha256",
+    "access",
+    "role",
+    "data_rights"
+  ],
+  "rules": {
+    "bytes": "exact integer >0",
+    "sha256": "64 lowercase hex",
+    "url": "HTTPS direct artifact only",
+    "filename": "relative basename; no symlink or path traversal",
+    "rights": "download and redistribution recorded independently"
+  },
+  "receipts": {
+    "method": [
+      "NETWORK_DOWNLOADED",
+      "CACHED_VERIFIED",
+      "MANUAL_ACQUIRED"
+    ],
+    "required": [
+      "requested_URL",
+      "resolved_URL",
+      "bytes",
+      "sha256",
+      "UTC",
+      "runtime"
+    ],
+    "network_verified": "Requires actual network transfer, not cache verification"
+  },
+  "workspace": "new dedicated root; no historical fallback; source paths resolved only under downloaded asset directory"
+}

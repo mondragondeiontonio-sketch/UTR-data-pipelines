@@ -1,0 +1,65 @@
+{
+  "assets": [
+    {
+      "source_id": "GSE232927_family.soft.gz",
+      "filename": "GSE232927_family.soft.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE232nnn/GSE232927/soft/GSE232927_family.soft.gz",
+      "bytes": 9325,
+      "sha256": "122b11055d77c386cd6090e8f88834a0759e0d23ac88be98ed74e889a2abd715",
+      "access": "PUBLIC_DIRECT",
+      "rights": "DOWNLOAD_ONLY; NO_DATA_REDISTRIBUTION"
+    },
+    {
+      "source_id": "GSE232927_processed_defined_end_hepg2_r1.csv.gz",
+      "filename": "GSE232927_processed_defined_end_hepg2_r1.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE232nnn/GSE232927/suppl/GSE232927_processed_defined_end_hepg2_r1.csv.gz",
+      "bytes": 278945486,
+      "sha256": "a960e88e7d34449579a2eee38eebdd8a3520f3de76a596a9561422b7e9cdae80",
+      "access": "PUBLIC_DIRECT",
+      "rights": "DOWNLOAD_ONLY; NO_DATA_REDISTRIBUTION"
+    },
+    {
+      "source_id": "GSE232927_processed_defined_end_tcell_r1.csv.gz",
+      "filename": "GSE232927_processed_defined_end_tcell_r1.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE232nnn/GSE232927/suppl/GSE232927_processed_defined_end_tcell_r1.csv.gz",
+      "bytes": 39258853,
+      "sha256": "87e42c4c871eb061db7de187cec221d4343948c0abeb75d3fa8105f466edbc09",
+      "access": "PUBLIC_DIRECT",
+      "rights": "DOWNLOAD_ONLY; NO_DATA_REDISTRIBUTION"
+    },
+    {
+      "source_id": "GSE232927_processed_random_end_hek293t_N25_r1.csv.gz",
+      "filename": "GSE232927_processed_random_end_hek293t_N25_r1.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE232nnn/GSE232927/suppl/GSE232927_processed_random_end_hek293t_N25_r1.csv.gz",
+      "bytes": 44172173,
+      "sha256": "1a81e473a5420a44cb3a0db6f8fd3d2f67077604788ffbc7c5a1000642c034b2",
+      "access": "PUBLIC_DIRECT",
+      "rights": "DOWNLOAD_ONLY; NO_DATA_REDISTRIBUTION"
+    },
+    {
+      "source_id": "GSE232927_processed_random_end_hek293t_N25_r2.csv.gz",
+      "filename": "GSE232927_processed_random_end_hek293t_N25_r2.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE232nnn/GSE232927/suppl/GSE232927_processed_random_end_hek293t_N25_r2.csv.gz",
+      "bytes": 41199930,
+      "sha256": "b24fea98bf875ece53967c3e4f8ba5a27b809438635861a64ac8b84715e5a8a2",
+      "access": "PUBLIC_DIRECT",
+      "rights": "DOWNLOAD_ONLY; NO_DATA_REDISTRIBUTION"
+    },
+    {
+      "source_id": "GSE232927_processed_random_end_hek293t_N50_r1.csv.gz",
+      "filename": "GSE232927_processed_random_end_hek293t_N50_r1.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE232nnn/GSE232927/suppl/GSE232927_processed_random_end_hek293t_N50_r1.csv.gz",
+      "bytes": 100435903,
+      "sha256": "3751fd12d8a6b8eca0df973a001761cb461f4bc4a63664ab56de07ebb177c332",
+      "access": "PUBLIC_DIRECT",
+      "rights": "DOWNLOAD_ONLY; NO_DATA_REDISTRIBUTION"
+    }
+  ],
+  "required_unresolved": [
+    {
+      "source_id": "cohort_and_split_provenance",
+      "status": "BLOCKED",
+      "reason": "F127 source-to-approved cohort closure and F128/F129/F130 global assignment dependencies unresolved; no old identity whitelist or protected cross-task membership imported"
+    }
+  ]
+}

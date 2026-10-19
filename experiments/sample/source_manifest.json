@@ -1,0 +1,21 @@
+{
+  "schema_version": "C0_DISCOVERY_NOT_ACTIVE_QC",
+  "experiment": "sample",
+  "access_state": "PUBLIC_ARCHIVE_LISTED",
+  "source_discovery": [
+    {
+      "requested_URL": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE114nnn/GSE114002/suppl/",
+      "status": "METADATA_FETCHED",
+      "public_links": [
+        "/geo/series/GSE114nnn/GSE114002/",
+        "GSE114002_RAW.tar",
+        "filelist.txt",
+        "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+      ]
+    }
+  ],
+  "verified_or_failed_file_probes": [],
+  "known_missing": "GSE114002_RAW.tar listed as 411M; member mapping, eight library-category eligibility, existing depth predicates and duplicate/rep AM need independent audit; mixed fresh/reused IID.",
+  "download_rights": "INTERNAL_RESEARCH_ONLY; redistribution unresolved",
+  "raw_assets_not_embedded": true
+}

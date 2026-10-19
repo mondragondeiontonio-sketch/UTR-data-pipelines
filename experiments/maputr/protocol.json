@@ -1,0 +1,89 @@
+{
+  "experiment": "maputr",
+  "implementation": "NOT_IMPLEMENTED",
+  "tasks": [
+    {
+      "task_uid": "utr_48dffbe6728f694f",
+      "task_id": "F012A_REF",
+      "cell": "HeLa",
+      "UTR": "3UTR",
+      "label_formula": "mean_3_QC_replicates(mean_same_sequence_observations(ln(own_allele_RNA_UMI_rep / own_allele_DNA_UMI_rep))); equal weights",
+      "unit": "ln RNA/DNA allele activity",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_858c00fea036e5c4",
+      "task_id": "F010A_ALT",
+      "cell": "HeLa",
+      "UTR": "3UTR",
+      "label_formula": "mean_3_QC_replicates(mean_same_sequence_observations(ln(own_allele_RNA_UMI_rep / own_allele_DNA_UMI_rep))); equal weights",
+      "unit": "ln RNA/DNA allele activity",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_85982374611f6ed4",
+      "task_id": "F011A_REF",
+      "cell": "HEK293",
+      "UTR": "3UTR",
+      "label_formula": "mean_3_QC_replicates(mean_same_sequence_observations(ln(own_allele_RNA_UMI_rep / own_allele_DNA_UMI_rep))); equal weights",
+      "unit": "ln RNA/DNA allele activity",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_aeb310a32704b736",
+      "task_id": "F011A_ALT",
+      "cell": "HEK293",
+      "UTR": "3UTR",
+      "label_formula": "mean_3_QC_replicates(mean_same_sequence_observations(ln(own_allele_RNA_UMI_rep / own_allele_DNA_UMI_rep))); equal weights",
+      "unit": "ln RNA/DNA allele activity",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_d5dfa822e3a0dab7",
+      "task_id": "F012A_ALT",
+      "cell": "HeLa",
+      "UTR": "3UTR",
+      "label_formula": "mean_3_QC_replicates(mean_same_sequence_observations(ln(own_allele_RNA_UMI_rep / own_allele_DNA_UMI_rep))); equal weights",
+      "unit": "ln RNA/DNA allele activity",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_ea0f7e0f771b6ff4",
+      "task_id": "F010A_REF",
+      "cell": "HeLa",
+      "UTR": "3UTR",
+      "label_formula": "mean_3_QC_replicates(mean_same_sequence_observations(ln(own_allele_RNA_UMI_rep / own_allele_DNA_UMI_rep))); equal weights",
+      "unit": "ln RNA/DNA allele activity",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    }
+  ],
+  "status": "COMPLEX_C0_ONLY",
+  "read_build_only": true,
+  "no_QC_execution": true,
+  "no_public_release": true,
+  "blocking_evidence": "GSE232571 and GSE232572 independently listed. Construct FASTA and UMI joins/within-replicate logarithm policies are DAG edges only; no scientific QC execution."
+}

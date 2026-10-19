@@ -1,0 +1,31 @@
+{
+  "yeast_random": {
+    "public_nodes": [
+      "Random_UTRs.csv.gz pinned SHA",
+      "UTR/growth_rate/t0/t1 author processed fields"
+    ],
+    "active_edges": [
+      "UTR,growth_rate -> canonical exact sequence and native growth",
+      "finite label, ACGT, max length50 -> independent candidate/rejection ledger",
+      "canonical sequence hashes -> sorted order -> MT19937 seed42 shuffle -> min-load10",
+      "independent generated manifest -> separate optional internal historical comparator"
+    ],
+    "no_active_dependency_on_historical_cohort": true,
+    "unavailable_earlier_stages": "raw reads and upstream assay QC not reconstructed"
+  },
+  "geisberg": {
+    "public_nodes": [
+      "GSE52286_Half-lives_by_isoform.txt.gz pinned SHA"
+    ],
+    "missing_required_nodes": [
+      "authenticated matched assembly and annotation",
+      "isoform coordinate and strand extraction contract",
+      "current decimal-label precision source decision"
+    ],
+    "active_edges": [
+      "public table -> source-column inventory",
+      "unresolved required nodes -> BLOCKED_REQUIRED_ASSET"
+    ],
+    "no_local_sequence_map_fallback": true
+  }
+}

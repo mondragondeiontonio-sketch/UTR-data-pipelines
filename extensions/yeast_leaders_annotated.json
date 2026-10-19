@@ -1,0 +1,27 @@
+{
+  "experiment": "yeast_leaders_annotated",
+  "dataset_version": "YEAST_LEADERS_ANNOTATED_ANNOTATED_NATIVE_20261018",
+  "assets": [
+    {
+      "source_id": "yeast_leaders_annotated",
+      "filename": "akirtava_2025_meanYFP_sequence_label.csv.gz",
+      "bytes": 257465,
+      "sha256": "42ba31a3dc5dac0d0f76c0a04f973f976d8d462ca6a0bc4ce01a48cb82b19327",
+      "access": "RESEARCHER_SUPPLIED_BUNDLED_STARTPOINT",
+      "bundle_path": "resources/yeast_leaders_annotated/akirtava_2025_meanYFP_sequence_label.csv.gz",
+      "url": null
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "AKIRTAVA_NATIVE_MEAN_YFP",
+      "task_uid": "akirtava_native_yfp_11027_20261018"
+    }
+  ],
+  "sequence_column": "sequence",
+  "label_column": "y_raw",
+  "label_unit": "mean normalized YFP",
+  "label_formula": "native supplied annotation value unchanged; exact duplicate observations averaged",
+  "role": "NATIVE_MEAN_3_REPLICATES; NOT_OLD_RANKGAUSS_F132_VERSION",
+  "training": false
+}

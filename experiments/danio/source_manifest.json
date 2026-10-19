@@ -1,0 +1,16 @@
+{
+  "schema_version": "C0_DISCOVERY_NOT_ACTIVE_QC",
+  "experiment": "danio",
+  "access_state": "AUTHOR_REPOSITORY_DISCOVERED",
+  "source_discovery": [
+    {
+      "requested_URL": "https://doi.org/10.1016/j.devcel.2024.12.038",
+      "status": "METADATA_FETCHED",
+      "public_links": []
+    }
+  ],
+  "verified_or_failed_file_probes": [],
+  "known_missing": "DaniO5P author code and Mendeley data DOI rf98wbhzgf.1 located; exact Annadata measurements and approved cell/timepoint/sequence boundary QC not file-verified; global count allocator dependencies.",
+  "download_rights": "INTERNAL_RESEARCH_ONLY; redistribution unresolved",
+  "raw_assets_not_embedded": true
+}

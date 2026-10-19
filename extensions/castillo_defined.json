@@ -1,0 +1,54 @@
+{
+  "experiment": "castillo_defined",
+  "dataset_version": "CASTILLO_DEFINED_NATIVE_MRL_20261018",
+  "assets": [
+    {
+      "source_id": "GSE232927_processed_defined_end_hepg2_r1.csv.gz",
+      "filename": "GSE232927_processed_defined_end_hepg2_r1.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE232nnn/GSE232927/suppl/GSE232927_processed_defined_end_hepg2_r1.csv.gz",
+      "bytes": 278945486,
+      "sha256": "a960e88e7d34449579a2eee38eebdd8a3520f3de76a596a9561422b7e9cdae80",
+      "access": "PUBLIC_DIRECT",
+      "rights": "DOWNLOAD_ONLY; NO_DATA_REDISTRIBUTION"
+    },
+    {
+      "source_id": "GSE232927_processed_defined_end_tcell_r1.csv.gz",
+      "filename": "GSE232927_processed_defined_end_tcell_r1.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE232nnn/GSE232927/suppl/GSE232927_processed_defined_end_tcell_r1.csv.gz",
+      "bytes": 39258853,
+      "sha256": "87e42c4c871eb061db7de187cec221d4343948c0abeb75d3fa8105f466edbc09",
+      "access": "PUBLIC_DIRECT",
+      "rights": "DOWNLOAD_ONLY; NO_DATA_REDISTRIBUTION"
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "F127____rl",
+      "task_uid": "utr_61ba96d27ad9f6a9",
+      "source_contains": "hepg2_r1",
+      "min_total": 100,
+      "sequence_column": "UTR",
+      "cell": "HepG2",
+      "split_bundle_path": "resources/splits_castillo/utr_61ba96d27ad9f6a9.csv.gz",
+      "split_sha256": "0388836c49d924cf851578962a6beffdaee82ec1ad3bad1e77f7bf8b1be47457",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE",
+      "allow_protected_lockbox": false
+    },
+    {
+      "task_id": "F128____rl",
+      "task_uid": "utr_b06568998b992267",
+      "source_contains": "tcell_r1",
+      "min_total": null,
+      "sequence_column": "utr",
+      "cell": "T_cell",
+      "split_bundle_path": "resources/splits_castillo/utr_b06568998b992267.csv.gz",
+      "split_sha256": "54204199e4e2fdd07e3a5d0723b5480e538acb38599a0756ca6ba6049aa40952",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE",
+      "allow_protected_lockbox": true
+    }
+  ],
+  "label_unit": "MRL",
+  "label_formula": "author rl; equal mean valid observations per canonical sequence; Tcell Rep1 only",
+  "split_policy": "EXACT_FROZEN_IID_ARTIFACT_REUSE_AFTER_INDEPENDENT_COHORT_CLOSURE; T_CELL_ONE_PROTECTED_SEQUENCE",
+  "training": false
+}

@@ -1,0 +1,18 @@
+{
+  "assets": [
+    {
+      "source_id": "author_random_utrs",
+      "url": "https://raw.githubusercontent.com/Seeliglab/2017---Deep-learning-yeast-UTRs/master/Data/Random_UTRs.csv.gz",
+      "filename": "Random_UTRs.csv.gz",
+      "bytes": 13796522,
+      "sha256": "1d71170b83e4979a54cb023aea9f1bcbe05d8cd542d7c6d3e1d78b8a56f276df",
+      "access": "PUBLIC_DIRECT",
+      "doi": "10.1101/gr.224964.117",
+      "version": "master content pinned by SHA256",
+      "code_license": "upstream repository MIT observed; upstream code not copied",
+      "data_rights": "DOWNLOAD_ONLY; redistribution scope unresolved",
+      "role": "author processed UTR growth measurements"
+    }
+  ],
+  "required_unresolved": []
+}

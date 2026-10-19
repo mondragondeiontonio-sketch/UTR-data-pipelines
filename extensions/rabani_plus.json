@@ -1,0 +1,139 @@
+{
+  "experiment": "rabani_plus",
+  "dataset_version": "RABANI_40A_A_PLUS_AM_20261018",
+  "condition": "40A/A+",
+  "label_unit": "ln(half-life / 1 hour)",
+  "fit_protocol": {
+    "log_abundance_base": 2,
+    "UTR_start": 33,
+    "UTR_end": 143,
+    "full_length": 176,
+    "time_unit": "hour",
+    "replicate_time_columns": "within-file median ignoring NaN",
+    "scale": "audited EMPTY + first5 probe; negatives -> log2; mean>20 -> linear then log2(max(v,1e-10)); otherwise log2",
+    "min_timepoints": {
+      "embryo": 4,
+      "oocyte": 3
+    },
+    "late_min_timepoints": 5,
+    "min_r2": 0.7,
+    "min_dynamic_range_log2": 0.2,
+    "min_beta": 1e-06,
+    "half_life_bounds_hour": [
+      0.05,
+      100.0
+    ],
+    "BIC_delta": 2.0,
+    "solver": "numpy.linalg.lstsq(rcond=None)",
+    "numpy_version": "2.2.6",
+    "late_tie_break": "sorted grid; strictly lower BIC only; earliest breakpoint kept on exact tie",
+    "aggregation": "mean per-file mean of valid same-sequence ln(half-life/hour) endpoints; equal files"
+  },
+  "tasks": [
+    {
+      "task_id": "RABANI_A_PLUS_EMBRYO",
+      "task_uid": "rabani_a_plus_embryo_v20261018",
+      "cell": "embryo",
+      "curve_ids": [
+        "GSE106677_seq0312.40A.1.txt",
+        "GSE106677_seq0312.40A.2.txt",
+        "GSE106677_seq0714.40A.1.txt",
+        "GSE106677_seq0714.40A.2.txt",
+        "GSE106677_seq1022.40A.txt"
+      ]
+    },
+    {
+      "task_id": "RABANI_A_PLUS_OOCYTE",
+      "task_uid": "rabani_a_plus_oocyte_v20261018",
+      "cell": "oocyte",
+      "curve_ids": [
+        "GSE106677_seq0514.40A.txt"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "source_id": "GSE106677_sequences.txt",
+      "filename": "GSE106677_sequences.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE106nnn/GSE106677/suppl/GSE106677_sequences.txt.gz",
+      "bytes": 3446596,
+      "sha256": "29f901e4016ac307b7327300d2b82701d8c0c7f82478a7ed3e69d8b744bd1f63",
+      "access": "PUBLIC_DIRECT",
+      "doi": "10.1016/j.molcel.2017.11.014",
+      "accession": "GSE106677",
+      "role": "oligo mapping",
+      "data_rights": "DOWNLOAD_ONLY; redistribution unresolved",
+      "version": "GEO fixed content SHA256"
+    },
+    {
+      "source_id": "GSE106677_seq0312.40A.1.txt",
+      "filename": "GSE106677_seq0312.40A.1.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE106nnn/GSE106677/suppl/GSE106677_seq0312.40A.1.txt.gz",
+      "bytes": 891203,
+      "sha256": "749ac37d45ccbfa35a9c217b7d0bd1ed8ad8aaeb3c8e7d5637d9cdf158ec67b9",
+      "access": "PUBLIC_DIRECT",
+      "role": "40A/A+ normalized longitudinal curve",
+      "accession": "GSE106677",
+      "data_rights": "DOWNLOAD_AT_SOURCE; DATA_NOT_EMBEDDED"
+    },
+    {
+      "source_id": "GSE106677_seq0312.40A.2.txt",
+      "filename": "GSE106677_seq0312.40A.2.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE106nnn/GSE106677/suppl/GSE106677_seq0312.40A.2.txt.gz",
+      "bytes": 888829,
+      "sha256": "9186b7870b4d0660790e10966d634db6c7f439367ea3b4bd0d2ba63b9356f48e",
+      "access": "PUBLIC_DIRECT",
+      "role": "40A/A+ normalized longitudinal curve",
+      "accession": "GSE106677",
+      "data_rights": "DOWNLOAD_AT_SOURCE; DATA_NOT_EMBEDDED"
+    },
+    {
+      "source_id": "GSE106677_seq0714.40A.1.txt",
+      "filename": "GSE106677_seq0714.40A.1.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE106nnn/GSE106677/suppl/GSE106677_seq0714.40A.1.txt.gz",
+      "bytes": 1638936,
+      "sha256": "3440fe56de5d5cad5e2de11f5b2e77e74fcda5bc32dc730fea5f1799adad1180",
+      "access": "PUBLIC_DIRECT",
+      "role": "40A/A+ normalized longitudinal curve",
+      "accession": "GSE106677",
+      "data_rights": "DOWNLOAD_AT_SOURCE; DATA_NOT_EMBEDDED"
+    },
+    {
+      "source_id": "GSE106677_seq0714.40A.2.txt",
+      "filename": "GSE106677_seq0714.40A.2.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE106nnn/GSE106677/suppl/GSE106677_seq0714.40A.2.txt.gz",
+      "bytes": 1629727,
+      "sha256": "bc19b4907d64f65153e6a2784a392b07784bdb8b981b145c3dd74d569605cff0",
+      "access": "PUBLIC_DIRECT",
+      "role": "40A/A+ normalized longitudinal curve",
+      "accession": "GSE106677",
+      "data_rights": "DOWNLOAD_AT_SOURCE; DATA_NOT_EMBEDDED"
+    },
+    {
+      "source_id": "GSE106677_seq1022.40A.txt",
+      "filename": "GSE106677_seq1022.40A.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE106nnn/GSE106677/suppl/GSE106677_seq1022.40A.txt.gz",
+      "bytes": 1782180,
+      "sha256": "a99c5dd8a018ecf44d46ad7a9f75c82442c079a8781b5efd28e037e09557af1f",
+      "access": "PUBLIC_DIRECT",
+      "role": "40A/A+ normalized longitudinal curve",
+      "accession": "GSE106677",
+      "data_rights": "DOWNLOAD_AT_SOURCE; DATA_NOT_EMBEDDED"
+    },
+    {
+      "source_id": "GSE106677_seq0514.40A.txt",
+      "filename": "GSE106677_seq0514.40A.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE106nnn/GSE106677/suppl/GSE106677_seq0514.40A.txt.gz",
+      "bytes": 642403,
+      "sha256": "3c494102ded8c882d081f2bfd03404f9bdb8b14fd76e0f814de20a276890f5bd",
+      "access": "PUBLIC_DIRECT",
+      "role": "40A/A+ normalized longitudinal curve",
+      "accession": "GSE106677",
+      "data_rights": "DOWNLOAD_AT_SOURCE; DATA_NOT_EMBEDDED"
+    }
+  ],
+  "split_policy": "NEW_VERSION_MT19937_42_EXACT_NO_HISTORICAL_REPLACEMENT",
+  "historical_equivalence": "NOT_CLAIMED; old A+ used median beta, new approved policy is QC then equal-file mean ln half-life",
+  "scientific_admission": "NOT_PROMOTED",
+  "training": false
+}

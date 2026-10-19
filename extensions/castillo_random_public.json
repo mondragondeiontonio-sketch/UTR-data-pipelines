@@ -1,0 +1,54 @@
+{
+  "experiment": "castillo_random_public",
+  "dataset_version": "CASTILLO_RANDOM_ANY_REP100_AM_CONFIRMED_20261018_R2",
+  "assets": [
+    {
+      "source_id": "GSE232927_processed_random_end_hek293t_N25_r1.csv.gz",
+      "filename": "GSE232927_processed_random_end_hek293t_N25_r1.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE232nnn/GSE232927/suppl/GSE232927_processed_random_end_hek293t_N25_r1.csv.gz",
+      "bytes": 44172173,
+      "sha256": "1a81e473a5420a44cb3a0db6f8fd3d2f67077604788ffbc7c5a1000642c034b2",
+      "access": "PUBLIC_DIRECT",
+      "rights": "DOWNLOAD_ONLY; NO_DATA_REDISTRIBUTION"
+    },
+    {
+      "source_id": "GSE232927_processed_random_end_hek293t_N25_r2.csv.gz",
+      "filename": "GSE232927_processed_random_end_hek293t_N25_r2.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE232nnn/GSE232927/suppl/GSE232927_processed_random_end_hek293t_N25_r2.csv.gz",
+      "bytes": 41199930,
+      "sha256": "b24fea98bf875ece53967c3e4f8ba5a27b809438635861a64ac8b84715e5a8a2",
+      "access": "PUBLIC_DIRECT",
+      "rights": "DOWNLOAD_ONLY; NO_DATA_REDISTRIBUTION"
+    },
+    {
+      "source_id": "GSE232927_processed_random_end_hek293t_N50_r1.csv.gz",
+      "filename": "GSE232927_processed_random_end_hek293t_N50_r1.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE232nnn/GSE232927/suppl/GSE232927_processed_random_end_hek293t_N50_r1.csv.gz",
+      "bytes": 100435903,
+      "sha256": "3751fd12d8a6b8eca0df973a001761cb461f4bc4a63664ab56de07ebb177c332",
+      "access": "PUBLIC_DIRECT",
+      "rights": "DOWNLOAD_ONLY; NO_DATA_REDISTRIBUTION"
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "F129____rl",
+      "task_uid": "utr_8e07500a4abd1d01",
+      "token": "N25",
+      "split_bundle_path": "resources/splits_castillo/utr_8e07500a4abd1d01.csv.gz",
+      "split_sha256": "1fc1f0ac789ca67da89f2aa66bc6dce27bd8dc5132d8fc632aae069f362da117",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F130____rl",
+      "task_uid": "utr_8877d1012c1e9750",
+      "token": "N50",
+      "split_bundle_path": "resources/splits_castillo/utr_8877d1012c1e9750.csv.gz",
+      "split_sha256": "e6010a6c66ceeddcd1791eca64baebef5bee8eaf3e6ca90d38520c912140b1e6",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    }
+  ],
+  "label_unit": "MRL",
+  "QC_rule": "N25 sequence admission: at least one individual replicate total>=100; all available valid positive-depth replicate MRL endpoints averaged equally. N50 total>=100 unchanged.",
+  "training": false
+}

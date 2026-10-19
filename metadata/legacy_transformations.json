@@ -1,0 +1,164 @@
+[
+  {
+    "source_code_sha256": "04d003a89241e0bab31a2102b06a21c28572b39ee7f7e151d244d6c30be89d0b",
+    "published_path": "legacy/permitted_original_code/04d003a89241e0ba/00_download.py",
+    "published_sha256": "813ddf7c3e002e1e25e365658a09b03fedaa47ce68a6fd82fd6e184870b876b6",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting",
+    "runtime_reconstruction_claim": false
+  },
+  {
+    "source_code_sha256": "bcc19642dfba7ab2d3e8ddcbaf3cd97f105b19640d41b9a5dc9a6664dab7e869",
+    "published_path": "legacy/permitted_original_code/bcc19642dfba7ab2/01_qc.py",
+    "published_sha256": "d7153d4532073cbfecf0ae117f032a0c4de4dca9880c0c0247eabf789760e4fc",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting",
+    "runtime_reconstruction_claim": false
+  },
+  {
+    "source_code_sha256": "8b024c1bdab062f4156a53af0262e7edd72858ea2375e64c0ce800e2dfb01b90",
+    "published_path": "legacy/permitted_original_code/8b024c1bdab062f4/02_labels.py",
+    "published_sha256": "807b1dafc16c0b5bc1d366d16f2d1be9a6d7c4feed8456ace0adf1bdc30429fb",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting",
+    "runtime_reconstruction_claim": false
+  },
+  {
+    "source_code_sha256": "6fb977f9554e2ee836387b450043280b0d38a169171649b9261f88596d48fce5",
+    "published_path": "legacy/permitted_original_code/6fb977f9554e2ee8/03_export.py",
+    "published_sha256": "57e49dc5f1d5ae3315a22d30f34645b7e1328fee486cd4814c5dd0da7ba831cc",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting",
+    "runtime_reconstruction_claim": false
+  },
+  {
+    "source_code_sha256": "a00833eab1faece089a2f5d42a3ecb27325fe783adf9984eb13291635da21533",
+    "published_path": "legacy/permitted_original_code/a00833eab1faece0/04_validate.py",
+    "published_sha256": "a1d3255a326c49e37cd17cfcae95edd65bf25ffb8c22e78fede78c1b678376b1",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting",
+    "runtime_reconstruction_claim": false
+  },
+  {
+    "source_code_sha256": "59aa040bd4fbd65632e07019d2ef080fad9c3383a55bf7134a005093fe78b0f6",
+    "published_path": "legacy/permitted_original_code/59aa040bd4fbd656/common_59aa040bd4fb.py",
+    "published_sha256": "689dc16a3e17d799f35860446b2c82ce7988759e913f949b380a66072bf3a97c",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting",
+    "runtime_reconstruction_claim": false
+  },
+  {
+    "source_code_sha256": "13eb55147ea77312cb08f527bd08289fb5f1f5939a6bd4f5f603656b77a2a8d4",
+    "published_path": "legacy/permitted_original_code/13eb55147ea77312/maputr_replicate_mean_13eb55147ea7.py",
+    "published_sha256": "535c04f893522477f0a291d7ee37218b37402bb6a10fb84b706c304f61cdbb07",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting",
+    "runtime_reconstruction_claim": false
+  },
+  {
+    "source_code_sha256": "4edb3b1e815088716fa99e504c9c9e940a737346314f2c98fd36507516e2698f",
+    "published_path": "legacy/permitted_original_code/4edb3b1e81508871/rabani_mean_4edb3b1e8150.py",
+    "published_sha256": "e033ea9ebe1cd65d2058d5ff7b79318ee731f24820a86a401a711fac58ed5784",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting; excluded dependency filename literal replaced by generic marker; source-only guard preserved",
+    "runtime_reconstruction_claim": false,
+    "excluded_dependency_locator_redacted": true
+  },
+  {
+    "source_code_sha256": "b9dd9d24333615f0522496f364597b221b0efa9a4abf443aaa6bd9eff654f444",
+    "published_path": "legacy/permitted_original_code/b9dd9d24333615f0/rebuild_b9dd9d243336.py",
+    "published_sha256": "c57f2500642a6db37cc2027c5b198d57e47d5a91482810e734e80390ca619c29",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting",
+    "runtime_reconstruction_claim": false
+  },
+  {
+    "source_code_sha256": "ff09bb3378ffda677498a01a676c7e6731c819870cbedc4b5e19814dc892573b",
+    "published_path": "legacy/permitted_original_code/ff09bb3378ffda67/remaining_and_immutability_ff09bb3378ff.py",
+    "published_sha256": "62635aedecfb27ca8c8e5cbc7fe4d1c2a53edad105badfe522dbdfe18d782ce0",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting",
+    "runtime_reconstruction_claim": false
+  },
+  {
+    "source_code_sha256": "f39d2785c52b6a2fa7750a95652b8e6ff4d6af9e810ee8d8a657b5ff37961d68",
+    "published_path": "legacy/permitted_original_code/f39d2785c52b6a2f/sample_single_source_mean_f39d2785c52b.py",
+    "published_sha256": "7ffad2f3b3547d9956df79a8e2832d9469ee139fe2dabf22bbb791a8817f2855",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting",
+    "runtime_reconstruction_claim": false
+  },
+  {
+    "source_code_sha256": "a04ed728a24b9c4f778993dc3f6470849683c44e3a439d56fa9cd74133d2553f",
+    "published_path": "legacy/permitted_original_code/a04ed728a24b9c4f/audit_virus_labels_a04ed728a24b.py",
+    "published_sha256": "8e85917218ae1cd7c645e0398fd888b7b66fa8538576a96ae0c4ca5ade7de681",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting",
+    "runtime_reconstruction_claim": false
+  },
+  {
+    "source_code_sha256": "aa96a6973d521b66eed6d0e7d8939f22323b181f50f9346233ccbd2013f4a2dc",
+    "published_path": "legacy/permitted_original_code/aa96a6973d521b66/rabani_minus_aa96a6973d52.py",
+    "published_sha256": "44e5ea574b890df3c88491260e8cd47ca5145e09269a1d8f306915c3fd053558",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting; excluded dependency filename literal replaced by generic marker; source-only guard preserved",
+    "runtime_reconstruction_claim": false,
+    "excluded_dependency_locator_redacted": true
+  },
+  {
+    "source_code_sha256": "7f59b8398da067402dc990be70cefb2b4447040ea0fb4aa68077f7f899356b56",
+    "published_path": "legacy/permitted_original_code/7f59b8398da06740/read_iid_split_7f59b8398da0.py",
+    "published_sha256": "22fd7894ba293d3178f923f210de363b372ad2d752137e65ea4b631b95b0fd57",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting",
+    "runtime_reconstruction_claim": false
+  },
+  {
+    "source_code_sha256": "352984869927922354727d7a96d731c00088fe390c60103f1c7a9ecef0b4a9b5",
+    "published_path": "legacy/permitted_original_code/3529848699279223/seal_352984869927.py",
+    "published_sha256": "649c1c19935c2060919a411998e9eee0e53d222a1cadfe8f54d87ad6a63d6dc3",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting",
+    "runtime_reconstruction_claim": false
+  },
+  {
+    "source_code_sha256": "8550fb26164726dcfc0009aef571d6123d6aaff1e1e91eb94ba11d1bd5ea2d9e",
+    "published_path": "legacy/permitted_original_code/8550fb26164726dc/verify_allocator_8550fb261647.py",
+    "published_sha256": "44b20d94580b71286208d8ac1c03a36bd096252c6e060192fa2b7aabdb1d919f",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting",
+    "runtime_reconstruction_claim": false
+  },
+  {
+    "source_code_sha256": "8bc410c3072667f0f26148b4efae1b414b988f99e2dfdbf0ceb31502ecab8159",
+    "published_path": "legacy/permitted_original_code/8bc410c3072667f0/finalize_8bc410c30726.py",
+    "published_sha256": "f9ae80699a49a120e6b7ac8415268e222a8576a312189e1cff42d3fb138c5ab2",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting",
+    "runtime_reconstruction_claim": false
+  },
+  {
+    "source_code_sha256": "f21220448d3bca0d06c73b9357c62c6cec9311d125830bf467225f0f48f6b892",
+    "published_path": "legacy/permitted_original_code/f21220448d3bca0d/read_admission_split_f21220448d3b.py",
+    "published_sha256": "d0e3cd9e5ca580ff849ca5fcc0675e0badc52ee0424e37f74e7ff4c5d5ce0d7d",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting",
+    "runtime_reconstruction_claim": false
+  },
+  {
+    "source_code_sha256": "cec699af197e4d4ab3c55859221740b44c5a7c5ee1152dca413dcbb52d3a4760",
+    "published_path": "legacy/permitted_original_code/cec699af197e4d4a/secondary_draft_cec699af197e.py",
+    "published_sha256": "d88bb4fa782e23db6e601081b5b9419ff2a4414ad14ef61c30107ca91d197091",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting",
+    "runtime_reconstruction_claim": false
+  },
+  {
+    "source_code_sha256": "f22f312bd5f734adb0ac981d62053fda96eefcb483b032dca13a4b065cd3031e",
+    "published_path": "legacy/permitted_original_code/f22f312bd5f734ad/virus_reconcile_f22f312bd5f7.py",
+    "published_sha256": "18b1f9ddc85829441c438e81b2c1c4ce0135566d8185ac6b824cb2b54abb20e2",
+    "scientific_ast_except_path_literals": "IDENTICAL",
+    "changes": "Local-path string constants replaced; unconditional execution guard inserted; ast.unparse formatting",
+    "runtime_reconstruction_claim": false
+  }
+]

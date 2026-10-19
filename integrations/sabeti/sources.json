@@ -1,0 +1,16 @@
+[
+  {
+    "filename": "GWASrewritepos_CMS_alignment_file.fasta",
+    "relative": "source_closure/MPRAu_repo/data/GWASrewritepos_CMS_alignment_file.fasta",
+    "url": "https://raw.githubusercontent.com/jxmavs/MPRAu/1addfb04be5c3e6c6199274593b94df66120056b/data/GWASrewritepos_CMS_alignment_file.fasta",
+    "sha256": "43db50e67077999e35732451c845d725ddecdea61b66b9c9e356225ee8e5d6f3",
+    "bytes": 6786354
+  },
+  {
+    "filename": "media-2.xlsx",
+    "relative": "source_closure/media-2.xlsx",
+    "url": "https://www.biorxiv.org/content/biorxiv/early/2021/01/13/2021.01.13.424697/DC2/embed/media-2.xlsx?download=true",
+    "sha256": "3a334d040d34d83e1b25f6a3a2a04550261c2cbadb0a397c0d5ee145580506ea",
+    "bytes": 36935421
+  }
+]

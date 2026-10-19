@@ -1,0 +1,14 @@
+{
+  "status": "EXPLICIT_POSITIVE_ALLOWLIST_CHECKED",
+  "candidate_files": 407,
+  "authorized_source_resources": 95,
+  "runtime_tests": "79 passed in prior R2 implementation validation; not re-run for documentation update",
+  "CoM_scientific_content": "EXCLUDED_BY_FAMILY_AND_FILE_ALLOWLIST",
+  "git_staging": "NOT_RUN: prior investigator order requires target owner/repository and final-list confirmation",
+  "git_history": "NO_GIT_DIRECTORY_PRESENT; ACTUAL_GIT_HISTORY_SCAN_NOT_RUN",
+  "rights": "SOURCE_SPECIFIC; NO_BLANKET_DATA_MIT",
+  "benchmark_promotion": false,
+  "training": false,
+  "catalog_verification": "91 actual tables independently checked; 14 family rows; 91 task rows; 87 local links",
+  "documentation_revision": "20261019"
+}

@@ -1,0 +1,168 @@
+{
+  "experiment": "penta_public",
+  "dataset_version": "PENTA_AUTHOR_SOURCE_QC_FROZEN_IID_20261018",
+  "assets": [
+    {
+      "source_id": "Penta-47x27K_GEX_normalized_pooled_counts_by_sequence.csv",
+      "filename": "Penta-47x27K_GEX_normalized_pooled_counts_by_sequence.csv",
+      "url": "https://huggingface.co/datasets/therna/Penta-47x27K/resolve/d3f69477c9e45e033a5c2fe9de62087e172c30d9/Penta-47x27K_GEX_normalized_pooled_counts_by_sequence.csv",
+      "bytes": 25059155,
+      "sha256": "97e206e49f31ac160b3a1cded71d4a732f2442c6cd6e2e1e9415d6fb9292bc51",
+      "access": "PUBLIC_DIRECT",
+      "role": "AUTHOR_RELEASED_NORMALIZED_MEASUREMENT",
+      "pinned_revision": "d3f69477c9e45e033a5c2fe9de62087e172c30d9"
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "F157____PANC-1__24h",
+      "task_uid": "utr_18cb4c9502e6584f",
+      "cell": "PANC-1",
+      "split_bundle_path": "resources/splits_penta/utr_18cb4c9502e6584f.csv.gz",
+      "split_sha256": "dec7417506c196a167da0306744d50ebc7353762865dd9eae0bb90bbcd0fa365",
+      "historical_iid_sha256": "dbdb248ae772b27d97fb0f1ab51a7d6224c8fea9a6c52e6c9148b41fae318584",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F157____SW48__24h",
+      "task_uid": "utr_1b0a9957a7ef5be8",
+      "cell": "SW48",
+      "split_bundle_path": "resources/splits_penta/utr_1b0a9957a7ef5be8.csv.gz",
+      "split_sha256": "2f2d05d39b876daf16381e6bb572e31c477c227803e9adb372d48ce61bf4ada8",
+      "historical_iid_sha256": "b6e7adb526ad7b7eb49bec0c055a223b744d882ee28c54ab7d977f3927f96a84",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F157____LS_180__24h",
+      "task_uid": "utr_23f50b2e3997c378",
+      "cell": "LS_180",
+      "split_bundle_path": "resources/splits_penta/utr_23f50b2e3997c378.csv.gz",
+      "split_sha256": "4bf529b11ecc2471a3be25c65264bec6591502ee6498401c6ead4c206d2691ad",
+      "historical_iid_sha256": "5f73f57076200fd922771c294c83288182ec217355f8a9cf5ae1cb30657efe49",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F157____HEC-1-A__24h",
+      "task_uid": "utr_3f5ade8127f39bd8",
+      "cell": "HEC-1-A",
+      "split_bundle_path": "resources/splits_penta/utr_3f5ade8127f39bd8.csv.gz",
+      "split_sha256": "bc5d40e0e4887b60d77c9af0a483a5f69d1c6450b87f81b7ee3b60ae47c67fe5",
+      "historical_iid_sha256": "51e19138dc1d636ea11452c0b0140f27028697f847125ce304f7eb9aa06878d9",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F157____NCI-H2122__24h",
+      "task_uid": "utr_42aac7df42d87905",
+      "cell": "NCI-H2122",
+      "split_bundle_path": "resources/splits_penta/utr_42aac7df42d87905.csv.gz",
+      "split_sha256": "c96f22a7936940cfb25d7d60a2c0df0d456abd902685df38c46599f85e289e9b",
+      "historical_iid_sha256": "fef3aca9d2bd7419c9222ff0903cffe242ff2c1c34daa29440e8f1ec2b6af9f3",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F157____HT-29__24h",
+      "task_uid": "utr_4766e779393c9537",
+      "cell": "HT-29",
+      "split_bundle_path": "resources/splits_penta/utr_4766e779393c9537.csv.gz",
+      "split_sha256": "97613467ee0d6453637032edbb78cd18ebb1ccda4d6b8a4c5c6a432c6134439d",
+      "historical_iid_sha256": "44c40af0c391df60777e5e5601f90263c0346b1309cf9f870c69f651134bdb95",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F157____BT-474__24h",
+      "task_uid": "utr_4e12b239f00d3656",
+      "cell": "BT-474",
+      "split_bundle_path": "resources/splits_penta/utr_4e12b239f00d3656.csv.gz",
+      "split_sha256": "b145b5f669fd6bf5accc2db0e1ccc0a844f506e0924cfc1618cf6d6e2b115a91",
+      "historical_iid_sha256": "04c6d35d9d2241ebfdeb941e2ad8b1d8a45b90f1a1780baedcb4d0fbc3ba34a5",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F157____SW480__24h",
+      "task_uid": "utr_52e4287c9a2f16c0",
+      "cell": "SW480",
+      "split_bundle_path": "resources/splits_penta/utr_52e4287c9a2f16c0.csv.gz",
+      "split_sha256": "de651050fc7e074a42d10675505eba104c1824a77ef864a92b38258f6489c78a",
+      "historical_iid_sha256": "169d21e026d2205420a75a599f03ee3d634de915f42ab5e46d798557f25faead",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F157____LoVo__24h",
+      "task_uid": "utr_71545ec9d88f22af",
+      "cell": "LoVo",
+      "split_bundle_path": "resources/splits_penta/utr_71545ec9d88f22af.csv.gz",
+      "split_sha256": "07a4f72747ddfc2db04c6776effb7967183228f9ce22a63ce1e47453f081c1d5",
+      "historical_iid_sha256": "ed5acd619b7f746350ba16814180c5862de6fe923e84451ede2c1ea59c8bcdd3",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F157____NCI-H23__24h",
+      "task_uid": "utr_86e4b989c4d89eff",
+      "cell": "NCI-H23",
+      "split_bundle_path": "resources/splits_penta/utr_86e4b989c4d89eff.csv.gz",
+      "split_sha256": "e7f8c94f62521dd1f612573fd4f65e05de641e7f12945fede3b353dd129acd5d",
+      "historical_iid_sha256": "669b64fa82557ddae8ab33bfaee46450a4846a2a98ad4d36b9ad0bb7f69af127",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F157____NCI-H460__24h",
+      "task_uid": "utr_99cc430be4587c7e",
+      "cell": "NCI-H460",
+      "split_bundle_path": "resources/splits_penta/utr_99cc430be4587c7e.csv.gz",
+      "split_sha256": "1ea08fe34047e9f7b1410d8814017aa4ea579241b12c24f7bd0abfd96be9c8e9",
+      "historical_iid_sha256": "47b01f9c3c35b21bb913be1750100fad3903818bf87ad7fc2f66a86796a327ca",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F157____NCI-H2030__24h",
+      "task_uid": "utr_9a1238c897ad7a87",
+      "cell": "NCI-H2030",
+      "split_bundle_path": "resources/splits_penta/utr_9a1238c897ad7a87.csv.gz",
+      "split_sha256": "0f91b67c047b5fa4753d15a2469a850a8c5263f30d4f9e98ab6e8d3fb6facd29",
+      "historical_iid_sha256": "78a7d623e8141edb62573eb82e1421966bf9b7387d6717430fc425abcd1d3974",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F157____HCT15__24h",
+      "task_uid": "utr_b0c59401c88c5811",
+      "cell": "HCT15",
+      "split_bundle_path": "resources/splits_penta/utr_b0c59401c88c5811.csv.gz",
+      "split_sha256": "a1a3a4f6550e6a5a22b8c0cee34b43b1685435f79c4752b3ed94ce39d8ead721",
+      "historical_iid_sha256": "a6f940384b35c809bf2b5f7a32e3bfb7946bc0339ada2807fc473ec15a416448",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F157____NCI-H1573__24h",
+      "task_uid": "utr_c7dab2e1993d84cb",
+      "cell": "NCI-H1573",
+      "split_bundle_path": "resources/splits_penta/utr_c7dab2e1993d84cb.csv.gz",
+      "split_sha256": "0e73b2319e1c060b9a3567c07f659d188b559802ff04f9031909878bb0fb3b59",
+      "historical_iid_sha256": "ca39f9db8a5d29f29cc4adc65a246cc2cd91ce7f3044ce0168518a1c9e34f110",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F157____SW1417__24h",
+      "task_uid": "utr_cad669ae279bbb8b",
+      "cell": "SW1417",
+      "split_bundle_path": "resources/splits_penta/utr_cad669ae279bbb8b.csv.gz",
+      "split_sha256": "741e99997c69a802f00a6fc41cb8e4ecb2204b1f928a473d38ec731f35b73b8e",
+      "historical_iid_sha256": "98903015cc77e12f6f086be390f0adc8e7b10132517e9220583f0f3c1c768be3",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F157____KATO_III__24h",
+      "task_uid": "utr_e936f0d29079c40e",
+      "cell": "KATO_III",
+      "split_bundle_path": "resources/splits_penta/utr_e936f0d29079c40e.csv.gz",
+      "split_sha256": "edc54137d48404dbd03b499b8bb1e5837259c5a4607a40783e5091d22eb40fc7",
+      "historical_iid_sha256": "3e2e1348945facce934ce648c3f6b2459fd59a765f6b2577bae3d74017b65041",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    }
+  ],
+  "label_unit": "ln1p normalized expression",
+  "source_QC": "DNA_T0>=600; canonical unique50nt; E24>0",
+  "label_formula": "ln(1+E24)",
+  "admission_policy": "Preserve previously approved cell list; prior dev-performance-based admission NOT rerun; no training",
+  "split_policy": "REUSE_EXACT_RELEASED_FIXED_IID_ARTIFACT; DO_NOT_REGENERATE_GLOBAL_ALLOCATOR; PRESERVE_PENTA_LOCKBOX",
+  "training": false
+}

@@ -1,0 +1,10 @@
+{
+  "assets": [],
+  "required_unresolved": [
+    {
+      "source_id": "source_DAG_pending",
+      "status": "NOT_IMPLEMENTED",
+      "reason": "Outside B1 pilot implementation; no local historical fallback."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "path": "integrations/maputr/build_maputr_public.py",
+    "sha256": "31e2d8087fef59f640c247677d2e9c2d0dc5420dc1118f4c02e8c213a71e83bf",
+    "provenance": "researcher supplied or original portable adapter; upstream data repositories are not vendored executable code"
+  },
+  {
+    "path": "integrations/maputr/finalize_tasks.py",
+    "sha256": "153907468e96f9bbbc0bad4916714dc8fdde815cb95c2bd9a53815baa40de554",
+    "provenance": "researcher supplied or original portable adapter; upstream data repositories are not vendored executable code"
+  },
+  {
+    "path": "integrations/maputr/run.sh",
+    "sha256": "fd8ec38cd6f9b36b86ded2f1bb438dd291d5a94a8aa10f6dd218e1bb1345ecb6",
+    "provenance": "researcher supplied or original portable adapter; upstream data repositories are not vendored executable code"
+  },
+  {
+    "path": "integrations/maputr/run_public_build.sh",
+    "sha256": "ee67839d7aff9c4dc3a16fc2966726453f72e59f0a2f9b8b766da71d431560bf",
+    "provenance": "researcher supplied or original portable adapter; upstream data repositories are not vendored executable code"
+  },
+  {
+    "path": "integrations/maputr/verify_public_build.py",
+    "sha256": "8e38cc61ac5831625330548585712c0c46225f0c8101106c465a7ee39f761ecd",
+    "provenance": "researcher supplied or original portable adapter; upstream data repositories are not vendored executable code"
+  },
+  {
+    "path": "integrations/sabeti/build_sabeti_official_datasets.py",
+    "sha256": "35b708e1c3ff142023827176692178e7f176649ed526fee13cc3e92fd1443fee",
+    "provenance": "researcher supplied or original portable adapter; upstream data repositories are not vendored executable code"
+  },
+  {
+    "path": "integrations/sabeti/fetch_minimal.py",
+    "sha256": "639c5959cd75d6cf49dcf07a06d2662bdb8954e81b477d6f635e781238a3071e",
+    "provenance": "researcher supplied or original portable adapter; upstream data repositories are not vendored executable code"
+  },
+  {
+    "path": "integrations/sabeti/fetch_sabeti_public_sources.sh",
+    "sha256": "6a1442b6eb73f79e191b242f9b831da8fb9c47cd72a2e574089e090356a958a9",
+    "provenance": "researcher supplied or original portable adapter; upstream data repositories are not vendored executable code"
+  },
+  {
+    "path": "integrations/sabeti/finalize_tasks.py",
+    "sha256": "3ad59b37aab7485e271c70ba3c09128f6cf469d93fcf67d03a0b380e26b87938",
+    "provenance": "researcher supplied or original portable adapter; upstream data repositories are not vendored executable code"
+  },
+  {
+    "path": "integrations/sabeti/run.sh",
+    "sha256": "b17f3237c827b49e0a1be6c5c2246c5c5b9327733bc6ad042f95c6bc6153d24e",
+    "provenance": "researcher supplied or original portable adapter; upstream data repositories are not vendored executable code"
+  },
+  {
+    "path": "integrations/sabeti/verify_sabeti_sources.py",
+    "sha256": "9325216df17516e8ea70643208b51c72894a2f995d9c0a49df570cbf7399052b",
+    "provenance": "researcher supplied or original portable adapter; upstream data repositories are not vendored executable code"
+  },
+  {
+    "path": "integrations/danio/process_zb_5utr_mpra_tpm.py",
+    "sha256": "887553dff7b811fed497b3a54aad0b4eefbc7e048606ac302b7e1414c0b686b1",
+    "provenance": "researcher supplied or original portable adapter; upstream data repositories are not vendored executable code"
+  },
+  {
+    "path": "integrations/rabani_native_median/gse106677_decay_pipeline.py",
+    "sha256": "398a9d0d30c6807ce16fa2259ccac82e96ccd585ad26443a9f4da7d87ca02053",
+    "provenance": "researcher supplied or original portable adapter; upstream data repositories are not vendored executable code"
+  },
+  {
+    "path": "integrations/rabani_native_median/run.sh",
+    "sha256": "cda496ef7ccf42b8b78856c81b7641b2b671a45e68696078f93e48b4e626eb49",
+    "provenance": "researcher supplied or original portable adapter; upstream data repositories are not vendored executable code"
+  }
+]

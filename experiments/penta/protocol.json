@@ -1,0 +1,10 @@
+{
+  "experiment": "penta",
+  "implementation": "NOT_IMPLEMENTED",
+  "tasks": [],
+  "status": "BLOCKED_PROTECTED",
+  "read_build_only": true,
+  "no_QC_execution": true,
+  "no_public_release": true,
+  "blocking_evidence": "Empty interface only; no source table, sample identity, label, split or oracle acquisition."
+}

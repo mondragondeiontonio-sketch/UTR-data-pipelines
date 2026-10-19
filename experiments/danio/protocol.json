@@ -1,0 +1,63 @@
+{
+  "experiment": "danio",
+  "implementation": "NOT_IMPLEMENTED",
+  "tasks": [
+    {
+      "task_uid": "utr_4365bc70cf597993",
+      "task_id": "F131____z_log2_MRL_6hpf",
+      "cell": "embryo",
+      "UTR": "5UTR",
+      "label_formula": "log2(author MRL_6hpf)",
+      "unit": "log2 mean ribosome load",
+      "split_action": "REUSED_EXACT_ONLY_HISTORICAL_FOLDS",
+      "seed": 42,
+      "split_backend": "G3B_GLOBAL_COUNT_BALANCED_RANDOM_GROUP_ALLOCATION",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_552151de58f3d5d4",
+      "task_id": "F131____z_log2_MRL_2hpf",
+      "cell": "embryo",
+      "UTR": "5UTR",
+      "label_formula": "log2(author MRL_2hpf)",
+      "unit": "log2 mean ribosome load",
+      "split_action": "REUSED_EXACT_ONLY_HISTORICAL_FOLDS",
+      "seed": 42,
+      "split_backend": "G3B_GLOBAL_COUNT_BALANCED_RANDOM_GROUP_ALLOCATION",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_c83c0a3879ce010a",
+      "task_id": "F131____z_log2_MRL_4hpf",
+      "cell": "embryo",
+      "UTR": "5UTR",
+      "label_formula": "log2(author MRL_4hpf)",
+      "unit": "log2 mean ribosome load",
+      "split_action": "REUSED_EXACT_ONLY_HISTORICAL_FOLDS",
+      "seed": 42,
+      "split_backend": "G3B_GLOBAL_COUNT_BALANCED_RANDOM_GROUP_ALLOCATION",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_efd851827d31d258",
+      "task_id": "F131____z_log2_MRL_10hpf",
+      "cell": "embryo",
+      "UTR": "5UTR",
+      "label_formula": "log2(author MRL_10hpf)",
+      "unit": "log2 mean ribosome load",
+      "split_action": "REUSED_EXACT_ONLY_HISTORICAL_FOLDS",
+      "seed": 42,
+      "split_backend": "G3B_GLOBAL_COUNT_BALANCED_RANDOM_GROUP_ALLOCATION",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    }
+  ],
+  "status": "BLOCKED_REQUIRED_ASSET",
+  "read_build_only": true,
+  "no_QC_execution": true,
+  "no_public_release": true,
+  "blocking_evidence": "DaniO5P author code and Mendeley data DOI rf98wbhzgf.1 located; exact Annadata measurements and approved cell/timepoint/sequence boundary QC not file-verified; global count allocator dependencies."
+}

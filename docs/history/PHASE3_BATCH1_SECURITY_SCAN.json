@@ -1,0 +1,19 @@
+{
+  "status": "BATCH1_CODE_ONLY_SCOPE_SCAN_PASS",
+  "source_tree": "PASS",
+  "compile_and_shell_syntax": "PASS",
+  "tests": 61,
+  "preexisting_tests_passed": 49,
+  "new_tests_passed": 12,
+  "privacy_findings": [],
+  "excluded25_inventory_locator_check": "ABSENT_FROM_PUBLIC_FILES",
+  "mixed_scope_originals": "NOT_PUBLISHED",
+  "original_code_license": "MIT_ONLY_FOR_REVIEWED_AND_FRESH_ORIGINAL_CODE",
+  "upstream_code_vendored": false,
+  "scientific_tables_in_code_candidate": false,
+  "penta": "PROTECTED_EMPTY_INTERFACE_NO_LOCKBOX_READ_OR_HASH_LIST",
+  "git_index_objects_history": "NOT_RUN_NO_GIT_ACTION_AUTHORIZED",
+  "scientific_promotion": false,
+  "training": false,
+  "github_push": false
+}

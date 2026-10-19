@@ -1,0 +1,24 @@
+{
+  "assets": [
+    {
+      "source_id": "GSE217518_SH_U3_Raw.csv.gz",
+      "filename": "GSE217518_SH_U3_Raw.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE217nnn/GSE217518/suppl/GSE217518_SH_U3_Raw.csv.gz",
+      "sha256": "9a18daac6cc9abb5b1dddf46c748eb1275711cf15bf4f2fedf0f4fc7756d4336",
+      "bytes": 205453,
+      "access": "PUBLIC_DIRECT",
+      "rights": "DOWNLOAD_ONLY; NO_DATA_REDISTRIBUTION"
+    },
+    {
+      "source_id": "SHdiNT_U3.csv",
+      "filename": "SHdiNT_U3.csv",
+      "url": "https://raw.githubusercontent.com/chienlinglin/modeling-UTR-variants-stability/main/Figure4/datatable/SHdiNT_U3.csv",
+      "sha256": "b34170cad076882ce43b1f2c0d4e1e0cfe9b688d5f5c92d7ee69de289f0a400d",
+      "bytes": 1198197,
+      "access": "PUBLIC_DIRECT",
+      "rights": "DOWNLOAD_ONLY; NO_DATA_REDISTRIBUTION"
+    }
+  ],
+  "required_unresolved": [],
+  "blocked_HEK_dependency": "HEK author endpoint-to-full-sequence/cohort dependency closure not established"
+}

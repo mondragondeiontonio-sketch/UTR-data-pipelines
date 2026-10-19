@@ -1,0 +1,767 @@
+[
+  {
+    "\ufefftask_uid": "utr_0338603290677589",
+    "task_id": "F018____stability_label",
+    "family": "rabani",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_06730c0fd2b2c365",
+    "task_id": "F028____half_life_min",
+    "family": "su",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "F029 passes; F028 still lacks complete author sequence/identity and source-based full cohort rule closure.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_1130e1a97994ed7c",
+    "task_id": "F158____AsPC-1",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_147ba43b40581719",
+    "task_id": "F132____label_used",
+    "family": "yeast_leaders",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Native11027 meanYFP annotated version replays locally. Current old85 task is9382 RankGauss, not the same label/cohort; public supplement and native version mapping remain incomplete.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_1526f77027343df9",
+    "task_id": "F158____A549",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_18cb4c9502e6584f",
+    "task_id": "F157____PANC-1__24h",
+    "family": "penta",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_1b0a9957a7ef5be8",
+    "task_id": "F157____SW48__24h",
+    "family": "penta",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_23f50b2e3997c378",
+    "task_id": "F157____LS_180__24h",
+    "family": "penta",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_24f47fb068f56aa5",
+    "task_id": "F158____A498",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_264c8f79f3924a61",
+    "task_id": "F004____mrna_stability",
+    "family": "david",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_285512dfbedddada",
+    "task_id": "F158____LOX-IMVI",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_2c6d4fc8ed1c8fb4",
+    "task_id": "F141__human__rl",
+    "family": "sample",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Eight-library download member/trim/depth predicates and original cohort closure are not yet independently rebuilt; old read-weighted scripts cannot replace approved AM.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_37e2e93b3a917f69",
+    "task_id": "F158____RPMI-7951",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_39684b30546bb820",
+    "task_id": "F158____LS_180",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_3b29ef424bb366da",
+    "task_id": "F158____LoVo",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_3ed151a3f431c0fc",
+    "task_id": "F158____KATO_III",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_3f5ade8127f39bd8",
+    "task_id": "F157____HEC-1-A__24h",
+    "family": "penta",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_40d4d205807b82c4",
+    "task_id": "F158____NCI-H460",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_42aac7df42d87905",
+    "task_id": "F157____NCI-H2122__24h",
+    "family": "penta",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_4365bc70cf597993",
+    "task_id": "F131____z_log2_MRL_6hpf",
+    "family": "danio",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Actual5UTR four-timepoint source/AnnData QC has not been file-verified. Supplied Rabani directory does not resolve this family.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_4685ccfa050a7d42",
+    "task_id": "F158____SW480",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_4766e779393c9537",
+    "task_id": "F157____HT-29__24h",
+    "family": "penta",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_488fa11a9c26c38c",
+    "task_id": "F141__no_uaugs__rl",
+    "family": "sample",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Eight-library download member/trim/depth predicates and original cohort closure are not yet independently rebuilt; old read-weighted scripts cannot replace approved AM.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_48dffbe6728f694f",
+    "task_id": "F012A_REF",
+    "family": "maputr",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Allele identity/construct source and PASS3 raw UMI joins still need portable public reconstruction; old log2 or quantile script is not approved ln own-allele replicate mean.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_4e12b239f00d3656",
+    "task_id": "F157____BT-474__24h",
+    "family": "penta",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_52e4287c9a2f16c0",
+    "task_id": "F157____SW480__24h",
+    "family": "penta",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_552151de58f3d5d4",
+    "task_id": "F131____z_log2_MRL_2hpf",
+    "family": "danio",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Actual5UTR four-timepoint source/AnnData QC has not been file-verified. Supplied Rabani directory does not resolve this family.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_555c7286f453dfb9",
+    "task_id": "F158____H4",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_5a049440e3b41575",
+    "task_id": "F024____log2FC_HMEC",
+    "family": "sabeti",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Need public source-to-variant/ref-alt insert and fixed reporter map, plus current observation aggregation; local long table is not public-source proof.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_5a7ff7a1194714c8",
+    "task_id": "F021____log2FC_GM12878",
+    "family": "sabeti",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Need public source-to-variant/ref-alt insert and fixed reporter map, plus current observation aggregation; local long table is not public-source proof.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_61ba96d27ad9f6a9",
+    "task_id": "F127____rl",
+    "family": "castillo",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_6293fea4a336d35e",
+    "task_id": "F022____log2FC_HEK293FT",
+    "family": "sabeti",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Need public source-to-variant/ref-alt insert and fixed reporter map, plus current observation aggregation; local long table is not public-source proof.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_62b5340faa5e0892",
+    "task_id": "F158____SW_900",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_638b4d2805b867dc",
+    "task_id": "F158____Hs_766T",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_63ab67668281f4ba",
+    "task_id": "F158____MIA_PaCa-2",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_645938c56752ff4d",
+    "task_id": "F158____NCI-H23",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_661d7e8d730a56dd",
+    "task_id": "F158____hTERT-HPNE",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_6cd24f44734a66b4",
+    "task_id": "F141__random__rl",
+    "family": "sample",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Eight-library download member/trim/depth predicates and original cohort closure are not yet independently rebuilt; old read-weighted scripts cannot replace approved AM.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_71545ec9d88f22af",
+    "task_id": "F157____LoVo__24h",
+    "family": "penta",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_72c1b8569dc51016",
+    "task_id": "F158____A-427",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_7b5160f81040ffb2",
+    "task_id": "F139____rl",
+    "family": "sample",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Eight-library download member/trim/depth predicates and original cohort closure are not yet independently rebuilt; old read-weighted scripts cannot replace approved AM.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_7d8657cef969ddef",
+    "task_id": "F158____A-172",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_809c61add2e7309f",
+    "task_id": "F158____SW48",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_858c00fea036e5c4",
+    "task_id": "F010A_ALT",
+    "family": "maputr",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Allele identity/construct source and PASS3 raw UMI joins still need portable public reconstruction; old log2 or quantile script is not approved ln own-allele replicate mean.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_85982374611f6ed4",
+    "task_id": "F011A_REF",
+    "family": "maputr",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Allele identity/construct source and PASS3 raw UMI joins still need portable public reconstruction; old log2 or quantile script is not approved ln own-allele replicate mean.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_86e4b989c4d89eff",
+    "task_id": "F157____NCI-H23__24h",
+    "family": "penta",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_8877d1012c1e9750",
+    "task_id": "F130____rl",
+    "family": "castillo",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_89bc8436eb3cec18",
+    "task_id": "F141__with_uaugs__rl",
+    "family": "sample",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Eight-library download member/trim/depth predicates and original cohort closure are not yet independently rebuilt; old read-weighted scripts cannot replace approved AM.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_8aa3daf4790ed43e",
+    "task_id": "F029____half_life_min",
+    "family": "su",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_8bfed641421abdf9",
+    "task_id": "F158____HT-29",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_8e07500a4abd1d01",
+    "task_id": "F129____rl",
+    "family": "castillo",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "N25 combined-total>=100 produces168279, current113199. At-least-one-rep>=100 matches count but is an unconfirmed hypothesis; no old identity whitelist used.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_9740f331580fef6d",
+    "task_id": "F158____NCI-H2030",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_99cc430be4587c7e",
+    "task_id": "F157____NCI-H460__24h",
+    "family": "penta",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_9a1238c897ad7a87",
+    "task_id": "F157____NCI-H2030__24h",
+    "family": "penta",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_a1c09bda5d5a19b6",
+    "task_id": "F005____mrna_stability",
+    "family": "david",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_a2759395ddafc104",
+    "task_id": "F136____rl",
+    "family": "sample",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Eight-library download member/trim/depth predicates and original cohort closure are not yet independently rebuilt; old read-weighted scripts cannot replace approved AM.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_a375a7b259295e9c",
+    "task_id": "F158____NCI-H2122",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_a69fff5d927d6124",
+    "task_id": "F158____HOP62",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_aeb310a32704b736",
+    "task_id": "F011A_ALT",
+    "family": "maputr",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Allele identity/construct source and PASS3 raw UMI joins still need portable public reconstruction; old log2 or quantile script is not approved ln own-allele replicate mean.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_b06568998b992267",
+    "task_id": "F128____rl",
+    "family": "castillo",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_b0c59401c88c5811",
+    "task_id": "F157____HCT15__24h",
+    "family": "penta",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_b42571cd40f19a04",
+    "task_id": "F158____PANC-1",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_b4746eeacd4c33d5",
+    "task_id": "F019____stability_label",
+    "family": "rabani",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_beca0c269979fd98",
+    "task_id": "F158____J82",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_c7dab2e1993d84cb",
+    "task_id": "F157____NCI-H1573__24h",
+    "family": "penta",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_c83c0a3879ce010a",
+    "task_id": "F131____z_log2_MRL_4hpf",
+    "family": "danio",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Actual5UTR four-timepoint source/AnnData QC has not been file-verified. Supplied Rabani directory does not resolve this family.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_cad669ae279bbb8b",
+    "task_id": "F157____SW1417__24h",
+    "family": "penta",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_cf89f2348f5842dc",
+    "task_id": "F158____NCI-H1792",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_d5dfa822e3a0dab7",
+    "task_id": "F012A_ALT",
+    "family": "maputr",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Allele identity/construct source and PASS3 raw UMI joins still need portable public reconstruction; old log2 or quantile script is not approved ln own-allele replicate mean.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_d64d4f22b55a1532",
+    "task_id": "F141__controls__rl",
+    "family": "sample",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Eight-library download member/trim/depth predicates and original cohort closure are not yet independently rebuilt; old read-weighted scripts cannot replace approved AM.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_d864b371bb7d2fbe",
+    "task_id": "F158____C-33A",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_e2b95226185b2b10",
+    "task_id": "F023____log2FC_HEPG2",
+    "family": "sabeti",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Need public source-to-variant/ref-alt insert and fixed reporter map, plus current observation aggregation; local long table is not public-source proof.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_e2e6e5f467164d3a",
+    "task_id": "F158____BT-474",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_e936f0d29079c40e",
+    "task_id": "F157____KATO_III__24h",
+    "family": "penta",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_ea0f7e0f771b6ff4",
+    "task_id": "F010A_REF",
+    "family": "maputr",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Allele identity/construct source and PASS3 raw UMI joins still need portable public reconstruction; old log2 or quantile script is not approved ln own-allele replicate mean.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_efd851827d31d258",
+    "task_id": "F131____z_log2_MRL_10hpf",
+    "family": "danio",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Actual5UTR four-timepoint source/AnnData QC has not been file-verified. Supplied Rabani directory does not resolve this family.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_f3dd4c26f4a2aa3a",
+    "task_id": "F140____rl",
+    "family": "sample",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Eight-library download member/trim/depth predicates and original cohort closure are not yet independently rebuilt; old read-weighted scripts cannot replace approved AM.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_f46c3034b88793fe",
+    "task_id": "F026____log2FC_SKNSH",
+    "family": "sabeti",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Need public source-to-variant/ref-alt insert and fixed reporter map, plus current observation aggregation; local long table is not public-source proof.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_f86f305e496d5431",
+    "task_id": "F025____log2FC_K562",
+    "family": "sabeti",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Need public source-to-variant/ref-alt insert and fixed reporter map, plus current observation aggregation; local long table is not public-source proof.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_fa812688da7c80be",
+    "task_id": "F158____SW_1271",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_fd0450063f819f2e",
+    "task_id": "F158____C32",
+    "family": "tria",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_4bc9bba9ab45f17f",
+    "task_id": "F133____growth_rate",
+    "family": "yeast_random",
+    "status": "PUBLIC_END_TO_END_VERIFIED",
+    "reason": "",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_6b5f576169374ec0",
+    "task_id": "F020____half_life",
+    "family": "geisberg",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Hours unit accepted; supplied annotated21244 layer replays locally. Public GEO lacks authenticated sequences, supplied map/precision source not public-download-verified.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_15f4f2685e73ee3b",
+    "task_id": "F017____stability_score_36h_vs_0h",
+    "family": "virus197",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Specified matrices and native label code packaged in separate reviewed candidate; secondary196277 full rows do not independently close to3059 approved QC sequences; hosting/download not yet verified.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  },
+  {
+    "\ufefftask_uid": "utr_8b56610157c9069b",
+    "task_id": "F027____stability_score_36h_vs_0h",
+    "family": "virus197",
+    "status": "NOT_PUBLIC_END_TO_END_VERIFIED",
+    "reason": "Specified matrices and native label code packaged in separate reviewed candidate; secondary196277 full rows do not independently close to3059 approved QC sequences; hosting/download not yet verified.",
+    "active_benchmark_promoted": "False",
+    "training": "False"
+  }
+]

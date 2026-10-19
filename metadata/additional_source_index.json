@@ -1,0 +1,142 @@
+[
+  {
+    "experiment": "castillo",
+    "original_shell_basename": "run_all.sh",
+    "original_shell_code_sha256": "b404ebc78262ef5da20b56562873d3ffb43ec44887d067542351439492ef1def",
+    "source_only_shell": "legacy/permitted_original_code/b404ebc78262ef5d/run_all.sh",
+    "shell_change": "Unconditional exit3 inserted; original body byte-preserved",
+    "historical_dependencies": "experiments/castillo/legacy_requirements.lock",
+    "dependencies_source_sha256": "f642bb0f9f8fb855e5da8d4bfb775c62b14ba50e97bbb40b7d1a71b334f8130d",
+    "runtime_status": "LEGACY_PYTHON310; NOT_INSTALLED_OR_EXECUTED_IN_PHASE12"
+  },
+  {
+    "experiment": "danio",
+    "original_shell_basename": "run_all.sh",
+    "original_shell_code_sha256": "b404ebc78262ef5da20b56562873d3ffb43ec44887d067542351439492ef1def",
+    "source_only_shell": "legacy/permitted_original_code/b404ebc78262ef5d/run_all.sh",
+    "shell_change": "Unconditional exit3 inserted; original body byte-preserved",
+    "historical_dependencies": "experiments/danio/legacy_requirements.lock",
+    "dependencies_source_sha256": "f642bb0f9f8fb855e5da8d4bfb775c62b14ba50e97bbb40b7d1a71b334f8130d",
+    "runtime_status": "LEGACY_PYTHON310; NOT_INSTALLED_OR_EXECUTED_IN_PHASE12"
+  },
+  {
+    "experiment": "david",
+    "original_shell_basename": "run_all.sh",
+    "original_shell_code_sha256": "b404ebc78262ef5da20b56562873d3ffb43ec44887d067542351439492ef1def",
+    "source_only_shell": "legacy/permitted_original_code/b404ebc78262ef5d/run_all.sh",
+    "shell_change": "Unconditional exit3 inserted; original body byte-preserved",
+    "historical_dependencies": "experiments/david/legacy_requirements.lock",
+    "dependencies_source_sha256": "f642bb0f9f8fb855e5da8d4bfb775c62b14ba50e97bbb40b7d1a71b334f8130d",
+    "runtime_status": "LEGACY_PYTHON310; NOT_INSTALLED_OR_EXECUTED_IN_PHASE12"
+  },
+  {
+    "experiment": "geisberg",
+    "original_shell_basename": "run_all.sh",
+    "original_shell_code_sha256": "b404ebc78262ef5da20b56562873d3ffb43ec44887d067542351439492ef1def",
+    "source_only_shell": "legacy/permitted_original_code/b404ebc78262ef5d/run_all.sh",
+    "shell_change": "Unconditional exit3 inserted; original body byte-preserved",
+    "historical_dependencies": "experiments/geisberg/legacy_requirements.lock",
+    "dependencies_source_sha256": "f642bb0f9f8fb855e5da8d4bfb775c62b14ba50e97bbb40b7d1a71b334f8130d",
+    "runtime_status": "LEGACY_PYTHON310; NOT_INSTALLED_OR_EXECUTED_IN_PHASE12"
+  },
+  {
+    "experiment": "maputr",
+    "original_shell_basename": "run_all.sh",
+    "original_shell_code_sha256": "b404ebc78262ef5da20b56562873d3ffb43ec44887d067542351439492ef1def",
+    "source_only_shell": "legacy/permitted_original_code/b404ebc78262ef5d/run_all.sh",
+    "shell_change": "Unconditional exit3 inserted; original body byte-preserved",
+    "historical_dependencies": "experiments/maputr/legacy_requirements.lock",
+    "dependencies_source_sha256": "f642bb0f9f8fb855e5da8d4bfb775c62b14ba50e97bbb40b7d1a71b334f8130d",
+    "runtime_status": "LEGACY_PYTHON310; NOT_INSTALLED_OR_EXECUTED_IN_PHASE12"
+  },
+  {
+    "experiment": "rabani",
+    "original_shell_basename": "run_all.sh",
+    "original_shell_code_sha256": "b404ebc78262ef5da20b56562873d3ffb43ec44887d067542351439492ef1def",
+    "source_only_shell": "legacy/permitted_original_code/b404ebc78262ef5d/run_all.sh",
+    "shell_change": "Unconditional exit3 inserted; original body byte-preserved",
+    "historical_dependencies": "experiments/rabani/legacy_requirements.lock",
+    "dependencies_source_sha256": "f642bb0f9f8fb855e5da8d4bfb775c62b14ba50e97bbb40b7d1a71b334f8130d",
+    "runtime_status": "LEGACY_PYTHON310; NOT_INSTALLED_OR_EXECUTED_IN_PHASE12"
+  },
+  {
+    "experiment": "sabeti",
+    "original_shell_basename": "run_all.sh",
+    "original_shell_code_sha256": "b404ebc78262ef5da20b56562873d3ffb43ec44887d067542351439492ef1def",
+    "source_only_shell": "legacy/permitted_original_code/b404ebc78262ef5d/run_all.sh",
+    "shell_change": "Unconditional exit3 inserted; original body byte-preserved",
+    "historical_dependencies": "experiments/sabeti/legacy_requirements.lock",
+    "dependencies_source_sha256": "f642bb0f9f8fb855e5da8d4bfb775c62b14ba50e97bbb40b7d1a71b334f8130d",
+    "runtime_status": "LEGACY_PYTHON310; NOT_INSTALLED_OR_EXECUTED_IN_PHASE12"
+  },
+  {
+    "experiment": "sample",
+    "original_shell_basename": "run_all.sh",
+    "original_shell_code_sha256": "b404ebc78262ef5da20b56562873d3ffb43ec44887d067542351439492ef1def",
+    "source_only_shell": "legacy/permitted_original_code/b404ebc78262ef5d/run_all.sh",
+    "shell_change": "Unconditional exit3 inserted; original body byte-preserved",
+    "historical_dependencies": "experiments/sample/legacy_requirements.lock",
+    "dependencies_source_sha256": "f642bb0f9f8fb855e5da8d4bfb775c62b14ba50e97bbb40b7d1a71b334f8130d",
+    "runtime_status": "LEGACY_PYTHON310; NOT_INSTALLED_OR_EXECUTED_IN_PHASE12"
+  },
+  {
+    "experiment": "su",
+    "original_shell_basename": "run_all.sh",
+    "original_shell_code_sha256": "b404ebc78262ef5da20b56562873d3ffb43ec44887d067542351439492ef1def",
+    "source_only_shell": "legacy/permitted_original_code/b404ebc78262ef5d/run_all.sh",
+    "shell_change": "Unconditional exit3 inserted; original body byte-preserved",
+    "historical_dependencies": "experiments/su/legacy_requirements.lock",
+    "dependencies_source_sha256": "f642bb0f9f8fb855e5da8d4bfb775c62b14ba50e97bbb40b7d1a71b334f8130d",
+    "runtime_status": "LEGACY_PYTHON310; NOT_INSTALLED_OR_EXECUTED_IN_PHASE12"
+  },
+  {
+    "experiment": "tria",
+    "original_shell_basename": "run_all.sh",
+    "original_shell_code_sha256": "b404ebc78262ef5da20b56562873d3ffb43ec44887d067542351439492ef1def",
+    "source_only_shell": "legacy/permitted_original_code/b404ebc78262ef5d/run_all.sh",
+    "shell_change": "Unconditional exit3 inserted; original body byte-preserved",
+    "historical_dependencies": "experiments/tria/legacy_requirements.lock",
+    "dependencies_source_sha256": "f642bb0f9f8fb855e5da8d4bfb775c62b14ba50e97bbb40b7d1a71b334f8130d",
+    "runtime_status": "LEGACY_PYTHON310; NOT_INSTALLED_OR_EXECUTED_IN_PHASE12"
+  },
+  {
+    "experiment": "virus197",
+    "original_shell_basename": "run_all.sh",
+    "original_shell_code_sha256": "b404ebc78262ef5da20b56562873d3ffb43ec44887d067542351439492ef1def",
+    "source_only_shell": "legacy/permitted_original_code/b404ebc78262ef5d/run_all.sh",
+    "shell_change": "Unconditional exit3 inserted; original body byte-preserved",
+    "historical_dependencies": "experiments/virus197/legacy_requirements.lock",
+    "dependencies_source_sha256": "f642bb0f9f8fb855e5da8d4bfb775c62b14ba50e97bbb40b7d1a71b334f8130d",
+    "runtime_status": "LEGACY_PYTHON310; NOT_INSTALLED_OR_EXECUTED_IN_PHASE12"
+  },
+  {
+    "experiment": "yeast_leaders",
+    "original_shell_basename": "run_all.sh",
+    "original_shell_code_sha256": "b404ebc78262ef5da20b56562873d3ffb43ec44887d067542351439492ef1def",
+    "source_only_shell": "legacy/permitted_original_code/b404ebc78262ef5d/run_all.sh",
+    "shell_change": "Unconditional exit3 inserted; original body byte-preserved",
+    "historical_dependencies": "experiments/yeast_leaders/legacy_requirements.lock",
+    "dependencies_source_sha256": "f642bb0f9f8fb855e5da8d4bfb775c62b14ba50e97bbb40b7d1a71b334f8130d",
+    "runtime_status": "LEGACY_PYTHON310; NOT_INSTALLED_OR_EXECUTED_IN_PHASE12"
+  },
+  {
+    "experiment": "yeast_random",
+    "original_shell_basename": "run_all.sh",
+    "original_shell_code_sha256": "b404ebc78262ef5da20b56562873d3ffb43ec44887d067542351439492ef1def",
+    "source_only_shell": "legacy/permitted_original_code/b404ebc78262ef5d/run_all.sh",
+    "shell_change": "Unconditional exit3 inserted; original body byte-preserved",
+    "historical_dependencies": "experiments/yeast_random/legacy_requirements.lock",
+    "dependencies_source_sha256": "f642bb0f9f8fb855e5da8d4bfb775c62b14ba50e97bbb40b7d1a71b334f8130d",
+    "runtime_status": "LEGACY_PYTHON310; NOT_INSTALLED_OR_EXECUTED_IN_PHASE12"
+  },
+  {
+    "experiment": "shared_coordinator",
+    "original_shell_basename": "run_all.sh",
+    "original_shell_code_sha256": "9cb4aed26e197b2ddb67e55d93e7cd013b56732666ff21b9818ce84adc0a5be7",
+    "source_only_shell": "REFERENCE_ONLY",
+    "shell_change": "Full-bundle coordinator not activated in the public candidate",
+    "historical_dependencies": "Original shared replay runtime reference in legacy_code_index.csv",
+    "dependencies_source_sha256": "NOT_APPLICABLE",
+    "runtime_status": "MIXED_FULL_BUNDLE_CONTEXT_REFERENCE_ONLY"
+  }
+]

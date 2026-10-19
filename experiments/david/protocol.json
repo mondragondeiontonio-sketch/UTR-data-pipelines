@@ -1,0 +1,48 @@
+{
+  "experiment": "david",
+  "inventory_task_count": 2,
+  "implementation": "C1_DAVID",
+  "reconstruction_status": "AUTHOR_PROCESSED_NATIVE_ENDPOINT_REBUILT",
+  "scientific_admission_status": "CANDIDATE_ONLY",
+  "public_release_authorization": false,
+  "reference_version": "G3D_CANDIDATE_SNAPSHOT_20261017",
+  "task_id": null,
+  "role": "RETENTION_RATIO_REPORTER",
+  "data_redistribution": "RIGHTS_UNRESOLVED",
+  "code_redistribution": "NOT_AUTHORIZED",
+  "label_unit": "dimensionless ratio in [0,1]",
+  "tasks": [
+    {
+      "task_id": "F004____mrna_stability",
+      "task_uid": "utr_264c8f79f3924a61",
+      "cell": "Beas2B",
+      "source_id": "sequence_level_data_Beas2B"
+    },
+    {
+      "task_id": "F005____mrna_stability",
+      "task_uid": "utr_a1c09bda5d5a19b6",
+      "cell": "Jurkat",
+      "source_id": "sequence_level_data_Jurkat"
+    }
+  ],
+  "label_formula": "native author ratios_T4T0 = ratios_T4/(ratios_T4+ratios_T0), ratios_Tx=RNA/(RNA+DNA); no GC residualization or scaling",
+  "QC": "author-processed starting point; canonical ACGT; finite in-domain native endpoint; exact duplicate endpoint AM within same cell; no inherited mask",
+  "split_protocol": {
+    "seed": 42,
+    "folds": 10,
+    "group": "canonical exact sequence",
+    "method": "SHA256_SORT_MT19937_SHUFFLE_MODULO10",
+    "provenance": "existing IID builder REBUILT_RANDOM_EXACT_SEQUENCE_ONLY branch; independent generator only reads new QC outputs",
+    "historical_equality": "comparator only",
+    "no_formal_replacement": true
+  },
+  "reconciliation_status": "AUTHOR_PUBLISHED_QC_START_ACCEPTED_BY_RESEARCHER_20261017",
+  "formal_export": "NOT_AUTHORIZED",
+  "historical_cohort_required_for_generation": false,
+  "historical_split_equality": "AUDIT_ONLY_NOT_REQUIRED_FOR_NEW_CANDIDATE",
+  "dataset_version": "DAVID_SIEGEL_AUTHOR_QC_PUBLIC_V1",
+  "legacy_version": "DAVID_SIEGEL_LEGACY_COHORT_V1",
+  "replay_level": "AUTHOR_PROCESSED_SOURCE_TO_BENCHMARK_QC_AND_IID",
+  "training_authorization": false,
+  "active_benchmark": false
+}

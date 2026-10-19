@@ -1,0 +1,89 @@
+{
+  "experiment": "sabeti",
+  "implementation": "NOT_IMPLEMENTED",
+  "tasks": [
+    {
+      "task_uid": "utr_5a049440e3b41575",
+      "task_id": "F024____log2FC_HMEC",
+      "cell": "HMEC",
+      "UTR": "3UTR",
+      "label_formula": "mean_QC_variant_allele_measurements(author log2 RNA/DNA activity); identical reporter context, same cell",
+      "unit": "log2 RNA/DNA activity",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_5a7ff7a1194714c8",
+      "task_id": "F021____log2FC_GM12878",
+      "cell": "GM12878",
+      "UTR": "3UTR",
+      "label_formula": "mean_QC_variant_allele_measurements(author log2 RNA/DNA activity); identical reporter context, same cell",
+      "unit": "log2 RNA/DNA activity",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_6293fea4a336d35e",
+      "task_id": "F022____log2FC_HEK293FT",
+      "cell": "HEK293FT",
+      "UTR": "3UTR",
+      "label_formula": "mean_QC_variant_allele_measurements(author log2 RNA/DNA activity); identical reporter context, same cell",
+      "unit": "log2 RNA/DNA activity",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_e2b95226185b2b10",
+      "task_id": "F023____log2FC_HEPG2",
+      "cell": "HEPG2",
+      "UTR": "3UTR",
+      "label_formula": "mean_QC_variant_allele_measurements(author log2 RNA/DNA activity); identical reporter context, same cell",
+      "unit": "log2 RNA/DNA activity",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_f46c3034b88793fe",
+      "task_id": "F026____log2FC_SKNSH",
+      "cell": "SKNSH",
+      "UTR": "3UTR",
+      "label_formula": "mean_QC_variant_allele_measurements(author log2 RNA/DNA activity); identical reporter context, same cell",
+      "unit": "log2 RNA/DNA activity",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_f86f305e496d5431",
+      "task_id": "F025____log2FC_K562",
+      "cell": "K562",
+      "UTR": "3UTR",
+      "label_formula": "mean_QC_variant_allele_measurements(author log2 RNA/DNA activity); identical reporter context, same cell",
+      "unit": "log2 RNA/DNA activity",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    }
+  ],
+  "status": "BLOCKED_REQUIRED_ASSET",
+  "read_build_only": true,
+  "no_QC_execution": true,
+  "no_public_release": true,
+  "blocking_evidence": "Need public processed activity measurements plus released long reporter sequence/variant-context map; current two local processed extensions not independently tied to downloaded official full assets."
+}

@@ -1,0 +1,369 @@
+{
+  "su_annotated": {
+    "version": "SU_RESEARCHER_ANNOTATED_LN_MIN_20261018_R2",
+    "tasks": [
+      {
+        "task_id": "F028____half_life_min",
+        "task_uid": "utr_06730c0fd2b2c365",
+        "historical_N": null,
+        "old_split_path": "resources/splits_r2/utr_06730c0fd2b2c365.csv.gz",
+        "old_split_sha256": "d82774c4cfc5f957dc277042f2a737ffe760cca2156076b1eb373c1473f6a524",
+        "source": {
+          "path": "resources/su_annotated/F028____half_life_min.csv.gz",
+          "sha256": "878cd245db43a79b244baafaa8666799bf993e9b15d7102021b971250d5134aa",
+          "bytes": 403425,
+          "original_sha256": "e30f68c3f9566c38bdac3287af88ba4590b01476880bce6e9785960887dacaa4"
+        },
+        "seq_col": "sequence",
+        "label_col": "y_raw",
+        "unit": "ln(half-life / 1 minute)",
+        "assert_ln_column": "half_life_min_author"
+      },
+      {
+        "task_id": "F029____half_life_min",
+        "task_uid": "utr_8aa3daf4790ed43e",
+        "historical_N": null,
+        "old_split_path": "resources/splits_r2/utr_8aa3daf4790ed43e.csv.gz",
+        "old_split_sha256": "dd690461c9b86e2c4d2f6d5b8c0c397caa466593f3de587817df66a80a488ee4",
+        "source": {
+          "path": "resources/su_annotated/F029____half_life_min.csv.gz",
+          "sha256": "82070c884f0fa59a1743e7cfa0477a7f2fa9e24510bd4bf28a97ad0d5a7a999a",
+          "bytes": 570807,
+          "original_sha256": "fe7458c8479e38fd87dbd8e175b00ebec3412c4cd0c7fc6035ac7fa5ad25f043"
+        },
+        "seq_col": "sequence",
+        "label_col": "y_raw",
+        "unit": "ln(half-life / 1 minute)",
+        "assert_ln_column": "half_life_min_author"
+      }
+    ],
+    "acquisition": "BUNDLED_RESEARCHER_APPROVED_ANNOTATION",
+    "processing": "native_annotation",
+    "require_old_cohort": true
+  },
+  "virus_secondary4508": {
+    "version": "VIRUS_SECONDARY_BASEMEAN10_4508OBS_4505SEQ_R2",
+    "tasks": [
+      {
+        "task_id": "F027____stability_score_36h_vs_0h",
+        "task_uid": "utr_8b56610157c9069b",
+        "historical_N": null,
+        "old_split_path": "resources/splits_r2/utr_8b56610157c9069b.csv.gz",
+        "old_split_sha256": "72e48959d06c8f087a0d09aedcdf1a7bd24a22f2d07ed95f1ef4dd2bee071bd7",
+        "source": {
+          "path": "resources/virus_secondary4508/secondaty_screen.qc_baseMean10.tsv.gz",
+          "sha256": "e37d275b759ab51f782ca196d98a290a9afca88f0831c953379cc241180dbadd",
+          "bytes": 920402,
+          "original_sha256": "fc5a4dec815965d00cc17fe43c22526d709095a8fb9b5534ddb573d342f91632"
+        },
+        "seq_col": "3UTR_seq",
+        "label_col": "stability_score_36h_vs_0h",
+        "unit": "log2 meanCPM36/0 ratio with pseudocount1",
+        "delimiter": "\t"
+      }
+    ],
+    "acquisition": "BUNDLED_RESEARCHER_REQUESTED_QC_TABLE",
+    "processing": "virus4508",
+    "require_old_cohort": false,
+    "full_library_depths": {
+      "0h_1": 1845282.0,
+      "0h_2": 1709640.0,
+      "0h_3": 1266398.0,
+      "0h_4": 1704342.0,
+      "36h_1": 576490.0,
+      "36h_2": 616199.0,
+      "36h_3": 452202.0,
+      "36h_4": 638545.0
+    }
+  },
+  "rabani_native_median": {
+    "version": "RABANI_LOCAL_4COND_MEDIAN_BETA_NATIVE_R2",
+    "tasks": [
+      {
+        "task_id": "RABANI_MEDIAN_BETA_EMBRYO_APLUS",
+        "task_uid": "rabani_median_beta_embryo_aplus",
+        "source": {
+          "path": "resources/rabani_median/GSE106677_embryo_Aplus_decay_labels.csv.gz",
+          "sha256": "2ef6576e2142b1bf01cfa48037e43691a4781b5a47eb760288b19323f9581160",
+          "bytes": 10710244,
+          "original_sha256": "9eaa055a901b4d487e21df4e6c6bb49964669dce8b5c4378df4a251fd359fcd0"
+        },
+        "seq_col": "utr_110",
+        "label_col": "stability_label",
+        "unit": "ln(half-life / 1 hour)",
+        "assert_beta_column": "beta_final"
+      },
+      {
+        "task_id": "RABANI_MEDIAN_BETA_EMBRYO_AMINUS",
+        "task_uid": "rabani_median_beta_embryo_aminus",
+        "source": {
+          "path": "resources/rabani_median/GSE106677_embryo_Aminus_decay_labels.csv.gz",
+          "sha256": "e8622c280725148b4d26ff7329c08fa624b0317abc5905b1f3b53480aaaef50b",
+          "bytes": 9017014,
+          "original_sha256": "ca80bab15ba53716966f57aed7d9d5aa0ff3fcba224adcbd54a4cd1ca2c18ef4"
+        },
+        "seq_col": "utr_110",
+        "label_col": "stability_label",
+        "unit": "ln(half-life / 1 hour)",
+        "assert_beta_column": "beta_final"
+      },
+      {
+        "task_id": "RABANI_MEDIAN_BETA_OOCYTE_APLUS",
+        "task_uid": "rabani_median_beta_oocyte_aplus",
+        "source": {
+          "path": "resources/rabani_median/GSE106677_oocyte_Aplus_decay_labels.csv.gz",
+          "sha256": "2f1b727537248baa915f77249991f50f627e0698f8d6e89829a348c645d33236",
+          "bytes": 3895483,
+          "original_sha256": "513c53c9abe302d37a67540175af184388b75add99dd18752ef2894287ac9840"
+        },
+        "seq_col": "utr_110",
+        "label_col": "stability_label",
+        "unit": "ln(half-life / 1 hour)",
+        "assert_beta_column": "beta_final"
+      },
+      {
+        "task_id": "RABANI_MEDIAN_BETA_OOCYTE_AMINUS",
+        "task_uid": "rabani_median_beta_oocyte_aminus",
+        "source": {
+          "path": "resources/rabani_median/GSE106677_oocyte_Aminus_decay_labels.csv.gz",
+          "sha256": "fa03751d2185a505959bf09de15260d533be25bbbc9a49fc3caeac971245dc44",
+          "bytes": 5865889,
+          "original_sha256": "253e99b49824d02d9d891409ca0bd0b5b8f7510dc87cfac46995de36aba0c04c"
+        },
+        "seq_col": "utr_110",
+        "label_col": "stability_label",
+        "unit": "ln(half-life / 1 hour)",
+        "assert_beta_column": "beta_final"
+      }
+    ],
+    "acquisition": "BUNDLED_NATIVE_ANNOTATED_4COND",
+    "processing": "native_annotation",
+    "require_old_cohort": false,
+    "scientific_identity": "Rabani3UTR; not DaniO5P5UTR; annotated median-beta version; AM untouched"
+  },
+  "sample_local": {
+    "version": "SAMPLE_AUDITED_LOCAL_QC_EQUAL_REP_AM_R2",
+    "tasks": [
+      {
+        "task_id": "F141__human__rl",
+        "task_uid": "utr_2c6d4fc8ed1c8fb4",
+        "historical_N": null,
+        "old_split_path": "resources/splits_r2/utr_2c6d4fc8ed1c8fb4.csv.gz",
+        "old_split_sha256": "595b9de17591785e4c8bbaab25e856fe9450157e25d0214f653ff86b7d1cc0cb",
+        "unit": "MRL"
+      },
+      {
+        "task_id": "F141__no_uaugs__rl",
+        "task_uid": "utr_488fa11a9c26c38c",
+        "historical_N": null,
+        "old_split_path": "resources/splits_r2/utr_488fa11a9c26c38c.csv.gz",
+        "old_split_sha256": "a7077776fdcba187edb9855ef3617fa1110b1017fe4ffd5b5b694e0346a0f5f6",
+        "unit": "MRL"
+      },
+      {
+        "task_id": "F141__random__rl",
+        "task_uid": "utr_6cd24f44734a66b4",
+        "historical_N": null,
+        "old_split_path": "resources/splits_r2/utr_6cd24f44734a66b4.csv.gz",
+        "old_split_sha256": "7696a2d9c98674361eba2ca7bba9b20d211a358aead5d12e913396aa72537178",
+        "unit": "MRL"
+      },
+      {
+        "task_id": "F139____rl",
+        "task_uid": "utr_7b5160f81040ffb2",
+        "historical_N": null,
+        "old_split_path": "resources/splits_r2/utr_7b5160f81040ffb2.csv.gz",
+        "old_split_sha256": "87ef54c47e8c0bf40016522402b741384a833d33664f52e0d606905176de20d3",
+        "unit": "MRL"
+      },
+      {
+        "task_id": "F141__with_uaugs__rl",
+        "task_uid": "utr_89bc8436eb3cec18",
+        "historical_N": null,
+        "old_split_path": "resources/splits_r2/utr_89bc8436eb3cec18.csv.gz",
+        "old_split_sha256": "569badf02031defd389eaeadae21c609d74303721134cf3949d1d62a872ca3ba",
+        "unit": "MRL"
+      },
+      {
+        "task_id": "F136____rl",
+        "task_uid": "utr_a2759395ddafc104",
+        "historical_N": null,
+        "old_split_path": "resources/splits_r2/utr_a2759395ddafc104.csv.gz",
+        "old_split_sha256": "a3459fb4433cdebb32bcb6c30e2035ac8922fc8d9c786bd1246e97c5f662b958",
+        "unit": "MRL"
+      },
+      {
+        "task_id": "F141__controls__rl",
+        "task_uid": "utr_d64d4f22b55a1532",
+        "historical_N": null,
+        "old_split_path": "resources/splits_r2/utr_d64d4f22b55a1532.csv.gz",
+        "old_split_sha256": "771fb4dceddc1188d2c437d7caae72fca9ba4f084b3eb6e58caee0553521f21d",
+        "unit": "MRL"
+      },
+      {
+        "task_id": "F140____rl",
+        "task_uid": "utr_f3dd4c26f4a2aa3a",
+        "historical_N": null,
+        "old_split_path": "resources/splits_r2/utr_f3dd4c26f4a2aa3a.csv.gz",
+        "old_split_sha256": "1249cebf73220200d6d89b2df2b6f2e3a973081625457396aeec4f02633c863c",
+        "unit": "MRL"
+      }
+    ],
+    "inputs": {
+      "egfp_unmod_1.csv": {
+        "path": "resources/sample_local/egfp_unmod_1.csv.gz",
+        "sha256": "9ecc6f2e1f6a413c6ce26faa14cbae6dd8dbf88aa4298c2bc0e51dbc04841db9",
+        "bytes": 39963576,
+        "original_sha256": "b94493f4253df406574370f659c062fce71adca5fa1bd5ff2e994aebf2f2b732"
+      },
+      "egfp_unmod_2.csv": {
+        "path": "resources/sample_local/egfp_unmod_2.csv.gz",
+        "sha256": "a5e7f778845bb76b7bfa41f34ca5d4537e0c0d1b1bedf4abbb39b4583e847a40",
+        "bytes": 15536388,
+        "original_sha256": "4a6d0ba904185fc131ab1d273f75173ba21c7ec9b554af248a169d58df9b0fa7"
+      },
+      "mcherry_1.csv": {
+        "path": "resources/sample_local/mcherry_1.csv.gz",
+        "sha256": "2e323bdf4902a12cf3d974276683793898fc61feaf80bb7c891cd910bd26cdf7",
+        "bytes": 24383765,
+        "original_sha256": "dd6142107731b6e9ea8fbf3a74d577ad4a7bd680e0fd25f8f0f6310d1a102025"
+      },
+      "mcherry_2.csv": {
+        "path": "resources/sample_local/mcherry_2.csv.gz",
+        "sha256": "a69b9ea19eabb1e63c36d67cb0a259e275e7ec9a3c161c37497e23fbdb1f0fb1",
+        "bytes": 19277491,
+        "original_sha256": "784304d7bfc42cdf7eb068e5d55f9fde9bdcf69d87053e3e6a1659bc04a1d711"
+      },
+      "designed_library.csv": {
+        "path": "resources/sample_local/designed_library.csv.gz",
+        "sha256": "e958ae782a11c811c8c7e0194a45130619905ea36ad7f990a451e8c3eebc2dbe",
+        "bytes": 17232254,
+        "original_sha256": "6b552cc7fced624789b30c3cd611f64b930ff223eba5a367c3c21cab36129d02"
+      },
+      "varying_length_25to100.csv": {
+        "path": "resources/sample_local/varying_length_25to100.csv.gz",
+        "sha256": "28c8f3bac14a45f5b3fcbf9f7068d1cafed3ee9989b2199db7ee8347e4eb12ab",
+        "bytes": 15355074,
+        "original_sha256": "319434671426aa3f8ed116e7e8882ba88cbec5c61a6812b953b4fad30f7518bd"
+      }
+    },
+    "acquisition": "BUNDLED_LOCAL_MEASUREMENT_TABLES; UNMOD2026_RECONSTRUCTED_LAYER_NOT_2018_RAW",
+    "processing": "sample",
+    "require_old_cohort": true
+  },
+  "virus_mutation": {
+    "version": "VIRUS_MUTATION_NATIVE36OVER0_4655_R2",
+    "tasks": [
+      {
+        "task_id": "F017____stability_score_36h_vs_0h",
+        "task_uid": "utr_15f4f2685e73ee3b",
+        "source": {
+          "path": "resources/virus_mutation/merged_umi_matrix.tsv.gz",
+          "sha256": "fcd4681920fecd22965b70b40a97ecd0e3fbd598a11a42e2c81c2c45147ded33",
+          "bytes": 154538,
+          "original_sha256": "eee313d3403c904e7f1cea78907e5614ffda6f2df85cee2423320a21914463a4"
+        },
+        "seq_col": "3UTR_seq",
+        "label_col": null,
+        "delimiter": "\t",
+        "unit": "log2 meanCPM36/0 ratio with pseudocount1",
+        "old_split_path": "resources/splits_r2/utr_15f4f2685e73ee3b.csv.gz",
+        "old_split_sha256": "25c41fc74e33d0456a33e5b598d5030d2db0f559ae4f9e2a1505571dad994658"
+      }
+    ],
+    "acquisition": "BUNDLED_RESEARCHER_UMI_MATRIX",
+    "processing": "virus_mutation_matrix",
+    "require_old_cohort": true,
+    "full_library_depths": {
+      "0h_1": 2596723.0,
+      "0h_2": 2619469.0,
+      "0h_3": 2879514.0,
+      "0h_4": 2648362.0,
+      "36h_1": 4323638.0,
+      "36h_2": 3528072.0,
+      "36h_3": 3723239.0,
+      "36h_4": 4032158.0
+    }
+  },
+  "danio_author_annotation": {
+    "version": "DANIO5P_AUTHOR_MRL4TIME_NATIVE_LOG2_R2",
+    "tasks": [
+      {
+        "task_id": "F131____z_log2_MRL_6hpf",
+        "task_uid": "utr_4365bc70cf597993",
+        "source": {
+          "path": "resources/danio_author_annotation/Zb_5UTR_MPRA_Annadata.tsv.gz",
+          "sha256": "475664f3eb53019fc9bbfc943df07e0fdf5415e86c229c9c6b8f1068656fa06d",
+          "bytes": 8686737,
+          "original_sha256": "c8bc5264921b02f74688b78e08e6461ff5320d4524f1e583f445876892073770"
+        },
+        "seq_col": "insert_seq",
+        "label_col": "log2_MRL_6hpf",
+        "assert_log2_column": "MRL_6hpf",
+        "delimiter": "\t",
+        "unit": "log2 mean ribosome load",
+        "old_split_path": "resources/splits_r2/utr_4365bc70cf597993.csv.gz",
+        "old_split_sha256": "17f566f22e73e31e1f4ac5d2c661d5f0671d6fbe302f2ab35c88625c841c76cc",
+        "formula": "log2(author supplied MRL); z_ task-name prefix is historical only"
+      },
+      {
+        "task_id": "F131____z_log2_MRL_2hpf",
+        "task_uid": "utr_552151de58f3d5d4",
+        "source": {
+          "path": "resources/danio_author_annotation/Zb_5UTR_MPRA_Annadata.tsv.gz",
+          "sha256": "475664f3eb53019fc9bbfc943df07e0fdf5415e86c229c9c6b8f1068656fa06d",
+          "bytes": 8686737,
+          "original_sha256": "c8bc5264921b02f74688b78e08e6461ff5320d4524f1e583f445876892073770"
+        },
+        "seq_col": "insert_seq",
+        "label_col": "log2_MRL_2hpf",
+        "assert_log2_column": "MRL_2hpf",
+        "delimiter": "\t",
+        "unit": "log2 mean ribosome load",
+        "old_split_path": "resources/splits_r2/utr_552151de58f3d5d4.csv.gz",
+        "old_split_sha256": "1cd16efca18ba56d8c75f7d66c25dcbb81e594aa4f51d0aaff0811159e827a5f",
+        "formula": "log2(author supplied MRL); z_ task-name prefix is historical only"
+      },
+      {
+        "task_id": "F131____z_log2_MRL_4hpf",
+        "task_uid": "utr_c83c0a3879ce010a",
+        "source": {
+          "path": "resources/danio_author_annotation/Zb_5UTR_MPRA_Annadata.tsv.gz",
+          "sha256": "475664f3eb53019fc9bbfc943df07e0fdf5415e86c229c9c6b8f1068656fa06d",
+          "bytes": 8686737,
+          "original_sha256": "c8bc5264921b02f74688b78e08e6461ff5320d4524f1e583f445876892073770"
+        },
+        "seq_col": "insert_seq",
+        "label_col": "log2_MRL_4hpf",
+        "assert_log2_column": "MRL_4hpf",
+        "delimiter": "\t",
+        "unit": "log2 mean ribosome load",
+        "old_split_path": "resources/splits_r2/utr_c83c0a3879ce010a.csv.gz",
+        "old_split_sha256": "804997716d574b6612f58166db0f85b801fe5c60255ed68c0912fc9a14de37cb",
+        "formula": "log2(author supplied MRL); z_ task-name prefix is historical only"
+      },
+      {
+        "task_id": "F131____z_log2_MRL_10hpf",
+        "task_uid": "utr_efd851827d31d258",
+        "source": {
+          "path": "resources/danio_author_annotation/Zb_5UTR_MPRA_Annadata.tsv.gz",
+          "sha256": "475664f3eb53019fc9bbfc943df07e0fdf5415e86c229c9c6b8f1068656fa06d",
+          "bytes": 8686737,
+          "original_sha256": "c8bc5264921b02f74688b78e08e6461ff5320d4524f1e583f445876892073770"
+        },
+        "seq_col": "insert_seq",
+        "label_col": "log2_MRL_10hpf",
+        "assert_log2_column": "MRL_10hpf",
+        "delimiter": "\t",
+        "unit": "log2 mean ribosome load",
+        "old_split_path": "resources/splits_r2/utr_efd851827d31d258.csv.gz",
+        "old_split_sha256": "70a5b61b31de9ab1880d3f3e100b0e18ad3bf9b2c633b990b64c74bfef17aa09",
+        "formula": "log2(author supplied MRL); z_ task-name prefix is historical only"
+      }
+    ],
+    "acquisition": "BUNDLED_AUTHOR_ANNOTATION_LAYER",
+    "processing": "native_annotation",
+    "require_old_cohort": true,
+    "identity": "Danio5primeUTR2/4/6/10hpf; NOT Rabani GSE106677 stability_label"
+  }
+}

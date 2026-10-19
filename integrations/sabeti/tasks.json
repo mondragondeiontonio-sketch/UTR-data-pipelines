@@ -1,0 +1,43 @@
+{
+  "version": "SABETI_OFFICIAL_OLIGO_BOUNDARY_REPAIRED_OBSERVATION_AM_R2",
+  "tasks": [
+    {
+      "task_id": "F024____log2FC_HMEC",
+      "task_uid": "utr_5a049440e3b41575",
+      "cell": "HMEC",
+      "unit": "log2 RNA/DNA allele activity"
+    },
+    {
+      "task_id": "F021____log2FC_GM12878",
+      "task_uid": "utr_5a7ff7a1194714c8",
+      "cell": "GM12878",
+      "unit": "log2 RNA/DNA allele activity"
+    },
+    {
+      "task_id": "F022____log2FC_HEK293FT",
+      "task_uid": "utr_6293fea4a336d35e",
+      "cell": "HEK293FT",
+      "unit": "log2 RNA/DNA allele activity"
+    },
+    {
+      "task_id": "F023____log2FC_HEPG2",
+      "task_uid": "utr_e2b95226185b2b10",
+      "cell": "HEPG2",
+      "unit": "log2 RNA/DNA allele activity"
+    },
+    {
+      "task_id": "F026____log2FC_SKNSH",
+      "task_uid": "utr_f46c3034b88793fe",
+      "cell": "SKNSH",
+      "unit": "log2 RNA/DNA allele activity"
+    },
+    {
+      "task_id": "F025____log2FC_K562",
+      "task_uid": "utr_f86f305e496d5431",
+      "cell": "K562",
+      "unit": "log2 RNA/DNA allele activity"
+    }
+  ],
+  "acquisition": "HASH_VERIFIED_PUBLIC_SOURCE_CACHE; LIVE_SUPPLEMENT_HTTP429",
+  "require_old_cohort": false
+}

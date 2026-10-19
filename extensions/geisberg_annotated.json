@@ -1,0 +1,27 @@
+{
+  "experiment": "geisberg_annotated",
+  "dataset_version": "GEISBERG_ANNOTATED_ANNOTATED_NATIVE_20261018",
+  "assets": [
+    {
+      "source_id": "geisberg_annotated",
+      "filename": "geisberg_2014_isoform_half_life_h_sequence_label.csv.gz",
+      "bytes": 547351,
+      "sha256": "d70a74309912cdd88c59b0f4a6ae11af74cbc1a340de8f4f05b16a4aca8df0ad",
+      "access": "RESEARCHER_SUPPLIED_BUNDLED_STARTPOINT",
+      "bundle_path": "resources/geisberg_annotated/geisberg_2014_isoform_half_life_h_sequence_label.csv.gz",
+      "url": null
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "F020____half_life",
+      "task_uid": "utr_6b5f576169374ec0"
+    }
+  ],
+  "sequence_column": "sequence",
+  "label_column": "y_raw",
+  "label_unit": "hour",
+  "label_formula": "native supplied annotation value unchanged; exact duplicate observations averaged",
+  "role": "ENDOGENOUS_PROXY; researcher unit ruling 20261018; no numeric conversion; GEO lacks authenticated sequence",
+  "training": false
+}

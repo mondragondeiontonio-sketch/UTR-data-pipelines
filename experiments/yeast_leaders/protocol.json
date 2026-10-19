@@ -1,0 +1,24 @@
+{
+  "experiment": "yeast_leaders",
+  "implementation": "NOT_IMPLEMENTED",
+  "tasks": [
+    {
+      "task_uid": "utr_147ba43b40581719",
+      "task_id": "F132____label_used",
+      "cell": "yeast",
+      "UTR": "5UTR",
+      "label_formula": "mean(Rep1YFP,Rep2YFP,Rep3YFP)",
+      "unit": "author normalized YFP reporter expression",
+      "split_action": "REUSED_EXACT_ONLY_HISTORICAL_FOLDS",
+      "seed": 42,
+      "split_backend": "G3B_GLOBAL_COUNT_BALANCED_RANDOM_GROUP_ALLOCATION",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    }
+  ],
+  "status": "BLOCKED_ANONYMOUS_FILE_FETCH",
+  "read_build_only": true,
+  "no_QC_execution": true,
+  "no_public_release": true,
+  "blocking_evidence": "Article accessible and exact supplement instance URL resolved; actual ZIP request returned 1817-byte browser page, not PK archive. Do not call download successful or reuse old local ZIP; no access-control bypass."
+}

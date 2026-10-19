@@ -1,0 +1,29 @@
+{
+  "assets": [
+    {
+      "source_id": "geo_isoform_half_life",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE52nnn/GSE52286/suppl/GSE52286_Half-lives_by_isoform.txt.gz",
+      "filename": "GSE52286_Half-lives_by_isoform.txt.gz",
+      "bytes": 208201,
+      "sha256": "905847048daf649fd0b10918b0a836da25cf36c2750955c9c1f59f5713db3b11",
+      "access": "PUBLIC_DIRECT",
+      "doi": "10.1016/j.cell.2013.12.026",
+      "accession": "GSE52286",
+      "version": "content pinned by SHA256",
+      "data_rights": "DOWNLOAD_ONLY; redistribution unresolved",
+      "role": "isoform coordinates and rounded half-life; no authenticated UTR sequence"
+    }
+  ],
+  "required_unresolved": [
+    {
+      "source_id": "matched_reference_genome_annotation",
+      "status": "UNRESOLVED",
+      "reason": "Exact reference assembly, CDS boundaries, strand and isoform-to-UTR extraction must be authenticated; no guessed sequence map."
+    },
+    {
+      "source_id": "decimal_half_life_provenance",
+      "status": "UNRESOLVED",
+      "reason": "Current candidate uses local decimal measurements; GEO values are rounded. Equality and scientific authority not established."
+    }
+  ]
+}

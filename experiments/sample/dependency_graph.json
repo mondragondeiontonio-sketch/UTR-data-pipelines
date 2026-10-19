@@ -1,0 +1,125 @@
+{
+  "experiment": "sample",
+  "nodes": [
+    "official publication/accession",
+    "public asset identified and full-byte hash verified",
+    "construct/sequence orientation and condition join",
+    "author processed native endpoint or explicit approved fit",
+    "source-row QC and endpoint replicate aggregation",
+    "canonical sequence and stable IDs",
+    "approved backend fold generation",
+    "independent reference comparator"
+  ],
+  "implemented_edges": [],
+  "blocked_edges": [
+    "GSE114002_RAW.tar listed as 411M; member mapping, eight library-category eligibility, existing depth predicates and duplicate/rep AM need independent audit; mixed fresh/reused IID."
+  ],
+  "task_definitions": [
+    {
+      "task_uid": "utr_2c6d4fc8ed1c8fb4",
+      "task_id": "F141__human__rl",
+      "cell": "HEK293T",
+      "UTR": "5UTR",
+      "label_formula": "mean_QC_author_MRL_same_sequence_within_library_category; one source file; no invented independent replicate count",
+      "unit": "MRL",
+      "split_action": "REUSED_EXACT_ONLY_HISTORICAL_FOLDS",
+      "seed": 42,
+      "split_backend": "G3B_GLOBAL_COUNT_BALANCED_RANDOM_GROUP_ALLOCATION",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_488fa11a9c26c38c",
+      "task_id": "F141__no_uaugs__rl",
+      "cell": "HEK293T",
+      "UTR": "5UTR",
+      "label_formula": "mean_QC_author_MRL_same_sequence_within_library_category; one source file; no invented independent replicate count",
+      "unit": "MRL",
+      "split_action": "REUSED_EXACT_ONLY_HISTORICAL_FOLDS",
+      "seed": 42,
+      "split_backend": "G3B_GLOBAL_COUNT_BALANCED_RANDOM_GROUP_ALLOCATION",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_6cd24f44734a66b4",
+      "task_id": "F141__random__rl",
+      "cell": "HEK293T",
+      "UTR": "5UTR",
+      "label_formula": "mean_QC_author_MRL_same_sequence_within_library_category; one source file; no invented independent replicate count",
+      "unit": "MRL",
+      "split_action": "REUSED_EXACT_ONLY_HISTORICAL_FOLDS",
+      "seed": 42,
+      "split_backend": "G3B_GLOBAL_COUNT_BALANCED_RANDOM_GROUP_ALLOCATION",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_7b5160f81040ffb2",
+      "task_id": "F139____rl",
+      "cell": "HEK293T",
+      "UTR": "5UTR",
+      "label_formula": "mean_replicates(mean_QC_same_sequence_author_MRL_within_rep)); equal weights after inherited depth gates",
+      "unit": "MRL",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_89bc8436eb3cec18",
+      "task_id": "F141__with_uaugs__rl",
+      "cell": "HEK293T",
+      "UTR": "5UTR",
+      "label_formula": "mean_QC_author_MRL_same_sequence_within_library_category; one source file; no invented independent replicate count",
+      "unit": "MRL",
+      "split_action": "REUSED_EXACT_ONLY_HISTORICAL_FOLDS",
+      "seed": 42,
+      "split_backend": "G3B_GLOBAL_COUNT_BALANCED_RANDOM_GROUP_ALLOCATION",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_a2759395ddafc104",
+      "task_id": "F136____rl",
+      "cell": "HEK293T",
+      "UTR": "5UTR",
+      "label_formula": "mean_replicates(mean_QC_same_sequence_author_MRL_within_rep)); equal weights after inherited depth gates",
+      "unit": "MRL",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_d64d4f22b55a1532",
+      "task_id": "F141__controls__rl",
+      "cell": "HEK293T",
+      "UTR": "5UTR",
+      "label_formula": "mean_QC_author_MRL_same_sequence_within_library_category; one source file; no invented independent replicate count",
+      "unit": "MRL",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_f3dd4c26f4a2aa3a",
+      "task_id": "F140____rl",
+      "cell": "HEK293T",
+      "UTR": "5UTR",
+      "label_formula": "mean_replicates(mean_QC_same_sequence_author_MRL_within_rep)); equal weights after inherited depth gates",
+      "unit": "MRL",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    }
+  ],
+  "rights": "NOT_A_BLANKET_DATA_LICENSE",
+  "publish": "NOT_AUTHORIZED"
+}

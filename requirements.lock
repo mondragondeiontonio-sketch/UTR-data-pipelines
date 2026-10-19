@@ -1,0 +1,3 @@
+# CPython 3.12.3. Core/David/Cuperus use standard library only.
+# Rabani requires its pinned optional dependency:
+numpy==2.2.6

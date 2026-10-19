@@ -1,0 +1,42 @@
+{
+  "schema_version": "C0_DISCOVERY_NOT_ACTIVE_QC",
+  "experiment": "maputr",
+  "access_state": "TWO_ACCESSIONS_SEPARATELY_LISTED",
+  "source_discovery": [
+    {
+      "requested_URL": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE232nnn/GSE232571/suppl/",
+      "status": "METADATA_FETCHED",
+      "public_links": [
+        "/geo/series/GSE232nnn/GSE232571/",
+        "GSE232571_C1Sp1.fasta.gz",
+        "GSE232571_C1Sp2.fasta.gz",
+        "GSE232571_C1Sp3.fasta.gz",
+        "GSE232571_C2Sp1.fasta.gz",
+        "GSE232571_C2Sp2.fasta.gz",
+        "GSE232571_C2Sp3.fasta.gz",
+        "GSE232571_C2Sp4.fasta.gz",
+        "GSE232571_C3Sp1.fasta.gz",
+        "GSE232571_RAW.tar",
+        "filelist.txt",
+        "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+      ]
+    },
+    {
+      "requested_URL": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE232nnn/GSE232572/suppl/",
+      "status": "METADATA_FETCHED",
+      "public_links": [
+        "/geo/series/GSE232nnn/GSE232572/",
+        "GSE232572_C4Sp1.fasta.gz",
+        "GSE232572_C4Sp2.fasta.gz",
+        "GSE232572_C4Sp3.fasta.gz",
+        "GSE232572_RAW.tar",
+        "filelist.txt",
+        "https://www.hhs.gov/vulnerability-disclosure-policy/index.html"
+      ]
+    }
+  ],
+  "verified_or_failed_file_probes": [],
+  "known_missing": "GSE232571 and GSE232572 independently listed. Construct FASTA and UMI joins/within-replicate logarithm policies are DAG edges only; no scientific QC execution.",
+  "download_rights": "INTERNAL_RESEARCH_ONLY; redistribution unresolved",
+  "raw_assets_not_embedded": true
+}

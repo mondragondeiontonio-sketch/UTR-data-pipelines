@@ -1,0 +1,1105 @@
+[
+  {
+    "experiment": "castillo",
+    "tasks": [
+      "utr_61ba96d27ad9f6a9",
+      "utr_8877d1012c1e9750",
+      "utr_8e07500a4abd1d01",
+      "utr_b06568998b992267"
+    ],
+    "nodes": [
+      "public_assets",
+      "parse",
+      "native_label_QC",
+      "canonical_table",
+      "split",
+      "verify"
+    ],
+    "connected_verified": false,
+    "legacy_replay_boundary": "selected cohort validation and label replay; not independent source-to-QC",
+    "code_references": [
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "legacy/permitted_original_code/04d003a89241e0ba/00_download.py",
+      "legacy/permitted_original_code/13eb55147ea77312/maputr_replicate_mean_13eb55147ea7.py",
+      "legacy/permitted_original_code/4edb3b1e81508871/rabani_mean_4edb3b1e8150.py",
+      "legacy/permitted_original_code/59aa040bd4fbd656/common_59aa040bd4fb.py",
+      "legacy/permitted_original_code/6fb977f9554e2ee8/03_export.py",
+      "legacy/permitted_original_code/8b024c1bdab062f4/02_labels.py",
+      "legacy/permitted_original_code/a00833eab1faece0/04_validate.py",
+      "legacy/permitted_original_code/b9dd9d24333615f0/rebuild_b9dd9d243336.py",
+      "legacy/permitted_original_code/bcc19642dfba7ab2/01_qc.py",
+      "legacy/permitted_original_code/f39d2785c52b6a2f/sample_single_source_mean_f39d2785c52b.py",
+      "legacy/permitted_original_code/ff09bb3378ffda67/remaining_and_immutability_ff09bb3378ff.py"
+    ],
+    "blockers": [
+      "LEGACY_SELECTED_COHORT_AND_REFERENCE_MANIFEST_DEPENDENCY",
+      "PUBLIC_PARSE_QC_LABEL_ADAPTER_NOT_CONNECTED",
+      "TASK_SPECIFIC_SPLIT_RECONSTRUCTION_NOT_CONNECTED",
+      "EXCLUDED_OR_RIGHTS_UNVERIFIED_SOURCE_REFERENCES"
+    ],
+    "public_asset_manifest": "experiments/castillo/sources.yaml",
+    "public_protocol": "experiments/castillo/protocol.json",
+    "edge_evidence": "PUBLIC_SOURCE_FULL_BYTES_VERIFIED_ONLY",
+    "edges": [
+      {
+        "from": "public_assets",
+        "to": "parse",
+        "implementation_status": "SOURCE_VERIFIED_PARSE_QC_NOT_CLOSED",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "parse",
+        "to": "native_label_QC",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "native_label_QC",
+        "to": "canonical_table",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "canonical_table",
+        "to": "split",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "split",
+        "to": "verify",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      }
+    ]
+  },
+  {
+    "experiment": "danio",
+    "tasks": [
+      "utr_4365bc70cf597993",
+      "utr_552151de58f3d5d4",
+      "utr_c83c0a3879ce010a",
+      "utr_efd851827d31d258"
+    ],
+    "nodes": [
+      "public_assets",
+      "parse",
+      "native_label_QC",
+      "canonical_table",
+      "split",
+      "verify"
+    ],
+    "connected_verified": false,
+    "legacy_replay_boundary": "selected cohort validation and label replay; not independent source-to-QC",
+    "code_references": [
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "legacy/permitted_original_code/04d003a89241e0ba/00_download.py",
+      "legacy/permitted_original_code/13eb55147ea77312/maputr_replicate_mean_13eb55147ea7.py",
+      "legacy/permitted_original_code/4edb3b1e81508871/rabani_mean_4edb3b1e8150.py",
+      "legacy/permitted_original_code/59aa040bd4fbd656/common_59aa040bd4fb.py",
+      "legacy/permitted_original_code/6fb977f9554e2ee8/03_export.py",
+      "legacy/permitted_original_code/8b024c1bdab062f4/02_labels.py",
+      "legacy/permitted_original_code/a00833eab1faece0/04_validate.py",
+      "legacy/permitted_original_code/b9dd9d24333615f0/rebuild_b9dd9d243336.py",
+      "legacy/permitted_original_code/bcc19642dfba7ab2/01_qc.py",
+      "legacy/permitted_original_code/f39d2785c52b6a2f/sample_single_source_mean_f39d2785c52b.py",
+      "legacy/permitted_original_code/ff09bb3378ffda67/remaining_and_immutability_ff09bb3378ff.py"
+    ],
+    "blockers": [
+      "LEGACY_SELECTED_COHORT_AND_REFERENCE_MANIFEST_DEPENDENCY",
+      "PUBLIC_PARSE_QC_LABEL_ADAPTER_NOT_CONNECTED",
+      "TASK_SPECIFIC_SPLIT_RECONSTRUCTION_NOT_CONNECTED",
+      "EXCLUDED_OR_RIGHTS_UNVERIFIED_SOURCE_REFERENCES"
+    ],
+    "public_asset_manifest": "experiments/danio/sources.yaml",
+    "public_protocol": "experiments/danio/protocol.json",
+    "edge_evidence": "LEGACY_CODE_REFERENCES_ONLY_NOT_CONNECTED",
+    "edges": [
+      {
+        "from": "public_assets",
+        "to": "parse",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "parse",
+        "to": "native_label_QC",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "native_label_QC",
+        "to": "canonical_table",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "canonical_table",
+        "to": "split",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "split",
+        "to": "verify",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      }
+    ]
+  },
+  {
+    "experiment": "david",
+    "tasks": [
+      "utr_264c8f79f3924a61",
+      "utr_a1c09bda5d5a19b6"
+    ],
+    "nodes": [
+      "public_assets",
+      "parse",
+      "native_label_QC",
+      "canonical_table",
+      "split",
+      "verify"
+    ],
+    "connected_verified": true,
+    "legacy_replay_boundary": "selected cohort validation and label replay; not independent source-to-QC",
+    "code_references": [
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "legacy/permitted_original_code/04d003a89241e0ba/00_download.py",
+      "legacy/permitted_original_code/13eb55147ea77312/maputr_replicate_mean_13eb55147ea7.py",
+      "legacy/permitted_original_code/4edb3b1e81508871/rabani_mean_4edb3b1e8150.py",
+      "legacy/permitted_original_code/59aa040bd4fbd656/common_59aa040bd4fb.py",
+      "legacy/permitted_original_code/6fb977f9554e2ee8/03_export.py",
+      "legacy/permitted_original_code/8b024c1bdab062f4/02_labels.py",
+      "legacy/permitted_original_code/a00833eab1faece0/04_validate.py",
+      "legacy/permitted_original_code/b9dd9d24333615f0/rebuild_b9dd9d243336.py",
+      "legacy/permitted_original_code/bcc19642dfba7ab2/01_qc.py",
+      "legacy/permitted_original_code/f39d2785c52b6a2f/sample_single_source_mean_f39d2785c52b.py",
+      "legacy/permitted_original_code/ff09bb3378ffda67/remaining_and_immutability_ff09bb3378ff.py"
+    ],
+    "blockers": [],
+    "public_asset_manifest": "experiments/david/sources.yaml",
+    "public_protocol": "experiments/david/protocol.json",
+    "edge_evidence": "PRIOR_UNCHANGED_IMPLEMENTATION_RECEIPTS",
+    "edges": [
+      {
+        "from": "public_assets",
+        "to": "parse",
+        "implementation_status": "PRIOR_VERIFIED_UNCHANGED",
+        "code_reference": "experiments/david/run.sh"
+      },
+      {
+        "from": "parse",
+        "to": "native_label_QC",
+        "implementation_status": "PRIOR_VERIFIED_UNCHANGED",
+        "code_reference": "experiments/david/run.sh"
+      },
+      {
+        "from": "native_label_QC",
+        "to": "canonical_table",
+        "implementation_status": "PRIOR_VERIFIED_UNCHANGED",
+        "code_reference": "experiments/david/run.sh"
+      },
+      {
+        "from": "canonical_table",
+        "to": "split",
+        "implementation_status": "PRIOR_VERIFIED_UNCHANGED",
+        "code_reference": "experiments/david/run.sh"
+      },
+      {
+        "from": "split",
+        "to": "verify",
+        "implementation_status": "PRIOR_VERIFIED_UNCHANGED",
+        "code_reference": "experiments/david/run.sh"
+      }
+    ]
+  },
+  {
+    "experiment": "geisberg",
+    "tasks": [
+      "utr_6b5f576169374ec0"
+    ],
+    "nodes": [
+      "public_assets",
+      "parse",
+      "native_label_QC",
+      "canonical_table",
+      "split",
+      "verify"
+    ],
+    "connected_verified": false,
+    "legacy_replay_boundary": "selected cohort validation and label replay; not independent source-to-QC",
+    "code_references": [
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "legacy/permitted_original_code/04d003a89241e0ba/00_download.py",
+      "legacy/permitted_original_code/13eb55147ea77312/maputr_replicate_mean_13eb55147ea7.py",
+      "legacy/permitted_original_code/4edb3b1e81508871/rabani_mean_4edb3b1e8150.py",
+      "legacy/permitted_original_code/59aa040bd4fbd656/common_59aa040bd4fb.py",
+      "legacy/permitted_original_code/6fb977f9554e2ee8/03_export.py",
+      "legacy/permitted_original_code/8b024c1bdab062f4/02_labels.py",
+      "legacy/permitted_original_code/a00833eab1faece0/04_validate.py",
+      "legacy/permitted_original_code/bcc19642dfba7ab2/01_qc.py",
+      "legacy/permitted_original_code/f39d2785c52b6a2f/sample_single_source_mean_f39d2785c52b.py",
+      "legacy/permitted_original_code/ff09bb3378ffda67/remaining_and_immutability_ff09bb3378ff.py"
+    ],
+    "blockers": [
+      "LEGACY_SELECTED_COHORT_AND_REFERENCE_MANIFEST_DEPENDENCY",
+      "PUBLIC_PARSE_QC_LABEL_ADAPTER_NOT_CONNECTED",
+      "TASK_SPECIFIC_SPLIT_RECONSTRUCTION_NOT_CONNECTED",
+      "EXCLUDED_OR_RIGHTS_UNVERIFIED_SOURCE_REFERENCES",
+      "AUTHENTICATED_ASSEMBLY_ANNOTATION_COORDINATES",
+      "FULL_PRECISION_LABEL_SOURCE"
+    ],
+    "public_asset_manifest": "experiments/geisberg/sources.yaml",
+    "public_protocol": "experiments/geisberg/protocol.json",
+    "edge_evidence": "LEGACY_CODE_REFERENCES_ONLY_NOT_CONNECTED",
+    "edges": [
+      {
+        "from": "public_assets",
+        "to": "parse",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "parse",
+        "to": "native_label_QC",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "native_label_QC",
+        "to": "canonical_table",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "canonical_table",
+        "to": "split",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "split",
+        "to": "verify",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      }
+    ]
+  },
+  {
+    "experiment": "maputr",
+    "tasks": [
+      "utr_48dffbe6728f694f",
+      "utr_858c00fea036e5c4",
+      "utr_85982374611f6ed4",
+      "utr_aeb310a32704b736",
+      "utr_d5dfa822e3a0dab7",
+      "utr_ea0f7e0f771b6ff4"
+    ],
+    "nodes": [
+      "public_assets",
+      "parse",
+      "native_label_QC",
+      "canonical_table",
+      "split",
+      "verify"
+    ],
+    "connected_verified": false,
+    "legacy_replay_boundary": "selected cohort validation and label replay; not independent source-to-QC",
+    "code_references": [
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "legacy/permitted_original_code/04d003a89241e0ba/00_download.py",
+      "legacy/permitted_original_code/13eb55147ea77312/maputr_replicate_mean_13eb55147ea7.py",
+      "legacy/permitted_original_code/4edb3b1e81508871/rabani_mean_4edb3b1e8150.py",
+      "legacy/permitted_original_code/59aa040bd4fbd656/common_59aa040bd4fb.py",
+      "legacy/permitted_original_code/6fb977f9554e2ee8/03_export.py",
+      "legacy/permitted_original_code/8b024c1bdab062f4/02_labels.py",
+      "legacy/permitted_original_code/a00833eab1faece0/04_validate.py",
+      "legacy/permitted_original_code/b9dd9d24333615f0/rebuild_b9dd9d243336.py",
+      "legacy/permitted_original_code/bcc19642dfba7ab2/01_qc.py",
+      "legacy/permitted_original_code/f39d2785c52b6a2f/sample_single_source_mean_f39d2785c52b.py",
+      "legacy/permitted_original_code/ff09bb3378ffda67/remaining_and_immutability_ff09bb3378ff.py"
+    ],
+    "blockers": [
+      "LEGACY_SELECTED_COHORT_AND_REFERENCE_MANIFEST_DEPENDENCY",
+      "PUBLIC_PARSE_QC_LABEL_ADAPTER_NOT_CONNECTED",
+      "TASK_SPECIFIC_SPLIT_RECONSTRUCTION_NOT_CONNECTED",
+      "EXCLUDED_OR_RIGHTS_UNVERIFIED_SOURCE_REFERENCES"
+    ],
+    "public_asset_manifest": "experiments/maputr/sources.yaml",
+    "public_protocol": "experiments/maputr/protocol.json",
+    "edge_evidence": "LEGACY_CODE_REFERENCES_ONLY_NOT_CONNECTED",
+    "edges": [
+      {
+        "from": "public_assets",
+        "to": "parse",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "parse",
+        "to": "native_label_QC",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "native_label_QC",
+        "to": "canonical_table",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "canonical_table",
+        "to": "split",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "split",
+        "to": "verify",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      }
+    ]
+  },
+  {
+    "experiment": "penta",
+    "tasks": [
+      "utr_18cb4c9502e6584f",
+      "utr_1b0a9957a7ef5be8",
+      "utr_23f50b2e3997c378",
+      "utr_3f5ade8127f39bd8",
+      "utr_42aac7df42d87905",
+      "utr_4766e779393c9537",
+      "utr_4e12b239f00d3656",
+      "utr_52e4287c9a2f16c0",
+      "utr_71545ec9d88f22af",
+      "utr_86e4b989c4d89eff",
+      "utr_99cc430be4587c7e",
+      "utr_9a1238c897ad7a87",
+      "utr_b0c59401c88c5811",
+      "utr_c7dab2e1993d84cb",
+      "utr_cad669ae279bbb8b",
+      "utr_e936f0d29079c40e"
+    ],
+    "nodes": [
+      "public_assets",
+      "parse",
+      "native_label_QC",
+      "canonical_table",
+      "split",
+      "verify"
+    ],
+    "connected_verified": false,
+    "legacy_replay_boundary": "selected cohort validation and label replay; not independent source-to-QC",
+    "code_references": [],
+    "blockers": [
+      "PROTECTED_NO_IMPLEMENTATION_OR_ASSETS_PUBLISHED"
+    ],
+    "public_asset_manifest": "experiments/penta/sources.yaml",
+    "public_protocol": "experiments/penta/protocol.json",
+    "edge_evidence": "PROTECTED_EMPTY_INTERFACE",
+    "edges": []
+  },
+  {
+    "experiment": "rabani",
+    "tasks": [
+      "utr_0338603290677589",
+      "utr_b4746eeacd4c33d5"
+    ],
+    "nodes": [
+      "public_assets",
+      "parse",
+      "native_label_QC",
+      "canonical_table",
+      "split",
+      "verify"
+    ],
+    "connected_verified": true,
+    "legacy_replay_boundary": "selected cohort validation and label replay; not independent source-to-QC",
+    "code_references": [
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "legacy/permitted_original_code/04d003a89241e0ba/00_download.py",
+      "legacy/permitted_original_code/13eb55147ea77312/maputr_replicate_mean_13eb55147ea7.py",
+      "legacy/permitted_original_code/3529848699279223/seal_352984869927.py",
+      "legacy/permitted_original_code/4edb3b1e81508871/rabani_mean_4edb3b1e8150.py",
+      "legacy/permitted_original_code/59aa040bd4fbd656/common_59aa040bd4fb.py",
+      "legacy/permitted_original_code/6fb977f9554e2ee8/03_export.py",
+      "legacy/permitted_original_code/7f59b8398da06740/read_iid_split_7f59b8398da0.py",
+      "legacy/permitted_original_code/8550fb26164726dc/verify_allocator_8550fb261647.py",
+      "legacy/permitted_original_code/8b024c1bdab062f4/02_labels.py",
+      "legacy/permitted_original_code/a00833eab1faece0/04_validate.py",
+      "legacy/permitted_original_code/a04ed728a24b9c4f/audit_virus_labels_a04ed728a24b.py",
+      "legacy/permitted_original_code/aa96a6973d521b66/rabani_minus_aa96a6973d52.py",
+      "legacy/permitted_original_code/b9dd9d24333615f0/rebuild_b9dd9d243336.py",
+      "legacy/permitted_original_code/bcc19642dfba7ab2/01_qc.py",
+      "legacy/permitted_original_code/f39d2785c52b6a2f/sample_single_source_mean_f39d2785c52b.py",
+      "legacy/permitted_original_code/ff09bb3378ffda67/remaining_and_immutability_ff09bb3378ff.py"
+    ],
+    "blockers": [],
+    "public_asset_manifest": "experiments/rabani/sources.yaml",
+    "public_protocol": "experiments/rabani/protocol.json",
+    "edge_evidence": "PRIOR_UNCHANGED_IMPLEMENTATION_RECEIPTS",
+    "edges": [
+      {
+        "from": "public_assets",
+        "to": "parse",
+        "implementation_status": "PRIOR_VERIFIED_UNCHANGED",
+        "code_reference": "experiments/rabani/run.sh"
+      },
+      {
+        "from": "parse",
+        "to": "native_label_QC",
+        "implementation_status": "PRIOR_VERIFIED_UNCHANGED",
+        "code_reference": "experiments/rabani/run.sh"
+      },
+      {
+        "from": "native_label_QC",
+        "to": "canonical_table",
+        "implementation_status": "PRIOR_VERIFIED_UNCHANGED",
+        "code_reference": "experiments/rabani/run.sh"
+      },
+      {
+        "from": "canonical_table",
+        "to": "split",
+        "implementation_status": "PRIOR_VERIFIED_UNCHANGED",
+        "code_reference": "experiments/rabani/run.sh"
+      },
+      {
+        "from": "split",
+        "to": "verify",
+        "implementation_status": "PRIOR_VERIFIED_UNCHANGED",
+        "code_reference": "experiments/rabani/run.sh"
+      }
+    ]
+  },
+  {
+    "experiment": "sabeti",
+    "tasks": [
+      "utr_5a049440e3b41575",
+      "utr_5a7ff7a1194714c8",
+      "utr_6293fea4a336d35e",
+      "utr_e2b95226185b2b10",
+      "utr_f46c3034b88793fe",
+      "utr_f86f305e496d5431"
+    ],
+    "nodes": [
+      "public_assets",
+      "parse",
+      "native_label_QC",
+      "canonical_table",
+      "split",
+      "verify"
+    ],
+    "connected_verified": false,
+    "legacy_replay_boundary": "selected cohort validation and label replay; not independent source-to-QC",
+    "code_references": [
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "legacy/permitted_original_code/04d003a89241e0ba/00_download.py",
+      "legacy/permitted_original_code/13eb55147ea77312/maputr_replicate_mean_13eb55147ea7.py",
+      "legacy/permitted_original_code/4edb3b1e81508871/rabani_mean_4edb3b1e8150.py",
+      "legacy/permitted_original_code/59aa040bd4fbd656/common_59aa040bd4fb.py",
+      "legacy/permitted_original_code/6fb977f9554e2ee8/03_export.py",
+      "legacy/permitted_original_code/8b024c1bdab062f4/02_labels.py",
+      "legacy/permitted_original_code/a00833eab1faece0/04_validate.py",
+      "legacy/permitted_original_code/b9dd9d24333615f0/rebuild_b9dd9d243336.py",
+      "legacy/permitted_original_code/bcc19642dfba7ab2/01_qc.py",
+      "legacy/permitted_original_code/f39d2785c52b6a2f/sample_single_source_mean_f39d2785c52b.py",
+      "legacy/permitted_original_code/ff09bb3378ffda67/remaining_and_immutability_ff09bb3378ff.py"
+    ],
+    "blockers": [
+      "LEGACY_SELECTED_COHORT_AND_REFERENCE_MANIFEST_DEPENDENCY",
+      "PUBLIC_PARSE_QC_LABEL_ADAPTER_NOT_CONNECTED",
+      "TASK_SPECIFIC_SPLIT_RECONSTRUCTION_NOT_CONNECTED",
+      "EXCLUDED_OR_RIGHTS_UNVERIFIED_SOURCE_REFERENCES"
+    ],
+    "public_asset_manifest": "experiments/sabeti/sources.yaml",
+    "public_protocol": "experiments/sabeti/protocol.json",
+    "edge_evidence": "LEGACY_CODE_REFERENCES_ONLY_NOT_CONNECTED",
+    "edges": [
+      {
+        "from": "public_assets",
+        "to": "parse",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "parse",
+        "to": "native_label_QC",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "native_label_QC",
+        "to": "canonical_table",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "canonical_table",
+        "to": "split",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "split",
+        "to": "verify",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      }
+    ]
+  },
+  {
+    "experiment": "sample",
+    "tasks": [
+      "utr_2c6d4fc8ed1c8fb4",
+      "utr_488fa11a9c26c38c",
+      "utr_6cd24f44734a66b4",
+      "utr_7b5160f81040ffb2",
+      "utr_89bc8436eb3cec18",
+      "utr_a2759395ddafc104",
+      "utr_d64d4f22b55a1532",
+      "utr_f3dd4c26f4a2aa3a"
+    ],
+    "nodes": [
+      "public_assets",
+      "parse",
+      "native_label_QC",
+      "canonical_table",
+      "split",
+      "verify"
+    ],
+    "connected_verified": false,
+    "legacy_replay_boundary": "selected cohort validation and label replay; not independent source-to-QC",
+    "code_references": [
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "legacy/permitted_original_code/04d003a89241e0ba/00_download.py",
+      "legacy/permitted_original_code/13eb55147ea77312/maputr_replicate_mean_13eb55147ea7.py",
+      "legacy/permitted_original_code/4edb3b1e81508871/rabani_mean_4edb3b1e8150.py",
+      "legacy/permitted_original_code/59aa040bd4fbd656/common_59aa040bd4fb.py",
+      "legacy/permitted_original_code/6fb977f9554e2ee8/03_export.py",
+      "legacy/permitted_original_code/8b024c1bdab062f4/02_labels.py",
+      "legacy/permitted_original_code/a00833eab1faece0/04_validate.py",
+      "legacy/permitted_original_code/b9dd9d24333615f0/rebuild_b9dd9d243336.py",
+      "legacy/permitted_original_code/bcc19642dfba7ab2/01_qc.py",
+      "legacy/permitted_original_code/f39d2785c52b6a2f/sample_single_source_mean_f39d2785c52b.py",
+      "legacy/permitted_original_code/ff09bb3378ffda67/remaining_and_immutability_ff09bb3378ff.py"
+    ],
+    "blockers": [
+      "LEGACY_SELECTED_COHORT_AND_REFERENCE_MANIFEST_DEPENDENCY",
+      "PUBLIC_PARSE_QC_LABEL_ADAPTER_NOT_CONNECTED",
+      "TASK_SPECIFIC_SPLIT_RECONSTRUCTION_NOT_CONNECTED",
+      "EXCLUDED_OR_RIGHTS_UNVERIFIED_SOURCE_REFERENCES"
+    ],
+    "public_asset_manifest": "experiments/sample/sources.yaml",
+    "public_protocol": "experiments/sample/protocol.json",
+    "edge_evidence": "LEGACY_CODE_REFERENCES_ONLY_NOT_CONNECTED",
+    "edges": [
+      {
+        "from": "public_assets",
+        "to": "parse",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "parse",
+        "to": "native_label_QC",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "native_label_QC",
+        "to": "canonical_table",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "canonical_table",
+        "to": "split",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "split",
+        "to": "verify",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      }
+    ]
+  },
+  {
+    "experiment": "su",
+    "tasks": [
+      "utr_06730c0fd2b2c365",
+      "utr_8aa3daf4790ed43e"
+    ],
+    "nodes": [
+      "public_assets",
+      "parse",
+      "native_label_QC",
+      "canonical_table",
+      "split",
+      "verify"
+    ],
+    "connected_verified": false,
+    "legacy_replay_boundary": "selected cohort validation and label replay; not independent source-to-QC",
+    "code_references": [
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "legacy/permitted_original_code/04d003a89241e0ba/00_download.py",
+      "legacy/permitted_original_code/13eb55147ea77312/maputr_replicate_mean_13eb55147ea7.py",
+      "legacy/permitted_original_code/4edb3b1e81508871/rabani_mean_4edb3b1e8150.py",
+      "legacy/permitted_original_code/59aa040bd4fbd656/common_59aa040bd4fb.py",
+      "legacy/permitted_original_code/6fb977f9554e2ee8/03_export.py",
+      "legacy/permitted_original_code/8b024c1bdab062f4/02_labels.py",
+      "legacy/permitted_original_code/a00833eab1faece0/04_validate.py",
+      "legacy/permitted_original_code/b9dd9d24333615f0/rebuild_b9dd9d243336.py",
+      "legacy/permitted_original_code/bcc19642dfba7ab2/01_qc.py",
+      "legacy/permitted_original_code/f39d2785c52b6a2f/sample_single_source_mean_f39d2785c52b.py",
+      "legacy/permitted_original_code/ff09bb3378ffda67/remaining_and_immutability_ff09bb3378ff.py"
+    ],
+    "blockers": [
+      "LEGACY_SELECTED_COHORT_AND_REFERENCE_MANIFEST_DEPENDENCY",
+      "PUBLIC_PARSE_QC_LABEL_ADAPTER_NOT_CONNECTED",
+      "TASK_SPECIFIC_SPLIT_RECONSTRUCTION_NOT_CONNECTED",
+      "EXCLUDED_OR_RIGHTS_UNVERIFIED_SOURCE_REFERENCES"
+    ],
+    "public_asset_manifest": "experiments/su/sources.yaml",
+    "public_protocol": "experiments/su/protocol.json",
+    "edge_evidence": "F029_BATCH1_ACTUAL_NETWORK_QC_COMPARE_OFFLINE; F028_BLOCKED",
+    "edges": [
+      {
+        "from": "public_assets",
+        "to": "parse",
+        "task_uid": "utr_8aa3daf4790ed43e",
+        "implementation_status": "BATCH1_VERIFIED",
+        "code_reference": "experiments/su/pipeline.py"
+      },
+      {
+        "from": "parse",
+        "to": "native_label_QC",
+        "task_uid": "utr_8aa3daf4790ed43e",
+        "implementation_status": "BATCH1_VERIFIED",
+        "code_reference": "experiments/su/pipeline.py"
+      },
+      {
+        "from": "native_label_QC",
+        "to": "canonical_table",
+        "task_uid": "utr_8aa3daf4790ed43e",
+        "implementation_status": "BATCH1_VERIFIED",
+        "code_reference": "experiments/su/pipeline.py"
+      },
+      {
+        "from": "canonical_table",
+        "to": "split",
+        "task_uid": "utr_8aa3daf4790ed43e",
+        "implementation_status": "BATCH1_VERIFIED",
+        "code_reference": "experiments/su/pipeline.py"
+      },
+      {
+        "from": "split",
+        "to": "verify",
+        "task_uid": "utr_8aa3daf4790ed43e",
+        "implementation_status": "BATCH1_VERIFIED",
+        "code_reference": "experiments/su/pipeline.py"
+      }
+    ],
+    "verified_task_uids": [
+      "utr_8aa3daf4790ed43e"
+    ],
+    "blocked_task_uids": [
+      "utr_06730c0fd2b2c365"
+    ]
+  },
+  {
+    "experiment": "tria",
+    "tasks": [
+      "utr_1130e1a97994ed7c",
+      "utr_1526f77027343df9",
+      "utr_24f47fb068f56aa5",
+      "utr_285512dfbedddada",
+      "utr_37e2e93b3a917f69",
+      "utr_39684b30546bb820",
+      "utr_3b29ef424bb366da",
+      "utr_3ed151a3f431c0fc",
+      "utr_40d4d205807b82c4",
+      "utr_4685ccfa050a7d42",
+      "utr_555c7286f453dfb9",
+      "utr_62b5340faa5e0892",
+      "utr_638b4d2805b867dc",
+      "utr_63ab67668281f4ba",
+      "utr_645938c56752ff4d",
+      "utr_661d7e8d730a56dd",
+      "utr_72c1b8569dc51016",
+      "utr_7d8657cef969ddef",
+      "utr_809c61add2e7309f",
+      "utr_8bfed641421abdf9",
+      "utr_9740f331580fef6d",
+      "utr_a375a7b259295e9c",
+      "utr_a69fff5d927d6124",
+      "utr_b42571cd40f19a04",
+      "utr_beca0c269979fd98",
+      "utr_cf89f2348f5842dc",
+      "utr_d864b371bb7d2fbe",
+      "utr_e2e6e5f467164d3a",
+      "utr_fa812688da7c80be",
+      "utr_fd0450063f819f2e"
+    ],
+    "nodes": [
+      "public_assets",
+      "parse",
+      "native_label_QC",
+      "canonical_table",
+      "split",
+      "verify"
+    ],
+    "connected_verified": false,
+    "legacy_replay_boundary": "selected cohort validation and label replay; not independent source-to-QC",
+    "code_references": [
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "legacy/permitted_original_code/04d003a89241e0ba/00_download.py",
+      "legacy/permitted_original_code/13eb55147ea77312/maputr_replicate_mean_13eb55147ea7.py",
+      "legacy/permitted_original_code/4edb3b1e81508871/rabani_mean_4edb3b1e8150.py",
+      "legacy/permitted_original_code/59aa040bd4fbd656/common_59aa040bd4fb.py",
+      "legacy/permitted_original_code/6fb977f9554e2ee8/03_export.py",
+      "legacy/permitted_original_code/8b024c1bdab062f4/02_labels.py",
+      "legacy/permitted_original_code/a00833eab1faece0/04_validate.py",
+      "legacy/permitted_original_code/b9dd9d24333615f0/rebuild_b9dd9d243336.py",
+      "legacy/permitted_original_code/bcc19642dfba7ab2/01_qc.py",
+      "legacy/permitted_original_code/f39d2785c52b6a2f/sample_single_source_mean_f39d2785c52b.py"
+    ],
+    "blockers": [
+      "LEGACY_SELECTED_COHORT_AND_REFERENCE_MANIFEST_DEPENDENCY",
+      "PUBLIC_PARSE_QC_LABEL_ADAPTER_NOT_CONNECTED",
+      "TASK_SPECIFIC_SPLIT_RECONSTRUCTION_NOT_CONNECTED",
+      "EXCLUDED_OR_RIGHTS_UNVERIFIED_SOURCE_REFERENCES"
+    ],
+    "public_asset_manifest": "experiments/tria/sources.yaml",
+    "public_protocol": "experiments/tria/protocol.json",
+    "edge_evidence": "LEGACY_CODE_REFERENCES_ONLY_NOT_CONNECTED",
+    "edges": [
+      {
+        "from": "public_assets",
+        "to": "parse",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "parse",
+        "to": "native_label_QC",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "native_label_QC",
+        "to": "canonical_table",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "canonical_table",
+        "to": "split",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "split",
+        "to": "verify",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      }
+    ]
+  },
+  {
+    "experiment": "virus197",
+    "tasks": [
+      "utr_15f4f2685e73ee3b",
+      "utr_8b56610157c9069b"
+    ],
+    "nodes": [
+      "public_assets",
+      "parse",
+      "native_label_QC",
+      "canonical_table",
+      "split",
+      "verify"
+    ],
+    "connected_verified": false,
+    "legacy_replay_boundary": "selected cohort validation and label replay; not independent source-to-QC",
+    "code_references": [
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "legacy/permitted_original_code/04d003a89241e0ba/00_download.py",
+      "legacy/permitted_original_code/13eb55147ea77312/maputr_replicate_mean_13eb55147ea7.py",
+      "legacy/permitted_original_code/3529848699279223/seal_352984869927.py",
+      "legacy/permitted_original_code/4edb3b1e81508871/rabani_mean_4edb3b1e8150.py",
+      "legacy/permitted_original_code/59aa040bd4fbd656/common_59aa040bd4fb.py",
+      "legacy/permitted_original_code/6fb977f9554e2ee8/03_export.py",
+      "legacy/permitted_original_code/7f59b8398da06740/read_iid_split_7f59b8398da0.py",
+      "legacy/permitted_original_code/8550fb26164726dc/verify_allocator_8550fb261647.py",
+      "legacy/permitted_original_code/8b024c1bdab062f4/02_labels.py",
+      "legacy/permitted_original_code/8bc410c3072667f0/finalize_8bc410c30726.py",
+      "legacy/permitted_original_code/a00833eab1faece0/04_validate.py",
+      "legacy/permitted_original_code/a04ed728a24b9c4f/audit_virus_labels_a04ed728a24b.py",
+      "legacy/permitted_original_code/aa96a6973d521b66/rabani_minus_aa96a6973d52.py",
+      "legacy/permitted_original_code/bcc19642dfba7ab2/01_qc.py",
+      "legacy/permitted_original_code/cec699af197e4d4a/secondary_draft_cec699af197e.py",
+      "legacy/permitted_original_code/f21220448d3bca0d/read_admission_split_f21220448d3b.py",
+      "legacy/permitted_original_code/f22f312bd5f734ad/virus_reconcile_f22f312bd5f7.py",
+      "legacy/permitted_original_code/f39d2785c52b6a2f/sample_single_source_mean_f39d2785c52b.py",
+      "legacy/permitted_original_code/ff09bb3378ffda67/remaining_and_immutability_ff09bb3378ff.py"
+    ],
+    "blockers": [
+      "LEGACY_SELECTED_COHORT_AND_REFERENCE_MANIFEST_DEPENDENCY",
+      "PUBLIC_PARSE_QC_LABEL_ADAPTER_NOT_CONNECTED",
+      "TASK_SPECIFIC_SPLIT_RECONSTRUCTION_NOT_CONNECTED",
+      "EXCLUDED_OR_RIGHTS_UNVERIFIED_SOURCE_REFERENCES"
+    ],
+    "public_asset_manifest": "experiments/virus197/sources.yaml",
+    "public_protocol": "experiments/virus197/protocol.json",
+    "edge_evidence": "LEGACY_CODE_REFERENCES_ONLY_NOT_CONNECTED",
+    "edges": [
+      {
+        "from": "public_assets",
+        "to": "parse",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "parse",
+        "to": "native_label_QC",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "native_label_QC",
+        "to": "canonical_table",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "canonical_table",
+        "to": "split",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "split",
+        "to": "verify",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      }
+    ]
+  },
+  {
+    "experiment": "yeast_leaders",
+    "tasks": [
+      "utr_147ba43b40581719"
+    ],
+    "nodes": [
+      "public_assets",
+      "parse",
+      "native_label_QC",
+      "canonical_table",
+      "split",
+      "verify"
+    ],
+    "connected_verified": false,
+    "legacy_replay_boundary": "selected cohort validation and label replay; not independent source-to-QC",
+    "code_references": [
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "legacy/permitted_original_code/04d003a89241e0ba/00_download.py",
+      "legacy/permitted_original_code/13eb55147ea77312/maputr_replicate_mean_13eb55147ea7.py",
+      "legacy/permitted_original_code/4edb3b1e81508871/rabani_mean_4edb3b1e8150.py",
+      "legacy/permitted_original_code/59aa040bd4fbd656/common_59aa040bd4fb.py",
+      "legacy/permitted_original_code/6fb977f9554e2ee8/03_export.py",
+      "legacy/permitted_original_code/8b024c1bdab062f4/02_labels.py",
+      "legacy/permitted_original_code/a00833eab1faece0/04_validate.py",
+      "legacy/permitted_original_code/b9dd9d24333615f0/rebuild_b9dd9d243336.py",
+      "legacy/permitted_original_code/bcc19642dfba7ab2/01_qc.py",
+      "legacy/permitted_original_code/f39d2785c52b6a2f/sample_single_source_mean_f39d2785c52b.py",
+      "legacy/permitted_original_code/ff09bb3378ffda67/remaining_and_immutability_ff09bb3378ff.py"
+    ],
+    "blockers": [
+      "LEGACY_SELECTED_COHORT_AND_REFERENCE_MANIFEST_DEPENDENCY",
+      "PUBLIC_PARSE_QC_LABEL_ADAPTER_NOT_CONNECTED",
+      "TASK_SPECIFIC_SPLIT_RECONSTRUCTION_NOT_CONNECTED",
+      "EXCLUDED_OR_RIGHTS_UNVERIFIED_SOURCE_REFERENCES"
+    ],
+    "public_asset_manifest": "experiments/yeast_leaders/sources.yaml",
+    "public_protocol": "experiments/yeast_leaders/protocol.json",
+    "edge_evidence": "LEGACY_CODE_REFERENCES_ONLY_NOT_CONNECTED",
+    "edges": [
+      {
+        "from": "public_assets",
+        "to": "parse",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "parse",
+        "to": "native_label_QC",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "native_label_QC",
+        "to": "canonical_table",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "canonical_table",
+        "to": "split",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      },
+      {
+        "from": "split",
+        "to": "verify",
+        "implementation_status": "BLOCKED_PUBLIC_ADAPTER",
+        "code_reference": "metadata/legacy_code_index.csv"
+      }
+    ]
+  },
+  {
+    "experiment": "yeast_random",
+    "tasks": [
+      "utr_4bc9bba9ab45f17f"
+    ],
+    "nodes": [
+      "public_assets",
+      "parse",
+      "native_label_QC",
+      "canonical_table",
+      "split",
+      "verify"
+    ],
+    "connected_verified": true,
+    "legacy_replay_boundary": "selected cohort validation and label replay; not independent source-to-QC",
+    "code_references": [
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "EXCLUDED_SOURCE_INTERNAL_DISPOSITION_ONLY",
+      "legacy/permitted_original_code/04d003a89241e0ba/00_download.py",
+      "legacy/permitted_original_code/13eb55147ea77312/maputr_replicate_mean_13eb55147ea7.py",
+      "legacy/permitted_original_code/4edb3b1e81508871/rabani_mean_4edb3b1e8150.py",
+      "legacy/permitted_original_code/59aa040bd4fbd656/common_59aa040bd4fb.py",
+      "legacy/permitted_original_code/6fb977f9554e2ee8/03_export.py",
+      "legacy/permitted_original_code/8b024c1bdab062f4/02_labels.py",
+      "legacy/permitted_original_code/a00833eab1faece0/04_validate.py",
+      "legacy/permitted_original_code/bcc19642dfba7ab2/01_qc.py",
+      "legacy/permitted_original_code/f39d2785c52b6a2f/sample_single_source_mean_f39d2785c52b.py",
+      "legacy/permitted_original_code/ff09bb3378ffda67/remaining_and_immutability_ff09bb3378ff.py"
+    ],
+    "blockers": [],
+    "public_asset_manifest": "experiments/yeast_random/sources.yaml",
+    "public_protocol": "experiments/yeast_random/protocol.json",
+    "edge_evidence": "PRIOR_UNCHANGED_IMPLEMENTATION_RECEIPTS",
+    "edges": [
+      {
+        "from": "public_assets",
+        "to": "parse",
+        "implementation_status": "PRIOR_VERIFIED_UNCHANGED",
+        "code_reference": "experiments/yeast_random/run.sh"
+      },
+      {
+        "from": "parse",
+        "to": "native_label_QC",
+        "implementation_status": "PRIOR_VERIFIED_UNCHANGED",
+        "code_reference": "experiments/yeast_random/run.sh"
+      },
+      {
+        "from": "native_label_QC",
+        "to": "canonical_table",
+        "implementation_status": "PRIOR_VERIFIED_UNCHANGED",
+        "code_reference": "experiments/yeast_random/run.sh"
+      },
+      {
+        "from": "canonical_table",
+        "to": "split",
+        "implementation_status": "PRIOR_VERIFIED_UNCHANGED",
+        "code_reference": "experiments/yeast_random/run.sh"
+      },
+      {
+        "from": "split",
+        "to": "verify",
+        "implementation_status": "PRIOR_VERIFIED_UNCHANGED",
+        "code_reference": "experiments/yeast_random/run.sh"
+      }
+    ]
+  }
+]

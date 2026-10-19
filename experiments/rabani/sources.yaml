@@ -1,0 +1,67 @@
+{
+  "assets": [
+    {
+      "source_id": "GSE106677_sequences.txt",
+      "filename": "GSE106677_sequences.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE106nnn/GSE106677/suppl/GSE106677_sequences.txt.gz",
+      "bytes": 3446596,
+      "sha256": "29f901e4016ac307b7327300d2b82701d8c0c7f82478a7ed3e69d8b744bd1f63",
+      "access": "PUBLIC_DIRECT",
+      "doi": "10.1016/j.molcel.2017.11.014",
+      "accession": "GSE106677",
+      "role": "oligo mapping",
+      "data_rights": "DOWNLOAD_ONLY; redistribution unresolved",
+      "version": "GEO fixed content SHA256"
+    },
+    {
+      "source_id": "GSE106677_seq0417.00A.txt",
+      "filename": "GSE106677_seq0417.00A.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE106nnn/GSE106677/suppl/GSE106677_seq0417.00A.txt.gz",
+      "bytes": 1567865,
+      "sha256": "7c175bd255347f1470695226f66f538abe84c3b3718c21a3186ffdfda574f337",
+      "access": "PUBLIC_DIRECT",
+      "doi": "10.1016/j.molcel.2017.11.014",
+      "accession": "GSE106677",
+      "role": "00A normalized longitudinal curve",
+      "data_rights": "DOWNLOAD_ONLY; redistribution unresolved",
+      "version": "GEO fixed content SHA256"
+    },
+    {
+      "source_id": "GSE106677_seq1022.00A.txt",
+      "filename": "GSE106677_seq1022.00A.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE106nnn/GSE106677/suppl/GSE106677_seq1022.00A.txt.gz",
+      "bytes": 1712953,
+      "sha256": "b1fc1a232c0ec49c20c90e89c6b45b5b7ab7e3210c04a1fd24be697d283c8390",
+      "access": "PUBLIC_DIRECT",
+      "doi": "10.1016/j.molcel.2017.11.014",
+      "accession": "GSE106677",
+      "role": "00A normalized longitudinal curve",
+      "data_rights": "DOWNLOAD_ONLY; redistribution unresolved",
+      "version": "GEO fixed content SHA256"
+    },
+    {
+      "source_id": "GSE106677_seq0514.00A.txt",
+      "filename": "GSE106677_seq0514.00A.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE106nnn/GSE106677/suppl/GSE106677_seq0514.00A.txt.gz",
+      "bytes": 640656,
+      "sha256": "4bca83b8f198cdda880c403ce92ae6f7567729aefb66093ff8f4cda6571f532c",
+      "access": "PUBLIC_DIRECT",
+      "doi": "10.1016/j.molcel.2017.11.014",
+      "accession": "GSE106677",
+      "role": "00A normalized longitudinal curve",
+      "data_rights": "DOWNLOAD_ONLY; redistribution unresolved",
+      "version": "GEO fixed content SHA256"
+    },
+    {
+      "source_id": "GSE106677_metadata",
+      "filename": "GSE106677_family.soft.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE106nnn/GSE106677/soft/GSE106677_family.soft.gz",
+      "bytes": 7495,
+      "sha256": "9e6e4b94644644015557b5e189c13dc3eef356c0c83b26fa9724dec79dc9b56d",
+      "access": "PUBLIC_DIRECT",
+      "role": "experimental identity and upstream normalization metadata",
+      "data_rights": "DOWNLOAD_ONLY; redistribution unresolved"
+    }
+  ],
+  "required_unresolved": []
+}

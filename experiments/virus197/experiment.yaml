@@ -1,0 +1,13 @@
+{
+  "experiment": "virus197",
+  "inventory_task_count": 2,
+  "implementation": "NOT_IMPLEMENTED",
+  "reconstruction_status": "NOT_EXECUTED",
+  "scientific_admission_status": "CANDIDATE_ONLY",
+  "public_release_authorization": "NOT_AUTHORIZED",
+  "reference_version": "G3D_CANDIDATE_SNAPSHOT_20261017",
+  "task_id": null,
+  "role": "UNRESOLVED",
+  "data_redistribution": "RIGHTS_UNRESOLVED",
+  "code_redistribution": "NOT_AUTHORIZED"
+}

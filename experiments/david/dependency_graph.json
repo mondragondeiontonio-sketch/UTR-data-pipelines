@@ -1,0 +1,50 @@
+{
+  "experiment": "david",
+  "nodes": [
+    "official publication/accession",
+    "public asset identified and full-byte hash verified",
+    "construct/sequence orientation and condition join",
+    "author processed native endpoint or explicit approved fit",
+    "source-row QC and endpoint replicate aggregation",
+    "canonical sequence and stable IDs",
+    "approved backend fold generation",
+    "independent reference comparator"
+  ],
+  "implemented_edges": [
+    "pinned public asset -> source verification",
+    "source rows -> independent QC and labels",
+    "canonical sequence -> independent IID",
+    "generated labels/folds -> verification"
+  ],
+  "blocked_edges": [],
+  "task_definitions": [
+    {
+      "task_uid": "utr_264c8f79f3924a61",
+      "task_id": "F004____mrna_stability",
+      "cell": "Beas2B",
+      "UTR": "3UTR",
+      "label_formula": "[RNA/(RNA+DNA)]_4h / ([RNA/(RNA+DNA)]_4h + [RNA/(RNA+DNA)]_0h)",
+      "unit": "dimensionless ratio",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_a1c09bda5d5a19b6",
+      "task_id": "F005____mrna_stability",
+      "cell": "Jurkat",
+      "UTR": "3UTR",
+      "label_formula": "[RNA/(RNA+DNA)]_4h / ([RNA/(RNA+DNA)]_4h + [RNA/(RNA+DNA)]_0h)",
+      "unit": "dimensionless ratio",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    }
+  ],
+  "rights": "NOT_A_BLANKET_DATA_LICENSE",
+  "publish": "NOT_AUTHORIZED"
+}

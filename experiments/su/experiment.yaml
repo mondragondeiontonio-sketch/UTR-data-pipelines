@@ -1,0 +1,32 @@
+{
+  "experiment": "su",
+  "dataset_version": "SU_SHSY5Y_AUTHOR_HL_COUNTQC_V1",
+  "condition": "SHSY5Y_U3",
+  "reconstruction_boundary": "AUTHOR_PROCESSED_FIT_AND_SEQUENCE_PLUS_PUBLIC_COUNTS_TO_BENCHMARK_QC_AND_IID",
+  "label_unit": "ln(half-life / 1 minute)",
+  "task_uid": "utr_8aa3daf4790ed43e",
+  "task_id": "F029____half_life_min",
+  "count_gate_columns": [
+    "HS-3U-020-1",
+    "HS-3U-020-2",
+    "HS-3U-020-3"
+  ],
+  "min_mean_count": 100,
+  "split": {
+    "seed": 42,
+    "backend": "SORT_SHA256_LEGACY_MT19937_MODULO10",
+    "folds": 10,
+    "evidence": "Phase C0 F029 fresh exact-only branch; finalizer Aminus-independent same fresh allocator"
+  },
+  "source_log_check_atol": 1e-09,
+  "comparison_atol": 1e-10,
+  "comparison_rtol": 0,
+  "scientific_admission_status": "UNCHANGED_EXTERNAL_METADATA",
+  "training_authorization": false,
+  "active_benchmark": false,
+  "public_release_authorization": false,
+  "blocked_tasks": {
+    "F028": "BLOCKED_AUTHOR_SEQUENCE_AND_COHORT_RULE_CLOSURE"
+  },
+  "methods_provenance": "Fresh project implementation; approved count gate and author sequence/fit identity read as evidence only; no rights-excluded module imported or copied"
+}

@@ -1,0 +1,73 @@
+{
+  "experiment": "castillo",
+  "nodes": [
+    "official publication/accession",
+    "public asset identified and full-byte hash verified",
+    "construct/sequence orientation and condition join",
+    "author processed native endpoint or explicit approved fit",
+    "source-row QC and endpoint replicate aggregation",
+    "canonical sequence and stable IDs",
+    "approved backend fold generation",
+    "independent reference comparator"
+  ],
+  "implemented_edges": [],
+  "blocked_edges": [
+    "266M HepG2 and per-construct/fraction context; need independent per-cell full QC, Rep1-only T-cell and source fraction-weight matching; mixed fresh/reused IID backend."
+  ],
+  "task_definitions": [
+    {
+      "task_uid": "utr_61ba96d27ad9f6a9",
+      "task_id": "F127____rl",
+      "cell": "HepG2",
+      "UTR": "5UTR",
+      "label_formula": "author rl",
+      "unit": "MRL",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_8877d1012c1e9750",
+      "task_id": "F130____rl",
+      "cell": "HEK293T",
+      "UTR": "5UTR",
+      "label_formula": "author rl",
+      "unit": "MRL",
+      "split_action": "REUSED_EXACT_ONLY_HISTORICAL_FOLDS",
+      "seed": 42,
+      "split_backend": "G3B_GLOBAL_COUNT_BALANCED_RANDOM_GROUP_ALLOCATION",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_8e07500a4abd1d01",
+      "task_id": "F129____rl",
+      "cell": "HEK293T",
+      "UTR": "5UTR",
+      "label_formula": "mean_available_replicates(mean_QC_author_MRL_same_sequence)); inherited combined total>=100",
+      "unit": "MRL",
+      "split_action": "REUSED_EXACT_ONLY_HISTORICAL_FOLDS",
+      "seed": 42,
+      "split_backend": "G3B_GLOBAL_COUNT_BALANCED_RANDOM_GROUP_ALLOCATION",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    },
+    {
+      "task_uid": "utr_b06568998b992267",
+      "task_id": "F128____rl",
+      "cell": "T_cell",
+      "UTR": "5UTR",
+      "label_formula": "author Rep1 MRL = sum(fraction proportion r_j * released Rep1 fraction weight_j)",
+      "unit": "MRL",
+      "split_action": "REBUILT_RANDOM_EXACT_SEQUENCE_ONLY",
+      "seed": 42,
+      "split_backend": "INDEPENDENT_SORTED_EXACT_SHA256_SHUFFLE_MOD10",
+      "scientific_admission_status": "CANDIDATE_ONLY_NO_ROLE_CONFLICT_AUTO_RESOLUTION",
+      "public_release_authorization": "NOT_AUTHORIZED"
+    }
+  ],
+  "rights": "NOT_A_BLANKET_DATA_LICENSE",
+  "publish": "NOT_AUTHORIZED"
+}

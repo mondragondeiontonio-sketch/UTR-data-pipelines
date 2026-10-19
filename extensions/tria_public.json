@@ -1,0 +1,304 @@
+{
+  "experiment": "tria_public",
+  "dataset_version": "TRIA_AUTHOR_SOURCE_QC_FROZEN_IID_20261018",
+  "assets": [
+    {
+      "source_id": "Tria-47x28K_decay_rates_by_sequence.csv",
+      "filename": "Tria-47x28K_decay_rates_by_sequence.csv",
+      "url": "https://huggingface.co/datasets/therna/Tria-47x28K/resolve/aa50866a67049d4f09152a41789610b5617ce394/Tria-47x28K_decay_rates_by_sequence.csv",
+      "bytes": 25720923,
+      "sha256": "ec8344aa8248fe19b7644b089694a9e586701df93d91d8b69f7b4009464000dd",
+      "access": "PUBLIC_DIRECT",
+      "role": "AUTHOR_RELEASED_NORMALIZED_MEASUREMENT",
+      "pinned_revision": "aa50866a67049d4f09152a41789610b5617ce394"
+    },
+    {
+      "source_id": "Tria-47x28K_dPCR_normalized_mean_counts_by_sequence.csv",
+      "filename": "Tria-47x28K_dPCR_normalized_mean_counts_by_sequence.csv",
+      "url": "https://huggingface.co/datasets/therna/Tria-47x28K/resolve/aa50866a67049d4f09152a41789610b5617ce394/Tria-47x28K_dPCR_normalized_mean_counts_by_sequence.csv",
+      "bytes": 106699443,
+      "sha256": "3d699358a0d4e8cb0b583635453ea01e1ecf4941124b9abea25eb31c2afc908d",
+      "access": "PUBLIC_DIRECT",
+      "role": "AUTHOR_RELEASED_NORMALIZED_MEASUREMENT",
+      "pinned_revision": "aa50866a67049d4f09152a41789610b5617ce394"
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "F158____AsPC-1",
+      "task_uid": "utr_1130e1a97994ed7c",
+      "cell": "AsPC-1",
+      "split_bundle_path": "resources/splits_tria/utr_1130e1a97994ed7c.csv.gz",
+      "split_sha256": "d8e52bff89861d91e48946f0497bd0af372287c590ca9d73b45a53864606b92c",
+      "historical_iid_sha256": "4c676c68cced11b37a7e50af44f0a200e0b96ca33ab9a6cf6e794bd88b0201df",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____A549",
+      "task_uid": "utr_1526f77027343df9",
+      "cell": "A549",
+      "split_bundle_path": "resources/splits_tria/utr_1526f77027343df9.csv.gz",
+      "split_sha256": "9c08c034ef3e8a4af2587cb7faf54db874b849f937c1186c86de4dcebc18cc2a",
+      "historical_iid_sha256": "8c2ba79c1f82b5f85ca8cb8a624f695469970d05327de2b27821c19f4c26382d",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____A498",
+      "task_uid": "utr_24f47fb068f56aa5",
+      "cell": "A498",
+      "split_bundle_path": "resources/splits_tria/utr_24f47fb068f56aa5.csv.gz",
+      "split_sha256": "3d48a13a7c780645eaf72d8a58e7eb36d66ee0c10865058dc5bd361fbec14b31",
+      "historical_iid_sha256": "1ace7d6d72bda5752b409a4cd941a1eefe288b81904aa16f08af6e565d0b0296",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____LOX-IMVI",
+      "task_uid": "utr_285512dfbedddada",
+      "cell": "LOX-IMVI",
+      "split_bundle_path": "resources/splits_tria/utr_285512dfbedddada.csv.gz",
+      "split_sha256": "8c2326949489efe2ea21c32910794d6148e9dedf31f04359e1c59669d862ac9e",
+      "historical_iid_sha256": "8f0ca04860654b60426ea28ac0f697533b9c2be2a9ab3b8cf4cdedf71aadb5c4",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____RPMI-7951",
+      "task_uid": "utr_37e2e93b3a917f69",
+      "cell": "RPMI-7951",
+      "split_bundle_path": "resources/splits_tria/utr_37e2e93b3a917f69.csv.gz",
+      "split_sha256": "0f94b7bba1806453e5301580f44cc203d3486b53f19ace539f62763b25bb4153",
+      "historical_iid_sha256": "4df226d35c1a5cc55add8be9aaa4a035bf62b789425d6e05f57cbabf5939d2b2",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____LS_180",
+      "task_uid": "utr_39684b30546bb820",
+      "cell": "LS_180",
+      "split_bundle_path": "resources/splits_tria/utr_39684b30546bb820.csv.gz",
+      "split_sha256": "47d1b7cedf4354f8111780286986834213b8865de2fa79fa64a10e6d0601bba7",
+      "historical_iid_sha256": "bd200a840ae2e63fd72e62b7604b855728177b4a8832bc9930efc16220f31a32",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____LoVo",
+      "task_uid": "utr_3b29ef424bb366da",
+      "cell": "LoVo",
+      "split_bundle_path": "resources/splits_tria/utr_3b29ef424bb366da.csv.gz",
+      "split_sha256": "fffe99b834510298d57120233f52932dc4a1f94c1c27111d9d656c778a3d24f6",
+      "historical_iid_sha256": "badc6d4c4152c2e1051bc352ba88f8f33d032c48d3347c7209a85e499f990636",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____KATO_III",
+      "task_uid": "utr_3ed151a3f431c0fc",
+      "cell": "KATO_III",
+      "split_bundle_path": "resources/splits_tria/utr_3ed151a3f431c0fc.csv.gz",
+      "split_sha256": "cdf76b182b4401a3c51fdba35739e70d8117430edc4040498a7218dc99ca0746",
+      "historical_iid_sha256": "2af0c1cfdc9b61c919a5efd003356b2d5d0409b3da6f9b22a216e9abb31c783b",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____NCI-H460",
+      "task_uid": "utr_40d4d205807b82c4",
+      "cell": "NCI-H460",
+      "split_bundle_path": "resources/splits_tria/utr_40d4d205807b82c4.csv.gz",
+      "split_sha256": "b0a0f6df982a3cd88fdef2977d835c0bac12b8eec4dd55f165debef43d7d13e0",
+      "historical_iid_sha256": "5e7c59d963f1e95b00df8c70c2577b71f8483d3a4c49f38b8fe76b12031314d3",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____SW480",
+      "task_uid": "utr_4685ccfa050a7d42",
+      "cell": "SW480",
+      "split_bundle_path": "resources/splits_tria/utr_4685ccfa050a7d42.csv.gz",
+      "split_sha256": "aab69c3b001e0bf6a63e568d5fdf4c03536a1ca93d52100aaabbc1537232089b",
+      "historical_iid_sha256": "ceb65e21f6913288649dfdce31c99e2f1eea58f8fb6828a686812a70492773bd",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____H4",
+      "task_uid": "utr_555c7286f453dfb9",
+      "cell": "H4",
+      "split_bundle_path": "resources/splits_tria/utr_555c7286f453dfb9.csv.gz",
+      "split_sha256": "21310f4a46d8774ed09a0b706330b494234eab2e1d4b3fe87a7ca3bd8f1b251d",
+      "historical_iid_sha256": "df6bf11b0fcf3769c9308ed7bdaaa2b389aae38fafef8fed4d648318d7e40fde",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____SW_900",
+      "task_uid": "utr_62b5340faa5e0892",
+      "cell": "SW_900",
+      "split_bundle_path": "resources/splits_tria/utr_62b5340faa5e0892.csv.gz",
+      "split_sha256": "cc8307aa7811fcae855de9daa8a106ff052e93b090732234d31a9483cbb8326b",
+      "historical_iid_sha256": "5b47887720c319faed2fe2a030944ed19cb85a1b2cd683797e4019c32b50b944",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____Hs_766T",
+      "task_uid": "utr_638b4d2805b867dc",
+      "cell": "Hs_766T",
+      "split_bundle_path": "resources/splits_tria/utr_638b4d2805b867dc.csv.gz",
+      "split_sha256": "b747fe0dec1ada4d8c83e580013f8ad68941a8d5b589453b8978be07a17456a6",
+      "historical_iid_sha256": "9172b62fe1a4cacd2f7222d9babdc58c0ab642b7262de44ed3097bfdbcb4593d",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____MIA_PaCa-2",
+      "task_uid": "utr_63ab67668281f4ba",
+      "cell": "MIA_PaCa-2",
+      "split_bundle_path": "resources/splits_tria/utr_63ab67668281f4ba.csv.gz",
+      "split_sha256": "a0a5dc3d84722e3ce085e03852ced449c47ca0639b3ee120c30f8b0a45b1b911",
+      "historical_iid_sha256": "1637c4c75b25fdded8e821ace3d144ae36b1f3773bd846ca963d0638417fb32d",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____NCI-H23",
+      "task_uid": "utr_645938c56752ff4d",
+      "cell": "NCI-H23",
+      "split_bundle_path": "resources/splits_tria/utr_645938c56752ff4d.csv.gz",
+      "split_sha256": "7c49531f35987a5f96607ec69862cd9aed80c67b1d3f355972feb35993963c41",
+      "historical_iid_sha256": "5a606ff1357d4315c85d24847fa996aabe5e161eb5a29923e962de471b7890ec",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____hTERT-HPNE",
+      "task_uid": "utr_661d7e8d730a56dd",
+      "cell": "hTERT-HPNE",
+      "split_bundle_path": "resources/splits_tria/utr_661d7e8d730a56dd.csv.gz",
+      "split_sha256": "336658c6cfd74e3934093373f7078c5c5d1184627a28840c7c259651bc278fe2",
+      "historical_iid_sha256": "7e927a8980568e2b284a7551a763c99f82ac304155743ba241bf665a15201524",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____A-427",
+      "task_uid": "utr_72c1b8569dc51016",
+      "cell": "A-427",
+      "split_bundle_path": "resources/splits_tria/utr_72c1b8569dc51016.csv.gz",
+      "split_sha256": "43a2aac58f542dcc8d82e2d8f495006429774721968c75a84f6142f14ae0f4b9",
+      "historical_iid_sha256": "4599145d984d5f4cb209770f5c3d89e15bdaada5d84b022ebab79fca4ccda5e1",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____A-172",
+      "task_uid": "utr_7d8657cef969ddef",
+      "cell": "A-172",
+      "split_bundle_path": "resources/splits_tria/utr_7d8657cef969ddef.csv.gz",
+      "split_sha256": "e517c04333c0da2af062aa5da47d610829156dafc9bb06add69930777ec5bff2",
+      "historical_iid_sha256": "11e0e5f7c01096acb8683d86b6a4c3da256672203b1a7692b7e979036a40da99",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____SW48",
+      "task_uid": "utr_809c61add2e7309f",
+      "cell": "SW48",
+      "split_bundle_path": "resources/splits_tria/utr_809c61add2e7309f.csv.gz",
+      "split_sha256": "f3ff24f471ab0acbe9d8ded41ec7b01f3af48cec5ac72ec8dd02eb3a8b04753a",
+      "historical_iid_sha256": "444a501c9e23b80ed06af356754558eedabc88f4093846f29c854a3b0c5a62db",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____HT-29",
+      "task_uid": "utr_8bfed641421abdf9",
+      "cell": "HT-29",
+      "split_bundle_path": "resources/splits_tria/utr_8bfed641421abdf9.csv.gz",
+      "split_sha256": "98e257956f2cae3935131999aff18341df2c08980a975f6b54bb705dd700098a",
+      "historical_iid_sha256": "2f0357a094f5620b6ed737bf5ea0e35f719751671ee08dc9ecc2275575c1fb5c",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____NCI-H2030",
+      "task_uid": "utr_9740f331580fef6d",
+      "cell": "NCI-H2030",
+      "split_bundle_path": "resources/splits_tria/utr_9740f331580fef6d.csv.gz",
+      "split_sha256": "6f7f1277af184c4d7e4c914460e64696bdf174417bbfbe2ab5aa7e1a9ea023e7",
+      "historical_iid_sha256": "7f97bc15ae4a94ec606429698b37c0e88edcdb7abf226ea643ba36d1db51a72a",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____NCI-H2122",
+      "task_uid": "utr_a375a7b259295e9c",
+      "cell": "NCI-H2122",
+      "split_bundle_path": "resources/splits_tria/utr_a375a7b259295e9c.csv.gz",
+      "split_sha256": "7f870f2bd86e2befe2ebfb136cc88adb000982be4a8d4ad3eb0cee1be197563d",
+      "historical_iid_sha256": "31e70176e3565d48c091823586ece43452e7ad5a26f1bfdc86a1c281c4408323",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____HOP62",
+      "task_uid": "utr_a69fff5d927d6124",
+      "cell": "HOP62",
+      "split_bundle_path": "resources/splits_tria/utr_a69fff5d927d6124.csv.gz",
+      "split_sha256": "c59a313f6ed8f0013a7551dfba9d8b0efd76812b1f71d3fb845e368973810fc1",
+      "historical_iid_sha256": "928f819c7e6b53967821e67a378383991770832c8fef92fd3ef4377965e2ca0a",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____PANC-1",
+      "task_uid": "utr_b42571cd40f19a04",
+      "cell": "PANC-1",
+      "split_bundle_path": "resources/splits_tria/utr_b42571cd40f19a04.csv.gz",
+      "split_sha256": "bcba274688f52a58eef5a2f159d78d51e6c304ec9f4ac296bd05565a9d9e5ad2",
+      "historical_iid_sha256": "0ca9e8a25dbe5c6eb2cfb62526634a2f2ea6d9ebc76243f3104fbbd82b1b65e7",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____J82",
+      "task_uid": "utr_beca0c269979fd98",
+      "cell": "J82",
+      "split_bundle_path": "resources/splits_tria/utr_beca0c269979fd98.csv.gz",
+      "split_sha256": "3add99e0986002ec6643b4d441a926078379b7ffe6681ec34cad02cbdf67af5e",
+      "historical_iid_sha256": "b5a8f2b45e6f878c9f779651c8147bf84fe460890b7e3af81410bdfa3f6eada5",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____NCI-H1792",
+      "task_uid": "utr_cf89f2348f5842dc",
+      "cell": "NCI-H1792",
+      "split_bundle_path": "resources/splits_tria/utr_cf89f2348f5842dc.csv.gz",
+      "split_sha256": "591a1438d946370efad35325bfcbe453556a08ada0b76bbc890ad0ffdda0ac76",
+      "historical_iid_sha256": "c4e91628098d129036342da99998094a736b799d4e5d8a8d4e45409a69ac999f",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____C-33A",
+      "task_uid": "utr_d864b371bb7d2fbe",
+      "cell": "C-33A",
+      "split_bundle_path": "resources/splits_tria/utr_d864b371bb7d2fbe.csv.gz",
+      "split_sha256": "de9c898538b90f04bd087559673f7e1c77af7c12008145f41fb5540cf438c703",
+      "historical_iid_sha256": "a47fb2bb3edb691d00fafd9f548c7dc49d56d214f3ecc3682eae6673f704497f",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____BT-474",
+      "task_uid": "utr_e2e6e5f467164d3a",
+      "cell": "BT-474",
+      "split_bundle_path": "resources/splits_tria/utr_e2e6e5f467164d3a.csv.gz",
+      "split_sha256": "b213f942b7c4c6b4c2f83d57fa6f8f5d3b3e852e395fe4531a0872d50a512566",
+      "historical_iid_sha256": "ac19c14801ad8de05311a72133d9f3fc57abbf09886279b64fb4e51c5655f184",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____SW_1271",
+      "task_uid": "utr_fa812688da7c80be",
+      "cell": "SW_1271",
+      "split_bundle_path": "resources/splits_tria/utr_fa812688da7c80be.csv.gz",
+      "split_sha256": "dabbdc5463a94669426a312f178745b52b3c58d7db9267387e0ee5293541fb5f",
+      "historical_iid_sha256": "089295a5ee148657013a62f65618cd714af3f5fd57a34e72cf19081d5f04b8fa",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    },
+    {
+      "task_id": "F158____C32",
+      "task_uid": "utr_fd0450063f819f2e",
+      "cell": "C32",
+      "split_bundle_path": "resources/splits_tria/utr_fd0450063f819f2e.csv.gz",
+      "split_sha256": "26b0f875e1ffc76ce37be011c842a04bf795055413fc1bcce005d9f5e750071a",
+      "historical_iid_sha256": "6b521dd0082f28017e5c197059f6e050bfd23b380b4a87950673ddd97a4fb168",
+      "admission_status": "MAIN_INTERNAL_CANDIDATE"
+    }
+  ],
+  "label_unit": "-ln(1+k/hour^-1)",
+  "source_QC": "structural PASS; finite official_k>0; positive-count ln OLS lower95%CI>0",
+  "label_formula": "-ln(1+official_k)",
+  "admission_policy": "Preserve previously approved cell list; prior dev-performance-based admission NOT rerun; no training",
+  "split_policy": "REUSE_EXACT_RELEASED_FIXED_IID_ARTIFACT; DO_NOT_REGENERATE_GLOBAL_ALLOCATOR; PRESERVE_PENTA_LOCKBOX",
+  "training": false
+}
