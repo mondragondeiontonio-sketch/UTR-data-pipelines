@@ -11,7 +11,8 @@ The full four-task Sample source/QC/split route was independently replayed both
 locally and on G, with identical label-table bytes. All 87 exported versions passed
 identity, statistics/hash and fold checks. This is a declared-measurement-layer
 replay, not new raw FASTQ reconstruction. Old release archives and formal historical
-split snapshots are preserved. No training or GitHub push was performed.
+split snapshots are preserved. No training was performed; GitHub hosting is recorded
+in `GITHUB_HOSTING.md`.
 
 ## Prior release history
 

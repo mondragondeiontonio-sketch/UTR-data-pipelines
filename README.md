@@ -2,7 +2,7 @@
 
 A research catalog and reproducible processing collection for **81 existing task handles + 6 supplementary Rabani views = 87 task versions**. CoM is excluded.
 
-Snapshot **2026-10-19** · source candidate **Sample merge R3** · [CSV](metadata/dataset_catalog_87.csv) · [JSON](metadata/dataset_catalog_87.json) · [QC, labels and sources](docs/DATASET_QC_REPRODUCIBILITY.md)
+Snapshot **2026-10-19** · source candidate **Sample merge R3** · [CSV](metadata/dataset_catalog_87.csv) · [JSON](metadata/dataset_catalog_87.json) · [QC, labels and sources](docs/DATASET_QC_REPRODUCIBILITY.md) · [中文目录](README_ZH.md)
 
 Technical replay is verified at each declared source layer. This is not a raw-read reconstruction claim, not a scientific-admission decision, and not a training authorization.
 
@@ -14,7 +14,7 @@ Technical replay is verified at each declared source layer. This is not a raw-re
 - `Public`: a verified public sequence/count, normalized-timecourse or author-QC table reconstruction. It does not imply raw FASTQ replay.
 - `Bundled`: an approved supplied annotation or measurement layer. Upstream public reconstruction is not claimed.
 - No current target is z-scored or rank-transformed, even where a historical ID contains `z_log2`.
-- Task labels are shortened for readability (`F127 · HepG2`); full task IDs, versions, source hashes and fold counts are in the CSV/JSON.
+- Task labels omit internal `F...` handles for readability (`HepG2 · defined · Rep1`); full task IDs, versions, source hashes and fold counts are in the CSV/JSON.
 
 Coverage: **70 public-source counterparts · 17 bundled-only starts · 87 total versions**. Existing handles contribute 68 public / 13 bundled; the six Rabani views add 2 public / 4 bundled.
 
@@ -32,10 +32,10 @@ Coverage: **70 public-source counterparts · 17 bundled-only starts · 87 total 
 
 | Task | N_samples | Length (nt) | CV / protected | Reproduction |
 |---|---:|---:|---:|---|
-| F127 · HepG2 · defined · Rep1 | 288,572 | 50 | 288,572 / 0 | Public |
-| F128 · T_cell · defined · Rep1 | 349,633 | 50 | 349,632 / 1 | Public |
-| F129 · HEK293T · random N25 | 113,199 | 25 | 113,199 / 0 | Public |
-| F130 · HEK293T · random N50 | 148,689 | 50 | 148,689 / 0 | Public |
+| HepG2 · defined · Rep1 | 288,572 | 50 | 288,572 / 0 | Public |
+| T_cell · defined · Rep1 | 349,633 | 50 | 349,632 / 1 | Public |
+| HEK293T · random N25 | 113,199 | 25 | 113,199 / 0 | Public |
+| HEK293T · random N50 | 148,689 | 50 | 148,689 / 0 | Public |
 
 <a id="danio"></a>
 ### [Reimão-Pinto / DaniO5P](docs/DATASET_QC_REPRODUCIBILITY.md#danio) · 5′UTR
@@ -45,10 +45,10 @@ Coverage: **70 public-source counterparts · 17 bundled-only starts · 87 total 
 
 | Task | N_samples | Length (nt) | CV / protected | Reproduction |
 |---|---:|---:|---:|---|
-| F131 · 2 hpf | 18,021 | 15–238 | 18,021 / 0 | Bundled |
-| F131 · 4 hpf | 18,021 | 15–238 | 18,021 / 0 | Bundled |
-| F131 · 6 hpf | 18,021 | 15–238 | 18,021 / 0 | Bundled |
-| F131 · 10 hpf | 18,021 | 15–238 | 18,021 / 0 | Bundled |
+| 2 hpf | 18,021 | 15–238 | 18,021 / 0 | Bundled |
+| 4 hpf | 18,021 | 15–238 | 18,021 / 0 | Bundled |
+| 6 hpf | 18,021 | 15–238 | 18,021 / 0 | Bundled |
+| 10 hpf | 18,021 | 15–238 | 18,021 / 0 | Bundled |
 
 <a id="david"></a>
 ### [Siegel 2022 (David)](docs/DATASET_QC_REPRODUCIBILITY.md#david) · 3′UTR
@@ -58,8 +58,8 @@ Coverage: **70 public-source counterparts · 17 bundled-only starts · 87 total 
 
 | Task | N_samples | Length (nt) | CV / protected | Reproduction |
 |---|---:|---:|---:|---|
-| F004 · Beas2B | 7,613 | 150–170 | 7,613 / 0 | Public |
-| F005 · Jurkat | 30,253 | 150–170 | 30,253 / 0 | Public |
+| Beas2B | 7,613 | 150–170 | 7,613 / 0 | Public |
+| Jurkat | 30,253 | 150–170 | 30,253 / 0 | Public |
 
 <a id="geisberg"></a>
 ### [Geisberg 2014](docs/DATASET_QC_REPRODUCIBILITY.md#geisberg) · 3′UTR
@@ -69,7 +69,7 @@ Coverage: **70 public-source counterparts · 17 bundled-only starts · 87 total 
 
 | Task | N_samples | Length (nt) | CV / protected | Reproduction |
 |---|---:|---:|---:|---|
-| F020 · isoform half-life | 21,244 | 1–400 | 21,244 / 0 | Bundled |
+| isoform half-life | 21,244 | 1–400 | 21,244 / 0 | Bundled |
 
 The hour unit is the researcher-approved annotation convention, not an independently recovered GEO unit conversion.
 
@@ -81,12 +81,12 @@ The hour unit is the researcher-approved annotation convention, not an independe
 
 | Task | N_samples | Length (nt) | CV / protected | Reproduction |
 |---|---:|---:|---:|---|
-| F010A · HeLa · COSMIC · ALT | 11,929 | 164 | 11,929 / 0 | Public |
-| F010A · HeLa · COSMIC · REF | 8,828 | 164 | 8,828 / 0 | Public |
-| F011A · HEK293 · gnomAD · ALT | 14,470 | 164 | 14,470 / 0 | Public |
-| F011A · HEK293 · gnomAD · REF | 13,699 | 164 | 13,699 / 0 | Public |
-| F012A · HeLa · gnomAD · ALT | 14,474 | 164 | 14,474 / 0 | Public |
-| F012A · HeLa · gnomAD · REF | 13,702 | 164 | 13,702 / 0 | Public |
+| HeLa · COSMIC · ALT | 11,929 | 164 | 11,929 / 0 | Public |
+| HeLa · COSMIC · REF | 8,828 | 164 | 8,828 / 0 | Public |
+| HEK293 · gnomAD · ALT | 14,470 | 164 | 14,470 / 0 | Public |
+| HEK293 · gnomAD · REF | 13,699 | 164 | 13,699 / 0 | Public |
+| HeLa · gnomAD · ALT | 14,474 | 164 | 14,474 / 0 | Public |
+| HeLa · gnomAD · REF | 13,702 | 164 | 13,702 / 0 | Public |
 
 <a id="penta"></a>
 ### [Therna / ARC Penta](docs/DATASET_QC_REPRODUCIBILITY.md#penta) · 5′UTR
@@ -96,22 +96,22 @@ The hour unit is the researcher-approved annotation convention, not an independe
 
 | Task | N_samples | Length (nt) | CV / protected | Reproduction |
 |---|---:|---:|---:|---|
-| F157 · BT-474 · 24 h | 24,144 | 50 | 19,305 / 4,839 | Public |
-| F157 · HCT15 · 24 h | 24,959 | 50 | 19,966 / 4,993 | Public |
-| F157 · HEC-1-A · 24 h | 26,377 | 50 | 21,083 / 5,294 | Public |
-| F157 · HT-29 · 24 h | 22,230 | 50 | 17,793 / 4,437 | Public |
-| F157 · KATO_III · 24 h | 25,476 | 50 | 20,381 / 5,095 | Public |
-| F157 · LS_180 · 24 h | 26,326 | 50 | 21,047 / 5,279 | Public |
-| F157 · LoVo · 24 h | 24,457 | 50 | 19,525 / 4,932 | Public |
-| F157 · NCI-H1573 · 24 h | 23,837 | 50 | 19,061 / 4,776 | Public |
-| F157 · NCI-H2030 · 24 h | 24,786 | 50 | 19,826 / 4,960 | Public |
-| F157 · NCI-H2122 · 24 h | 24,450 | 50 | 19,546 / 4,904 | Public |
-| F157 · NCI-H23 · 24 h | 24,503 | 50 | 19,565 / 4,938 | Public |
-| F157 · NCI-H460 · 24 h | 25,865 | 50 | 20,675 / 5,190 | Public |
-| F157 · PANC-1 · 24 h | 22,281 | 50 | 17,820 / 4,461 | Public |
-| F157 · SW1417 · 24 h | 24,348 | 50 | 19,475 / 4,873 | Public |
-| F157 · SW480 · 24 h | 27,012 | 50 | 21,617 / 5,395 | Public |
-| F157 · SW48 · 24 h | 25,696 | 50 | 20,559 / 5,137 | Public |
+| BT-474 · 24 h | 24,144 | 50 | 19,305 / 4,839 | Public |
+| HCT15 · 24 h | 24,959 | 50 | 19,966 / 4,993 | Public |
+| HEC-1-A · 24 h | 26,377 | 50 | 21,083 / 5,294 | Public |
+| HT-29 · 24 h | 22,230 | 50 | 17,793 / 4,437 | Public |
+| KATO_III · 24 h | 25,476 | 50 | 20,381 / 5,095 | Public |
+| LS_180 · 24 h | 26,326 | 50 | 21,047 / 5,279 | Public |
+| LoVo · 24 h | 24,457 | 50 | 19,525 / 4,932 | Public |
+| NCI-H1573 · 24 h | 23,837 | 50 | 19,061 / 4,776 | Public |
+| NCI-H2030 · 24 h | 24,786 | 50 | 19,826 / 4,960 | Public |
+| NCI-H2122 · 24 h | 24,450 | 50 | 19,546 / 4,904 | Public |
+| NCI-H23 · 24 h | 24,503 | 50 | 19,565 / 4,938 | Public |
+| NCI-H460 · 24 h | 25,865 | 50 | 20,675 / 5,190 | Public |
+| PANC-1 · 24 h | 22,281 | 50 | 17,820 / 4,461 | Public |
+| SW1417 · 24 h | 24,348 | 50 | 19,475 / 4,873 | Public |
+| SW480 · 24 h | 27,012 | 50 | 21,617 / 5,395 | Public |
+| SW48 · 24 h | 25,696 | 50 | 20,559 / 5,137 | Public |
 
 <a id="rabani"></a>
 ### [Rabani 2017](docs/DATASET_QC_REPRODUCIBILITY.md#rabani) · 3′UTR
@@ -121,14 +121,14 @@ The hour unit is the researcher-approved annotation convention, not an independe
 
 | Task | N_samples | Length (nt) | CV / protected | Reproduction |
 |---|---:|---:|---:|---|
-| F018 · embryo · A− · mean log half-life | 79,759 | 110 | 79,759 / 0 | Public |
-| F019 · oocyte · A− · mean log half-life | 66,430 | 110 | 66,430 / 0 | Public |
-| A+ · embryo · mean log half-life [extra] | 89,044 | 110 | 89,044 / 0 | Public |
-| A+ · oocyte · mean log half-life [extra] | 43,591 | 110 | 43,591 / 0 | Public |
-| A− · embryo · median beta [extra] | 79,759 | 110 | 79,759 / 0 | Bundled |
-| A+ · embryo · median beta [extra] | 89,044 | 110 | 89,044 / 0 | Bundled |
-| A− · oocyte · median beta [extra] | 66,430 | 110 | 66,430 / 0 | Bundled |
-| A+ · oocyte · median beta [extra] | 43,591 | 110 | 43,591 / 0 | Bundled |
+| embryo · A− · mean log half-life | 79,759 | 110 | 79,759 / 0 | Public |
+| oocyte · A− · mean log half-life | 66,430 | 110 | 66,430 / 0 | Public |
+| embryo · A+ · mean log half-life [extra] | 89,044 | 110 | 89,044 / 0 | Public |
+| oocyte · A+ · mean log half-life [extra] | 43,591 | 110 | 43,591 / 0 | Public |
+| embryo · A− · median beta [extra] | 79,759 | 110 | 79,759 / 0 | Bundled |
+| embryo · A+ · median beta [extra] | 89,044 | 110 | 89,044 / 0 | Bundled |
+| oocyte · A− · median beta [extra] | 66,430 | 110 | 66,430 / 0 | Bundled |
+| oocyte · A+ · median beta [extra] | 43,591 | 110 | 43,591 / 0 | Bundled |
 
 `[extra]` marks an alternative condition/aggregation view, not an independent experiment. A+/A− denote polyadenylation status, not modified nucleotides.
 
@@ -140,12 +140,12 @@ The hour unit is the researcher-approved annotation convention, not an independe
 
 | Task | N_samples | Length (nt) | CV / protected | Reproduction |
 |---|---:|---:|---:|---|
-| F021 · GM12878 | 30,058 | 16–101 | 30,058 / 0 | Public |
-| F022 · HEK293FT | 30,058 | 16–101 | 30,058 / 0 | Public |
-| F023 · HEPG2 | 30,058 | 16–101 | 30,058 / 0 | Public |
-| F024 · HMEC | 30,058 | 16–101 | 30,058 / 0 | Public |
-| F025 · K562 | 30,058 | 16–101 | 30,058 / 0 | Public |
-| F026 · SKNSH | 30,058 | 16–101 | 30,058 / 0 | Public |
+| GM12878 | 30,058 | 16–101 | 30,058 / 0 | Public |
+| HEK293FT | 30,058 | 16–101 | 30,058 / 0 | Public |
+| HEPG2 | 30,058 | 16–101 | 30,058 / 0 | Public |
+| HMEC | 30,058 | 16–101 | 30,058 / 0 | Public |
+| K562 | 30,058 | 16–101 | 30,058 / 0 | Public |
+| SKNSH | 30,058 | 16–101 | 30,058 / 0 | Public |
 
 <a id="sample"></a>
 ### [Sample 2019](docs/DATASET_QC_REPRODUCIBILITY.md#sample) · 5′UTR
@@ -155,12 +155,12 @@ The hour unit is the researcher-approved annotation convention, not an independe
 
 | Task | N_samples | Length (nt) | CV / protected | Reproduction |
 |---|---:|---:|---:|---|
-| F136 · designed library | 100,017 | 50 | 99,301 / 716 | Bundled |
-| F139 · unmodified eGFP | 308,882 | 50 | 308,882 / 0 | Bundled |
-| F140 · mCherry | 210,641 | 50 | 210,641 / 0 | Bundled |
-| F141 · varying length 25–100 nt | 106,530 | 25–100 | 106,522 / 8 | Bundled |
+| designed library | 100,017 | 50 | 99,301 / 716 | Bundled |
+| unmodified eGFP | 308,882 | 50 | 308,882 / 0 | Bundled |
+| mCherry | 210,641 | 50 | 210,641 / 0 | Bundled |
+| varying length 25–100 nt | 106,530 | 25–100 | 106,522 / 8 | Bundled |
 
-F141 merges the five former varying-length subsets; `subset` remains a row-level column. Historical subset tasks are preserved outside the current 87-version catalog. All four tasks start from the audited bundled measurement layer; no raw-read reconstruction is claimed.
+The varying-length task merges the five former subsets; `subset` remains a row-level column. Historical subset tasks are preserved outside the current 87-version catalog. All four tasks start from the audited bundled measurement layer; no raw-read reconstruction is claimed.
 
 <a id="su"></a>
 ### [Su 2025](docs/DATASET_QC_REPRODUCIBILITY.md#su) · 3′UTR
@@ -170,10 +170,10 @@ F141 merges the five former varying-length subsets; `subset` remains a row-level
 
 | Task | N_samples | Length (nt) | CV / protected | Reproduction |
 |---|---:|---:|---:|---|
-| F028 · HEK293T | 2,280 | 121–143 | 2,280 / 0 | Bundled |
-| F029 · SHSY5Y | 3,198 | 121–150 | 3,198 / 0 | Public |
+| HEK293T | 2,280 | 121–143 | 2,280 / 0 | Bundled |
+| SHSY5Y | 3,198 | 121–150 | 3,198 / 0 | Public |
 
-F029 has a verified public counterpart; its convenience route still starts from bundled annotation.
+The SHSY5Y task has a verified public counterpart; its convenience route still starts from bundled annotation.
 
 <a id="tria"></a>
 ### [Therna / ARC Tria](docs/DATASET_QC_REPRODUCIBILITY.md#tria) · 3′UTR
@@ -183,36 +183,36 @@ F029 has a verified public counterpart; its convenience route still starts from 
 
 | Task | N_samples | Length (nt) | CV / protected | Reproduction |
 |---|---:|---:|---:|---|
-| F158 · A-172 | 23,840 | 240 | 23,840 / 0 | Public |
-| F158 · A-427 | 20,311 | 240 | 20,311 / 0 | Public |
-| F158 · A498 | 23,138 | 240 | 23,138 / 0 | Public |
-| F158 · A549 | 24,400 | 240 | 24,400 / 0 | Public |
-| F158 · AsPC-1 | 23,008 | 240 | 23,008 / 0 | Public |
-| F158 · BT-474 | 22,480 | 240 | 22,480 / 0 | Public |
-| F158 · C-33A | 21,197 | 240 | 21,197 / 0 | Public |
-| F158 · C32 | 24,482 | 240 | 24,482 / 0 | Public |
-| F158 · H4 | 23,103 | 240 | 23,103 / 0 | Public |
-| F158 · HOP62 | 24,311 | 240 | 24,311 / 0 | Public |
-| F158 · HT-29 | 21,666 | 240 | 21,666 / 0 | Public |
-| F158 · Hs_766T | 23,221 | 240 | 23,221 / 0 | Public |
-| F158 · J82 | 23,994 | 240 | 23,994 / 0 | Public |
-| F158 · KATO_III | 19,738 | 240 | 19,738 / 0 | Public |
-| F158 · LOX-IMVI | 23,708 | 240 | 23,708 / 0 | Public |
-| F158 · LS_180 | 22,960 | 240 | 22,960 / 0 | Public |
-| F158 · LoVo | 23,280 | 240 | 23,280 / 0 | Public |
-| F158 · MIA_PaCa-2 | 21,488 | 240 | 21,488 / 0 | Public |
-| F158 · NCI-H1792 | 23,476 | 240 | 23,476 / 0 | Public |
-| F158 · NCI-H2030 | 24,503 | 240 | 24,503 / 0 | Public |
-| F158 · NCI-H2122 | 23,221 | 240 | 23,221 / 0 | Public |
-| F158 · NCI-H23 | 24,150 | 240 | 24,150 / 0 | Public |
-| F158 · NCI-H460 | 24,737 | 240 | 24,737 / 0 | Public |
-| F158 · PANC-1 | 19,046 | 240 | 19,046 / 0 | Public |
-| F158 · RPMI-7951 | 19,740 | 240 | 19,740 / 0 | Public |
-| F158 · SW48 | 23,078 | 240 | 23,078 / 0 | Public |
-| F158 · SW480 | 23,177 | 240 | 23,177 / 0 | Public |
-| F158 · SW_1271 | 24,306 | 240 | 24,306 / 0 | Public |
-| F158 · SW_900 | 23,552 | 240 | 23,552 / 0 | Public |
-| F158 · hTERT-HPNE | 24,199 | 240 | 24,199 / 0 | Public |
+| A-172 | 23,840 | 240 | 23,840 / 0 | Public |
+| A-427 | 20,311 | 240 | 20,311 / 0 | Public |
+| A498 | 23,138 | 240 | 23,138 / 0 | Public |
+| A549 | 24,400 | 240 | 24,400 / 0 | Public |
+| AsPC-1 | 23,008 | 240 | 23,008 / 0 | Public |
+| BT-474 | 22,480 | 240 | 22,480 / 0 | Public |
+| C-33A | 21,197 | 240 | 21,197 / 0 | Public |
+| C32 | 24,482 | 240 | 24,482 / 0 | Public |
+| H4 | 23,103 | 240 | 23,103 / 0 | Public |
+| HOP62 | 24,311 | 240 | 24,311 / 0 | Public |
+| HT-29 | 21,666 | 240 | 21,666 / 0 | Public |
+| Hs_766T | 23,221 | 240 | 23,221 / 0 | Public |
+| J82 | 23,994 | 240 | 23,994 / 0 | Public |
+| KATO_III | 19,738 | 240 | 19,738 / 0 | Public |
+| LOX-IMVI | 23,708 | 240 | 23,708 / 0 | Public |
+| LS_180 | 22,960 | 240 | 22,960 / 0 | Public |
+| LoVo | 23,280 | 240 | 23,280 / 0 | Public |
+| MIA_PaCa-2 | 21,488 | 240 | 21,488 / 0 | Public |
+| NCI-H1792 | 23,476 | 240 | 23,476 / 0 | Public |
+| NCI-H2030 | 24,503 | 240 | 24,503 / 0 | Public |
+| NCI-H2122 | 23,221 | 240 | 23,221 / 0 | Public |
+| NCI-H23 | 24,150 | 240 | 24,150 / 0 | Public |
+| NCI-H460 | 24,737 | 240 | 24,737 / 0 | Public |
+| PANC-1 | 19,046 | 240 | 19,046 / 0 | Public |
+| RPMI-7951 | 19,740 | 240 | 19,740 / 0 | Public |
+| SW48 | 23,078 | 240 | 23,078 / 0 | Public |
+| SW480 | 23,177 | 240 | 23,177 / 0 | Public |
+| SW_1271 | 24,306 | 240 | 24,306 / 0 | Public |
+| SW_900 | 23,552 | 240 | 23,552 / 0 | Public |
+| hTERT-HPNE | 24,199 | 240 | 24,199 / 0 | Public |
 
 <a id="virus197"></a>
 ### [Virus197](docs/DATASET_QC_REPRODUCIBILITY.md#virus197) · 3′UTR
@@ -222,8 +222,8 @@ F029 has a verified public counterpart; its convenience route still starts from 
 
 | Task | N_samples | Length (nt) | CV / protected | Reproduction |
 |---|---:|---:|---:|---|
-| F017 · mutation UMI | 4,655 | 224–230 | 4,655 / 0 | Bundled |
-| F027 · secondary baseMean>10 | 4,505 | 197 | 4,505 / 0 | Bundled |
+| mutation UMI | 4,655 | 224–230 | 4,655 / 0 | Bundled |
+| secondary baseMean>10 | 4,505 | 197 | 4,505 / 0 | Bundled |
 
 Host and RNA-modification provenance remain qualified; technical packaging does not lift the scientific HOLD.
 
@@ -235,7 +235,7 @@ Host and RNA-modification provenance remain qualified; technical packaging does 
 
 | Task | N_samples | Length (nt) | CV / protected | Reproduction |
 |---|---:|---:|---:|---|
-| AKIRTAVA · native mean YFP | 11,027 | 6–184 | 11,027 / 0 | Bundled |
+| native mean YFP | 11,027 | 6–184 | 11,027 / 0 | Bundled |
 
 <a id="yeast_random"></a>
 ### [Cuperus 2017](docs/DATASET_QC_REPRODUCIBILITY.md#yeast_random) · 5′UTR
@@ -245,7 +245,7 @@ Host and RNA-modification provenance remain qualified; technical packaging does 
 
 | Task | N_samples | Length (nt) | CV / protected | Reproduction |
 |---|---:|---:|---:|---|
-| F133 · growth rate | 489,348 | 50 | 489,348 / 0 | Public |
+| growth rate | 489,348 | 50 | 489,348 / 0 | Public |
 
 ## QC and independent reproduction
 
@@ -285,7 +285,7 @@ The current regression suite passed 75 tests, including four merge-specific chec
 The Sample merge does not constitute a new raw-data reconstruction. Data tables are
 distributed in the separate data candidate; `data_bundle_relative_path` in the
 catalog resolves inside that bundle, not inside this code repository. This README
-does not assert a hosted release or a GitHub download URL before publication.
+does not assert a hosted data release or a GitHub download URL before publication.
 
 ## Citation and licensing
 

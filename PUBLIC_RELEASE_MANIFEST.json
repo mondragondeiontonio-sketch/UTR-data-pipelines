@@ -48,13 +48,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 16017,
-      "sha256": "45ac627adc4cd0aca17ee8224900cedf96be652f634790b323c5c84748883395"
+      "bytes": 15405,
+      "sha256": "ea381bd7dcf5486f870dd848a61a668b037306ac505fb447dc96dae668b84251"
     },
     {
       "path": "README_ZH.md",
-      "bytes": 3661,
-      "sha256": "b08a05ac23c72780ba78b5b98794feeb6cb14372a5dd709c8d214a6c25cc7bb5"
+      "bytes": 14914,
+      "sha256": "833cd3f9c1748655704c7c183900ed14668e73602ec145cb9962a45aff3286bc"
     },
     {
       "path": "RELEASE_MANIFEST.json",
@@ -63,8 +63,8 @@
     },
     {
       "path": "RELEASE_STATUS.md",
-      "bytes": 2585,
-      "sha256": "a2f856d7b8ce11d1943b4f4c98d19fa800414304c3548c60c4597c13cd55cc25"
+      "bytes": 2621,
+      "sha256": "ffde36d78c5001178845afe3f78cfc1de89c6f21f19ac3861587e805e1732f04"
     },
     {
       "path": "SECURITY_SCAN.json",
@@ -2063,8 +2063,8 @@
     },
     {
       "path": "tools/render_dataset_catalog.py",
-      "bytes": 14666,
-      "sha256": "3c9751808d38a6c65ee42304d0567c36e86e5d3a89736f503c59f4fd78a9aeb7"
+      "bytes": 26493,
+      "sha256": "2c4ecc0fa3288e8e11b1bb88f899826c322fbc70a6f4de8b1961c213f721fd21"
     },
     {
       "path": "tools/runner.py",
@@ -2093,7 +2093,7 @@
     }
   ],
   "self_hash": "BOUND_BY_FINAL_ARCHIVE_SHA256",
-  "publication": "LOCAL_REVIEW_CANDIDATE_NOT_HOSTED",
+  "publication": "PRIVATE_GITHUB_HOSTED",
   "training": false,
   "scientific_registry_or_official_manifest_replaced": false,
   "previous_candidate_version": "NON_COM_R2_DATASET_CATALOG_20261019",
