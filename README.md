@@ -1,6 +1,6 @@
 # EXACT_UTR — Dataset Catalog
 
-A research catalog and reproducible processing collection for **14 non-CoM experiment families: 81 existing task handles + 6 supplementary Rabani views = 87 task versions**. CoM is excluded.
+A research catalog and reproducible processing collection for **81 existing task handles + 6 supplementary Rabani views = 87 task versions**. CoM is excluded.
 
 Snapshot **2026-10-19** · source candidate **Sample merge R3** · [CSV](metadata/dataset_catalog_87.csv) · [JSON](metadata/dataset_catalog_87.json) · [QC, labels and sources](docs/DATASET_QC_REPRODUCIBILITY.md)
 
