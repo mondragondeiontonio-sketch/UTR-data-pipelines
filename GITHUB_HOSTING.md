@@ -4,15 +4,19 @@
 - Visibility: private
 - Default branch: `main`
 - Initial commit: `bf65e777a00f727683df52b896d4a088075cee4d`
+- Current R3 commit: `51f0faf8759c8ba81050121f33f1f189f58a01ca`
 - Uploaded: 2026-10-19
-- Scope: the 406 files listed in `PUBLIC_RELEASE_MANIFEST.json`, plus the manifest itself
-  (407 files / 478,203,917 bytes).
+- Scope: the 416 files listed in `PUBLIC_RELEASE_MANIFEST.json`, plus that manifest
+  and this hosting record (418 tracked files). Manifest payload: 478,515,187 bytes.
 - Excluded by design: CoM content. The unrelated nested `UTR-data-download-QC/`
   directory is not part of the release manifest and is excluded via `.git/info/exclude`.
-- Unchanged: scientific data, labels, splits, source registries and manifest hashes.
-  This record does not promote scientific admission, replace official splits, or
-  relicense third-party datasets. MIT covers original processing code only; dataset
-  rights remain source-specific.
-- Note: `RELEASE_STATUS.md`, `RELEASE_MANIFEST.json` and `SECURITY_SCAN.json` preserve
-  the pre-hosting review state. This file records the subsequent, explicitly requested
-  private GitHub upload without altering those validated artifacts.
+- R3 update: Sample varying-length subsets merged into `F141`; catalog has 81
+  existing handles plus 6 supplementary Rabani views (87 versions). README,
+  README_ZH, QC documentation and release manifests were refreshed in the same push.
+- Unchanged: scientific admission status, official historical splits and dataset
+  rights. This record does not promote scientific admission, replace official splits,
+  or relicense third-party datasets. MIT covers original processing code only;
+  dataset rights remain source-specific.
+- Note: `RELEASE_STATUS.md`, `RELEASE_MANIFEST.json`, `SECURITY_SCAN.json` and
+  `PUBLIC_RELEASE_MANIFEST.json` describe the current R3 candidate. The separate
+  `release_data_final/` data package is not part of this Git repository.
