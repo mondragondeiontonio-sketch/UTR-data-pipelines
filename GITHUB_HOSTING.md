@@ -7,7 +7,7 @@
 - R3 merge commit: `51f0faf8759c8ba81050121f33f1f189f58a01ca`
 - Uploaded: 2026-10-19
 - Scope: the 416 files listed in `PUBLIC_RELEASE_MANIFEST.json`, plus that manifest
-  and this hosting record (418 tracked files). Current manifest payload: 478,537,691 bytes.
+  and this hosting record (418 tracked files). Current manifest payload: 478,539,546 bytes.
 - Excluded by design: CoM content. The unrelated nested `UTR-data-download-QC/`
   directory is not part of the release manifest and is excluded via `.git/info/exclude`.
 - R3 update: Sample varying-length subsets merged into `F141`; catalog has 81

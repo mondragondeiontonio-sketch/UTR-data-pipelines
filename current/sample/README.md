@@ -14,10 +14,13 @@ model performance is used for fold allocation. Other three tasks are unchanged.
 
 ```bash
 bash current/sample/run.sh /path/to/new/sample_output
+bash current/sample/run.sh /path/to/new/sample_output --verify-only
 ```
 
-The command replays the approved bundled measurements for all four tasks and
-verifies their source, QC and folds. It does not claim raw-read reproduction.
+The first command replays the approved bundled measurements for all four tasks,
+runs their source/QC/fold checks and confirms a total of 726,070 sequence-label
+rows. The second re-verifies an existing output without rewriting it. Neither
+claims raw-read reproduction.
 See [current catalog](../../README.md) and
 [QC/reproduction](../../docs/DATASET_QC_REPRODUCIBILITY.md#sample).
 Historical sample_local/profile and 85/91-task indexes remain historical evidence.

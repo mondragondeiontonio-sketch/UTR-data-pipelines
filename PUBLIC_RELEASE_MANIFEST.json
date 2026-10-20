@@ -163,13 +163,13 @@
     },
     {
       "path": "current/sample/README.md",
-      "bytes": 1081,
-      "sha256": "8f54e33f829b3e229df7c9c77290bff7d7f031489edb49c7ae806f8bcab1fcdc"
+      "bytes": 1262,
+      "sha256": "6a7443a8988728a12b370d37425fd7bf6213b57121a55a728bc3bc9f738c3a36"
     },
     {
       "path": "current/sample/run.sh",
-      "bytes": 549,
-      "sha256": "bd5e89ca58a514e935f9ac5d042370b97c10454ad8078e73f7e53c5177580e43"
+      "bytes": 1832,
+      "sha256": "8a566f7455c99e81268e421bb063740fe3d324e185c30d453964e065bb2cdb39"
     },
     {
       "path": "current/su/README.md",
@@ -1208,8 +1208,8 @@
     },
     {
       "path": "integrations/runner.py",
-      "bytes": 8913,
-      "sha256": "6c3745c39745238c3dccc546e38cc67ebb067d56e4bf6c478787b87f2666430f"
+      "bytes": 8930,
+      "sha256": "5b53311a08820982702d1575404c65dc81eb4a05fc8f7c27242dff338555458f"
     },
     {
       "path": "integrations/sabeti/build_sabeti_official_datasets.py",
@@ -1253,13 +1253,13 @@
     },
     {
       "path": "integrations/sample_local/run.sh",
-      "bytes": 210,
-      "sha256": "5df5cf6d068adcff859d52a634085b3a41215e400a4eeb03bab9e07fa9ebbc16"
+      "bytes": 343,
+      "sha256": "2f57facd10747e972ff1252e776ffa0f1d59f6f5b2bf3388c9048f433a224cf8"
     },
     {
       "path": "integrations/sample_varying_merged/README.md",
-      "bytes": 1040,
-      "sha256": "7d3d554cee438ca7fb676841f0fd7b0c31bfaffe2da583a3d728b3365ca667ee"
+      "bytes": 1281,
+      "sha256": "3384689c901e62fc2a1a0537a745ab5e9843b32f500fa41e66384e161f37f65d"
     },
     {
       "path": "integrations/sample_varying_merged/config.json",

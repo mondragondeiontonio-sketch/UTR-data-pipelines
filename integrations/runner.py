@@ -46,7 +46,7 @@ def qc_native(root,profile):
 def qc_sample(root,profile):
  import pandas as pd
  def get(fn,trim=False,threshold=None):
-  a=profile['inputs'][fn];d=pd.read_csv(source(a));sc=d['utr'].astype(str);d['sequence']=sc.str[:50] if trim else sc
+  a=profile['inputs'][fn];d=pd.read_csv(source(a),low_memory=False);sc=d['utr'].astype(str);d['sequence']=sc.str[:50] if trim else sc
   wc='total_reads' if 'total_reads' in d else 'total';d['depth']=pd.to_numeric(d[wc],errors='coerce');d['value']=pd.to_numeric(d.rl,errors='coerce');valid=d.sequence.str.fullmatch('[ACGT]+') & d.depth.gt(0)&d.depth.notna()&d.value.notna()
   if threshold is not None:valid &=d.depth.ge(threshold)
   return d.loc[valid].copy()

@@ -4,7 +4,11 @@ Run through `current/sample/run.sh` for all four Sample tasks, or independently:
 
 ```bash
 bash integrations/sample_varying_merged/run.sh --data-root /path/to/new/output
+bash integrations/sample_varying_merged/run.sh --data-root /path/to/new/output --verify-only
 ```
+
+`--verify-only` recomputes the merged cohort and manifest from the pinned sources
+and compares them with the existing output without rewriting it.
 
 The SHA-pinned bundled varying-length measurement table is independently cleaned
 before joining the five historical subset manifests. Native rl (MRL) is retained;
