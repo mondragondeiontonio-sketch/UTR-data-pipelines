@@ -295,6 +295,10 @@ All 14 families have a `current/FAMILY/run.sh` route; Rabani median-beta uses
 `experiments/` READMEs are retained for provenance and can describe older states;
 use the current routes and catalog for this candidate.
 
+An optional [Virus197 raw-script archive and count replay](integrations/virus197_raw_v3/README.md)
+provides a CPU-only synthetic demonstration. It does not certify FASTQ-level
+reconstruction or change benchmark datasets.
+
 ## Evaluation and release status
 
 Random 10-fold IID keeps identical canonical sequences in a single fold. Group-OOD
@@ -307,7 +311,8 @@ cohort/labels and remain explicitly versioned. Original registries and official
 historical splits are unchanged.
 
 The original reconstruction suite has 75 checks, including four merge-specific
-checks; 13 additional compressibility/export checks bring the validated total to 88.
+checks; 13 compressibility/export and 12 Virus count-replay checks bring the
+validated total to 100.
 The Sample merge does not constitute a new raw-data reconstruction. Data tables are
 distributed in the separate data candidate; `data_bundle_relative_path` in the
 catalog resolves inside that bundle, not inside this code repository. This README

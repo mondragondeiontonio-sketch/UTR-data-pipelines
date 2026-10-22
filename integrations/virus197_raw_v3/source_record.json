@@ -1,0 +1,19 @@
+{
+  "record_id": 17156838,
+  "title": "RNA Stability Enhancers for Durable Base-Modified mRNA Therapeutics",
+  "doi": "10.5281/zenodo.17156838",
+  "version": null,
+  "license": {
+    "id": "cc-by-4.0"
+  },
+  "access_right": "open",
+  "files": [
+    {
+      "key": "viral_mpra.zip",
+      "bytes": 17464557343,
+      "checksum": "md5:9fe3b6102e980f5c4b47be0688457a5d"
+    }
+  ],
+  "verified_at": "2026-10-22",
+  "scope": "record metadata only; archive and local-to-public per-file correspondence not verified"
+}

@@ -1,0 +1,61 @@
+{
+  "inspected_at": "2026-10-22",
+  "scope": "read-only count/CPM label audit; no FASTQ alignment re-run",
+  "environment": {
+    "python": "3.10.20",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3"
+  },
+  "screens": {
+    "results": {
+      "rows": 4655,
+      "unique_key": "variant_id",
+      "unique_sequences": 4655,
+      "sequence_length_min": 224,
+      "sequence_length_max": 230,
+      "counts_and_row_identity_match_between_matrices": true,
+      "label_max_abs_error": 8.881784197001252e-16,
+      "label_mismatches_gt_1e-9": 0,
+      "merged_sha256": "eee313d3403c904e7f1cea78907e5614ffda6f2df85cee2423320a21914463a4",
+      "final_sha256": "9247187d035a72fcc0f3f64ee16e38c74f5a6bf143bf9b2c7572f85702484c9c",
+      "has_ivt_column": false
+    },
+    "results_secondaty_screen": {
+      "rows": 196277,
+      "unique_key": "unique_variant_id",
+      "unique_sequences": 196272,
+      "sequence_length_min": 197,
+      "sequence_length_max": 197,
+      "counts_and_row_identity_match_between_matrices": true,
+      "label_max_abs_error": 6.661338147750939e-16,
+      "label_mismatches_gt_1e-9": 0,
+      "merged_sha256": "190b24c8dea6c1062ba74eef9e3dc436a2e5d5905459ab4fce185edd8792049e",
+      "final_sha256": "a928c823a410513f0af731d727c608c5dd3274b189496bcce27566cd95c75d7a",
+      "has_ivt_column": true
+    }
+  },
+  "mutation_merge_replay": {
+    "rows": 4655,
+    "sequence_and_row_identity_equal": true,
+    "max_abs_count_or_mean_difference": 0.0,
+    "status": "PASS"
+  },
+  "organized_count_runner_replay": {
+    "status": "PASS",
+    "scope": "real mutation counts -> organized merge -> organized score in a new Python process; no raw FASTQ rerun",
+    "rows": 4655,
+    "schema_sequence_and_row_identity_equal": true,
+    "all_numeric_max_abs_error": 8.881784197001252e-16,
+    "label_max_abs_error": 8.881784197001252e-16,
+    "elapsed_seconds": 1.287
+  },
+  "reference_chain_limits": {
+    "library_reference_rows": 5639,
+    "unique_composite_ids": 5547,
+    "unique_variant_ids": 5465,
+    "mutation_fasta_headers": 5639,
+    "library_reference_ids_equal_mutation_fasta_headers": false,
+    "library_reference_fa_saved": false,
+    "reference_reconstruction_verified": false
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "validated_at": "2026-10-22",
+  "status": "PASS_AT_DECLARED_COUNT_REPLAY_LAYER",
+  "environment": {
+    "python": "3.10.20",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "hardware": "CPU"
+  },
+  "tests": {
+    "original_and_compressibility": 88,
+    "new_virus_tests": 12,
+    "total": 100,
+    "failures": 0,
+    "errors": 0
+  },
+  "archived_scripts": {
+    "python": 7,
+    "shell": 2,
+    "encoding_repairs": 2,
+    "scientific_AST_changes": 0,
+    "original_source_modified": false
+  },
+  "real_mutation_count_replay": {
+    "status": "PASS",
+    "scope": "real mutation counts -> organized merge -> organized score in a new Python process; no raw FASTQ rerun",
+    "rows": 4655,
+    "schema_sequence_and_row_identity_equal": true,
+    "all_numeric_max_abs_error": 8.881784197001252e-16,
+    "label_max_abs_error": 8.881784197001252e-16,
+    "elapsed_seconds": 1.287
+  },
+  "not_validated": [
+    "FASTQ trimming/alignment end-to-end",
+    "Full historical reference/index identity",
+    "Secondary IVT-aware raw pipeline",
+    "Final secondary benchmark cohort reconstruction",
+    "Per-screen RNA chemistry and unmodified-RNA eligibility",
+    "Local-to-Zenodo archive member mapping"
+  ],
+  "raw_or_row_level_assets_packaged": false,
+  "benchmark_labels_cohorts_or_admission_changed": false
+}

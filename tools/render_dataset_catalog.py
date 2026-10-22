@@ -358,6 +358,10 @@ All 14 families have a `current/FAMILY/run.sh` route; Rabani median-beta uses
 `experiments/` READMEs are retained for provenance and can describe older states;
 use the current routes and catalog for this candidate.
 
+An optional [Virus197 raw-script archive and count replay](integrations/virus197_raw_v3/README.md)
+provides a CPU-only synthetic demonstration. It does not certify FASTQ-level
+reconstruction or change benchmark datasets.
+
 ## Evaluation and release status
 
 Random 10-fold IID keeps identical canonical sequences in a single fold. Group-OOD
@@ -370,7 +374,8 @@ cohort/labels and remain explicitly versioned. Original registries and official
 historical splits are unchanged.
 
 The original reconstruction suite has 75 checks, including four merge-specific
-checks; 13 additional compressibility/export checks bring the validated total to 88.
+checks; 13 compressibility/export and 12 Virus count-replay checks bring the
+validated total to 100.
 The Sample merge does not constitute a new raw-data reconstruction. Data tables are
 distributed in the separate data candidate; `data_bundle_relative_path` in the
 catalog resolves inside that bundle, not inside this code repository. This README
@@ -397,11 +402,14 @@ bash current/castillo/run.sh /path/to/new/castillo_output
 
 14 个家族均有 `current/<family>/run.sh`；Rabani median-beta 使用 `current/rabani_median/run.sh`。请使用全新输出目录。历史 `experiments/` README 仅作溯源保留，可能描述旧状态；当前候选以 current 路线和 catalog 为准。
 
+另见 [Virus197 原始处理脚本整理与计数重放](integrations/virus197_raw_v3/README_ZH.md)，
+包含 CPU 合成演示；不宣称 FASTQ 全链路通过，也不改变 benchmark 数据集。
+
 ## 评估与发布状态
 
 Random 10-fold IID 将相同 canonical sequence 保持在同一折；Group-OOD 结果是独立协议。87 个版本均通过精确跨折重复检查（0 失败）。受保护成员（Penta lockbox 与 Sample varying-length 的 8 条）保持不变。源/QC 验证与训练资格分开；未进行模型训练或自动科学准入。17 个既有任务版本与历史队列/标签不同，均有显式版本记录。原始注册表与正式历史 split 未改变。
 
-原有重建回归套件包含 75 项检查，其中 4 项为合并专用检查；新增 13 项可压缩性与导出边界检查，本次验证共 88 项通过。Sample 合并不构成新的 raw-data 重建。数据表在独立数据候选中分发；catalog 中的 `data_bundle_relative_path` 解析到该数据包，而不是本代码仓库。本 README 不声称数据包已作为 Release 托管或已有 GitHub 下载 URL。
+原有重建回归套件包含 75 项检查，其中 4 项为合并专用检查；新增 13 项可压缩性/导出边界及 12 项 Virus 计数重放检查，本次验证共 100 项通过。Sample 合并不构成新的 raw-data 重建。数据表在独立数据候选中分发；catalog 中的 `data_bundle_relative_path` 解析到该数据包，而不是本代码仓库。本 README 不声称数据包已作为 Release 托管或已有 GitHub 下载 URL。
 
 ## 引用与许可
 
