@@ -2,7 +2,7 @@
 
 面向 **14 个非 CoM 实验家族：81 个既有任务句柄 + 6 个 Rabani 补充视图 = 87 个任务版本** 的研究目录与可复现处理集合。CoM 已排除。
 
-快照 **2026-10-19** · 源候选 **Sample merge R3** · [CSV](metadata/dataset_catalog_87.csv) · [JSON](metadata/dataset_catalog_87.json) · [QC、标签与来源](docs/DATASET_QC_REPRODUCIBILITY.md) · [English](README.md)
+快照 **2026-10-19** · 源候选 **Sample merge R3** · [CSV](metadata/dataset_catalog_87.csv) · [JSON](metadata/dataset_catalog_87.json) · [QC、标签与来源](docs/DATASET_QC_REPRODUCIBILITY.md) · [English](README.md) · [Pilot 可学习性](analysis/pilot_learnability/README.md)
 
 技术重放已在各声明的数据层验证。这不等同于 raw-read 重建、科学准入决定或训练授权。
 
@@ -40,8 +40,16 @@ split 逐字节一致。原有发布版本 QC 说明使用不同的比较基线�
 [版本/队列对照表](analysis/compressibility/results/catalog_characteristics.csv)。
 [可移植计算脚本](analysis/compressibility/compute.py) 不使用数值标签拟合或评价码本。
 引入该变量是为了描述固定协议下的序列统计冗余，**不是判定任务质量或可学习性**。
-后续可学习性将作为独立变量接入，须匹配队列、划分、协议和模型覆盖；本次不发布
-尚未完成的可学习性分数。CoM 测量值和逐序列编码数组、序列、标签均不在同步范围内。
+CoM 测量值和逐序列编码数组、序列、标签均不在同步范围内。
+
+### Pilot 可学习性（102 任务 v2）
+
+独立的 **102 任务 × 8 模型 pilot** 已把观测可学习性与留出可压缩性并列报告，
+并附计算可行性 ETA 与完整公式推导：**[pilot README](analysis/pilot_learnability/README.md)**。
+主分析覆盖 95 个合格数据集、测试折 {0, 3, 7}；总体 Spearman ρ = −0.225
+（来源家族 cluster 95% 区间 [−0.746, 0.239]，跨 0），因此**不支持**
+“越可压缩就越可学习”的一般结论。该 pilot 与 87 版本目录使用不同队列与协议，
+只新增文档，不修改任何目录数值、标签或划分。
 
 ## 家族与任务
 

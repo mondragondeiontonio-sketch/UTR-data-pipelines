@@ -1,0 +1,11 @@
+scope,score,n_datasets,n_families,n_compressibility_unique,rho,p_permutation_nominal,permutation_method,family_cluster_ci_low,family_cluster_ci_high,n_valid_bootstraps,status,q_bh_nominal
+3UTR::RNA_decay_rate,L_complete,30,1,30,0.3664071190211346,0.0449,monte_carlo_9999,,,0,EXPLORATORY,0.11973333333333334
+3UTR::RNA_half_life,L_complete,5,3,5,-0.6,0.35,exact_120,,,0,EXPLORATORY,0.35
+3UTR::RNA_retention_ratio_4h_0h,L_complete,2,1,2,-0.9999999999999999,,not_tested,,,0,DESCRIPTIVE_N_LT_4,
+3UTR::reporter_protein_output_CoM,L_complete,10,1,10,0.6121212121212121,0.0672,monte_carlo_9999,,,0,EXPLORATORY,0.1344
+3UTR::single_allele_ln_RNA_DNA_activity,L_complete,6,1,6,-0.6,0.24166666666666667,exact_720,,,0,EXPLORATORY,0.32857142857142857
+3UTR::single_allele_log2_RNA_DNA_activity,L_complete,6,1,2,-0.6546536707079772,0.3333333333333333,exact_720,,,0,EXPLORATORY,0.35
+5UTR::MRL,L_complete,8,3,5,0.469295317724453,0.24642857142857144,exact_40320,,,0,EXPLORATORY,0.32857142857142857
+5UTR::normalized_YFP_reporter_expression,L_complete,1,1,1,,,not_tested,,,0,UNDEFINED,
+5UTR::reporter_RNA_expression_24h,L_complete,16,1,16,-0.9264705882352942,0.0001,monte_carlo_9999,,,0,EXPLORATORY,0.0008
+5UTR::reporter_protein_output_CoM,L_complete,11,1,11,-0.7545454545454545,0.011,monte_carlo_9999,,,0,EXPLORATORY,0.044

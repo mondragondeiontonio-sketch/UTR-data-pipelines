@@ -2,7 +2,7 @@
 
 A research catalog and reproducible processing collection for **81 existing task handles + 6 supplementary Rabani views = 87 task versions**. CoM is excluded.
 
-Snapshot **2026-10-19** · source candidate **Sample merge R3** · [CSV](metadata/dataset_catalog_87.csv) · [JSON](metadata/dataset_catalog_87.json) · [QC, labels and sources](docs/DATASET_QC_REPRODUCIBILITY.md) · [中文目录](README_ZH.md)
+Snapshot **2026-10-19** · source candidate **Sample merge R3** · [CSV](metadata/dataset_catalog_87.csv) · [JSON](metadata/dataset_catalog_87.json) · [QC, labels and sources](docs/DATASET_QC_REPRODUCIBILITY.md) · [中文目录](README_ZH.md) · [Pilot learnability](analysis/pilot_learnability/README.md)
 
 Technical replay is verified at each declared source layer. This is not a raw-read reconstruction claim, not a scientific-admission decision, and not a training authorization.
 
@@ -42,10 +42,20 @@ See [method, scope and interpretation](docs/SEQUENCE_COMPRESSIBILITY.md),
 [version-aware crosswalk](analysis/compressibility/results/catalog_characteristics.csv).
 The [portable code](analysis/compressibility/compute.py) uses numeric labels neither
 to fit nor to evaluate the codebook. This descriptor characterizes sequence
-redundancy under a fixed protocol, **not task quality or learnability**. Future
-learnability will be a separate, cohort/protocol/model-coverage-matched field;
-no provisional learnability result is published here. CoM measurements and all
-row-level sequence/label/coding arrays remain excluded.
+redundancy under a fixed protocol, **not task quality or learnability**. CoM
+measurements and all row-level sequence/label/coding arrays remain excluded.
+
+### Pilot learnability (102-task v2 pilot)
+
+A separate **102-task, 8-model pilot** now reports observed learnability next to
+held-out compressibility, together with compute-feasibility ETA scenarios and the
+full formula derivations: **[pilot README](analysis/pilot_learnability/README.md)**.
+The primary cohort is 95 eligible datasets over test folds {0, 3, 7}; the headline
+association is Spearman rho = -0.225 (source-family cluster-bootstrap 95% CI
+[-0.746, 0.239], crossing zero), so it does **not** support a general
+"more compressible implies more learnable" claim. This pilot uses a different
+cohort and protocol from the 87-version catalog; it adds documents only and
+revises no catalog value, label or split.
 
 ## Families and tasks
 

@@ -1,0 +1,100 @@
+\documentclass[UTF8,a4paper,11pt]{ctexart}
+\usepackage{amsmath,amssymb,geometry,booktabs,hyperref}
+\geometry{margin=22mm}
+\setlength{\parskip}{0.5em}
+\title{可学习性指标：公式定义与推导}
+\author{UTR benchmark methods note}
+\date{2026-10-22}
+\begin{document}
+\maketitle
+\section*{1  从预测任务到单折 Spearman}
+\subsection*{先说明“可学习性”指什么}
+本项目的可学习性是固定数据划分、训练规则与八模型集合下观察到的测试表现代理，不是关于任意算法的理论可学习性定理，也不是数据的固有上限。下面先由秩相关推导单折分数，再按冻结协议定义数据集分数。
+
+记数据集为 d，模型为 m，外层测试折 k 属于 K=\{0,3,7\}。测试集中第 i 个真实标签为 y\_i，预测为 ŷ\_i；两者在相同测试行上一一对应。模型仅用该折的 outer-train 拟合，inner validation 选择 epoch；外层测试集不参与调参。
+
+\subsection*{步骤一：将标签和预测转换为秩}
+\begin{equation}R_i=\operatorname{rank}(y_i),\quad Z_i=\operatorname{rank}(\widehat{y}_i),\quad i=1,\ldots,n\tag{L1}\end{equation}
+并列值使用平均秩（average ranks）。Spearman 相关就是两个秩向量的 Pearson 相关，因此可直接由中心化内积得到：
+
+\begin{equation}\rho_{d,m,k}=\frac{\sum_i(R_i-\overline{R})(Z_i-\overline{Z})}{\sqrt{\sum_i(R_i-\overline{R})^2\sum_i(Z_i-\overline{Z})^2}}\tag{L2}\end{equation}
+相关范围为 −1 到 1。若标签或预测为常数、秩方差为零，或测试样本不足 2 个，该分数未定义；项目将其记为缺失/未定义，而不是 0。图中使用 0–1 色标只因为本次展示值非负，不代表定义将负相关截断为零。
+
+\subsection*{无并列秩时的常见简式如何得到}
+无并列时两个秩向量都只是 1 到 n 的排列。令 δ\_i=R\_i−Z\_i，两组秩的均值均为 (n+1)/2，中心平方和均为 A=n(n²−1)/12。展开秩差平方有 Σδ\_i²=2A−2Σ(R\_i−R̄)(Z\_i−Z̄)，代入式 L2 得：
+
+\begin{equation}\rho=1-\frac{6\sum_i\delta_i^2}{n(n^2-1)}\quad\mathrm{(no\ ties)}\tag{L3}\end{equation}
+存在并列值时不要直接套用 L3；本项目使用 SciPy 的 spearmanr，按平均秩相关计算 L2。
+
+\clearpage
+\section*{2  三折汇总，再在模型之间取最大}
+\subsection*{步骤二：每个模型先得到三折均值}
+\begin{equation}S_{d,m}=\frac{1}{3}\sum_{k\in\{0,3,7\}}\rho_{d,m,k}\tag{L4}\end{equation}
+三个成功且有限的 Spearman 值必须齐全才计算 S。这里每折权重均为 1/3，不按测试样本量加权，也不先拼接三折预测再重新计算 Spearman；这三种汇总一般不等价。
+
+\subsection*{步骤三：冻结模型集合内的最佳平均表现}
+\begin{equation}L_d=\max_{m\in\mathcal{M}}S_{d,m},\qquad m_d^*\in\operatorname{argmax}_{m\in\mathcal{M}}S_{d,m}\tag{L5}\end{equation}
+M 包含两个从头训练 DL：CNN\_BiLSTM\_Lite、Transformer\_Lite；以及六个冻结 FM + MLP：RNABERT、ERNIE-RNA、UTR-LM、3UTRBERT-6、RiNALMo-Giga、Orthrus。Ridge 是辅助探针，不进入 L 的主最大值。若均值完全相同，按冻结模型顺序决定获胜者；L 不变，但 SD 的来源模型由该规则确定。
+
+\subsection*{为什么不是“每折取最大，再求平均”}
+\begin{equation}\max_m\frac{1}{3}\sum_k\rho_{d,m,k}\ \leq\ \frac{1}{3}\sum_k\max_m\rho_{d,m,k}\tag{L6}\end{equation}
+证明：令 m* 为左侧获胜模型。每个折都有 ρ(d,m*,k) ≤ max\_m ρ(d,m,k)，逐折相加并除以 3 即得 L6。右侧允许不同测试折挑不同模型，是另一个更乐观的指标，不是本项目定义。
+
+\begin{center}\begin{tabular}{lllll}\toprule
+模型（教学例子） & fold 0 & fold 3 & fold 7 & 三折均值 \\
+\midrule
+A & 0.9 & 0.1 & 0.5 & 0.5 \\
+B & 0.1 & 0.9 & 0.5 & 0.5 \\
+\bottomrule\end{tabular}\end{center}
+\begin{equation}L=\max(0.5,0.5)=0.5,\qquad L_{\mathrm{fold\ oracle}}=\frac{0.9+0.9+0.5}{3}=0.7667\tag{L7}\end{equation}
+这个例子只用于说明运算顺序，不是生物学实验结果。若所有模型的 Spearman 均为负，L 也可为负；不对其平方、不转成准确率，也不做零截断。
+
+\clearpage
+\section*{3  未完成模型、折间波动与选优偏差}
+\subsection*{未完成结果只能给出当前可用下界}
+令 M\_obs(d) 为该数据集中已经完成全部三个成功折的主模型集合。未完成模型不会因为已有一两个好结果就提前进入平均；缺失也不填成零。定义：
+
+\begin{equation}L_{d,\mathrm{avail}}=\max_{m\in\mathcal{M}_{\mathrm{obs}}(d)}S_{d,m}\tag{L8}\end{equation}
+\begin{equation}\mathcal{M}_{\mathrm{obs}}(d)\subseteq\mathcal{M}\quad\Longrightarrow\quad L_{d,\mathrm{avail}}\leq L_d\tag{L9}\end{equation}
+L9 的前提是固定协议、既有结果不变，并且剩余模型最终得到有效分数；它不是对未知“真实可学习上限”的置信下界。八个模型都齐全时才填写 L\_complete；否则保留 L\_available，并标注 ≥/暂定。若没有任何完整模型，可用最大值也留空。
+
+为避免覆盖差异，可单独定义 FM-only 分数为六个 FM 的最大三折均值，DL-only 为两个 DL 的最大三折均值；各自也要求本组模型齐全。二者模型集合不同，不能无说明地替代八模型 L。
+
+\subsection*{森林图中的横线来自获胜模型的折间 SD}
+\begin{equation}s_d=\sqrt{\frac{1}{3-1}\sum_{k\in\mathcal{K}}\left(\rho_{d,m_d^*,k}-S_{d,m_d^*}\right)^2}\tag{L10}\end{equation}
+\begin{equation}\mathrm{whisker}_d=[L_d-s_d,\ L_d+s_d]\tag{L11}\end{equation}
+这是样本 SD（ddof=1），不是模型之间的 SD，更不是 95\% 置信区间。三个折的训练集重叠、只有一个固定训练 seed；不能直接把三折视为三个独立实验。暂定点的横线只描述当前可用获胜模型，不代表最终八模型最大值的不确定区间。
+
+\subsection*{测试表现取最大存在选择乐观性}
+\begin{equation}\mathbb{E}\!\left[\max_m\widehat{S}_m\right]\ \geq\ \max_m\mathbb{E}[\widehat{S}_m]\tag{L12}\end{equation}
+对每个 m，总有 max\_j Ŝ\_j ≥ Ŝ\_m；取期望后再对 m 取最大即得 L12。该不等式不需要假定估计无偏。若各模型估计围绕相近表现波动，取最大更容易选中噪声偏高的结果。因此 L 是选优后的观测分数，不能当作无偏泛化上限；若要无选优泄漏地评价选模策略，需要额外独立测试或外层嵌套评价。
+
+\clearpage
+\section*{4  项目真实示例、字段及代码对应}
+\subsection*{代入一个实际数据集}
+示例为 3UTR/001\_com\_SW480\_Set3，样本数 7,358。下表均为已固定结果；显示数值四舍五入，计算使用全精度。训练规则、划分与模型均未重新调整。
+
+\begin{center}\begin{tabular}{ll}\toprule
+主模型 & 三折平均 Spearman \\
+\midrule
+CNN\_BiLSTM\_Lite & 0.457805 \\
+Transformer\_Lite & 0.143446 \\
+FM\_RNABERT & 0.045350 \\
+FM\_ERNIE\_RNA & 0.414180 \\
+FM\_UTR\_LM & 0.402454 \\
+FM\_3UTRBERT\_6 & 0.472478 \\
+FM\_RINALMO\_GIGA & 0.436518 \\
+FM\_ORTHRUS & 0.430577 \\
+\bottomrule\end{tabular}\end{center}
+获胜模型为 FM\_3UTRBERT\_6，其三个测试折分别是 0.525380268、0.446695818、0.445358290。
+
+\begin{equation}L_d=\frac{0.525380+0.446696+0.445358}{3}=0.472478\tag{L13}\end{equation}
+\begin{equation}s_d=0.045819\tag{L14}\end{equation}
+字段映射：旧聚合表中的 L\_pilot 是当前可用模型最大值；新分析表将 L\_available 与完整八模型的 L\_complete 分开。best\_available\_model 记录获胜模型，winner\_fold\_sd 记录式 L10。资格标记与指标数值分开存储，代理任务不会因有分数就自动进入主分析。
+
+\subsection*{可复核的实现与参考依据}
+项目依据：pilot/training.py 的 metrics；pilot/results.py 的 aggregate；冻结配置 configs/pilot\_protocol.json。数值核对源为本次分析快照中的逐模型三折结果表。
+
+软件依据：SciPy 1.14.1 文档 scipy.stats.spearmanr 与 scipy.stats.rankdata；并列秩按 average 处理。协议为 utr-pilot-v2.1-20261021。上述 L4–L5 是本项目的操作性指标定义，并不冒称其可由某个“固有可学习性理论”唯一推导。
+
+\end{document}

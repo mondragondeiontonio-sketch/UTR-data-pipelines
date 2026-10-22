@@ -1,0 +1,100 @@
+\documentclass[UTF8,a4paper,11pt]{ctexart}
+\usepackage{amsmath,amssymb,geometry,booktabs,hyperref}
+\geometry{margin=22mm}
+\setlength{\parskip}{0.5em}
+\title{可压缩性指标：公式定义与推导}
+\author{UTR benchmark methods note}
+\date{2026-10-22}
+\begin{document}
+\maketitle
+\section*{1  从核苷酸序列到训练频数}
+\subsection*{压缩指标测量的对象}
+本项目统计的是固定协议下、由 outer-train 学得的 Huffman 码本对 outer-test 序列的编码长度。它只使用序列、不使用监督标签；是 held-out 6-mer 编码分数，而不是 ZIP 文件大小、模型记忆能力或标签可预测性的直接度量。
+
+\subsection*{步骤一：非重叠 6-mer 分词}
+\begin{equation}\mathcal{A}=\{A,C,G,U\},\qquad\mathcal{V}=\mathcal{A}^6,\qquad|\mathcal{V}|=4^6=4096\tag{C1}\end{equation}
+\begin{equation}M_i=\left\lfloor\frac{n_i}{6}\right\rfloor,\qquad (t_{i1},\ldots,t_{iM_i})\in\mathcal{V}^{M_i}\tag{C2}\end{equation}
+先按项目规范把 T 转为 U；从第一个碱基开始、步长为 6，不跨序列拼接窗口。长度 n\_i 末端不足 6 nt 的部分舍弃；M\_i=0 的序列没有可评价 token，压缩指标记为未定义并从有效序列均值中排除。
+
+\subsection*{步骤二：在类别内冻结共同训练预算}
+\begin{equation}T_{d,k}=\sum_{i\in\mathcal{U}_{d,k}}M_i\tag{C3}\end{equation}
+\begin{equation}B_c=\min\!\left(10^6,\ \min_{d:\,c(d)=c}\ \min_{k\in\mathcal{K}}T_{d,k}\right)\tag{C4}\end{equation}
+U(d,k) 是 outer-train 的去重序列集合，c 是包含 UTR 区域与端点类型的 category。码本只用 B\_c 个训练 token，不重复补采样。代码随机排列训练序列并依次取 token；若最后一条只需部分 token，则在该序列内无放回抽取，seed 为 20261021+k。它不等同于在所有 token 上一次全局均匀抽样。
+
+\subsection*{步骤三：完整字母表上的 add-one 平滑}
+\begin{equation}\sum_{v\in\mathcal{V}}n_{d,k}(v)=B_c,\qquad P_{d,k}(v)=\frac{n_{d,k}(v)+1}{B_c+4096}\tag{C5}\end{equation}
+因此每个 6-mer 的权重均为正，未在抽样训练 token 中出现的词仍有合法编码。预算只在同一类别内一致，不同类别不同；跨类别比较可能同时反映预算和序列分布的差异。
+
+\clearpage
+\section*{2  Huffman 码长为何这样确定}
+\subsection*{目标：最小化训练分布下的平均前缀码长度}
+\begin{equation}\ell^*=\operatorname{argmin}_{\ell}\sum_{v\in\mathcal{V}}P(v)\ell(v)\tag{C6}\end{equation}
+\begin{equation}\ell(v)\in\{1,2,\ldots\},\qquad\sum_{v\in\mathcal{V}}2^{-\ell(v)}\leq1\tag{C7}\end{equation}
+式 C7 是二元前缀码可实现性的 Kraft 条件。目标中的 P 可替换为未归一化的 n(v)+1，因为乘同一正常数不改变最优解。项目以全部 4096 个正权重词为叶子，反复合并两个最小权重，最后叶子的深度就是码长 ℓ(v)。
+
+\subsection*{贪心最优性的交换—归纳论证}
+在最优满二叉前缀树中，可以把两个最小权重符号安排为最大深度的一对兄弟叶子：若较小权重处在更浅位置，交换到更深位置不会增大加权路径长度。把这对兄弟合并成权重之和的父结点，问题便少一个符号；若缩小后的树不最优，就能改进原树，矛盾。对缩小问题递归应用，得到 Huffman 的反复最小权合并。
+
+\begin{equation}L_{\mathrm{tree}}=L_{\mathrm{merged\ tree}}+w_a+w_b\tag{C8}\end{equation}
+合并增加的总代价仅为两个孩子的权重之和，与剩余树如何编码无关，这正是递归最优化成立的关键。对相等权重，项目按“权重、最小数值叶 ID、插入 ID”确定次序；这是复现规则，不是使用测试集挑选码本。
+
+\subsection*{满二叉树与概率归一化}
+\begin{equation}\sum_{v\in\mathcal{V}}2^{-\ell(v)}=1,\qquad R_{\ell}(v)=2^{-\ell(v)}\tag{C9}\end{equation}
+证明：根结点总质量为 1，每次二叉分裂把质量各分一半；深度 ℓ 的叶子质量为 2\textasciicircum{}(−ℓ)。完整树所有叶子质量相加仍为 1。因此 R\_ℓ 是由码长隐式决定的概率分布；它通常不与平滑训练频率 P 完全相同。
+
+\clearpage
+\section*{3  从逐序列比特数到最终可压缩性}
+\subsection*{步骤四：只在 held-out 序列上计分}
+\begin{equation}B_{i,d,k}=\sum_{j=1}^{M_i}\ell_{d,k}(t_{ij}),\qquad b_{i,d,k}=\frac{B_{i,d,k}}{6M_i}\tag{C10}\end{equation}
+B\_i 是保留下来的 M\_i 个词的总比特数；b\_i 的单位是 bit/nt。分母是实际编码的 6M\_i 个核苷酸，不是包含被舍弃尾部的原始长度 n\_i。码本不在测试集重新拟合。
+
+\subsection*{为什么压缩比分母为 12M\_i，而不是 48M\_i}
+\begin{equation}\log_2 4=2\ \mathrm{bit/nt},\qquad 6\log_2 4=12\ \mathrm{bit/token}\tag{C11}\end{equation}
+\begin{equation}\mathrm{CR}_{i,d,k}=\frac{B_{i,d,k}}{12M_i}=\frac{b_{i,d,k}}{2}\tag{C12}\end{equation}
+参考的是 ACGU 四字母的固定长度二进制编码，每个碱基 2 bit；不是 FASTA/CSV 中每字符 8 bit 的文本存储。这里只计 token 负载，不计文件头、码本传输成本或末端残基，因此不是完整文件压缩率。
+
+\subsection*{步骤五：先序列等权，再三折等权}
+\begin{equation}\overline{b}_{d,k}=\frac{1}{N^{\mathrm{valid}}_{d,k}}\sum_{i\in\mathcal{I}^{\mathrm{valid}}_{d,k}}b_{i,d,k},\qquad\overline{b}_d=\frac{1}{3}\sum_{k\in\mathcal{K}}\overline{b}_{d,k}\tag{C13}\end{equation}
+\begin{equation}\mathrm{CR}_d=\frac{\overline{b}_d}{2},\qquad C_d=1-\mathrm{CR}_d=1-\frac{\overline{b}_d}{2}\tag{C14}\end{equation}
+C 越大表示按该定义越容易压缩；CR 与 bit/nt 越小则越容易压缩。三折齐全才给出数据集压缩值。每条有效测试序列等权，即使它们长度不同；每折也等权，即使有效序列数不同。
+
+\begin{equation}\widetilde b_{d,k}=\frac{\sum_i B_{i,d,k}}{6\sum_i M_i}\quad\mathrm{(token\ weighted;\ auxiliary)}\tag{C15}\end{equation}
+式 C15 是辅助的 token 加权分数，一般不等于式 C13 的序列等权分数；项目主表使用 C13。不能把两者混用后仍宣称是同一指标。
+
+\clearpage
+\section*{4  与熵和分布失配的严格关系}
+\subsection*{先定义符合“序列等权”的测试 token 分布}
+\begin{equation}Q_{d,k}(v)=\frac{1}{N^{\mathrm{valid}}_{d,k}}\sum_i\frac{\#\{j:t_{ij}=v\}}{M_i}\tag{C16}\end{equation}
+每条有效序列先归一化词频，再对序列等权平均。因此 Σ\_v Q(v)=1，式 C13 可改写为 6b̄(d,k)=Σ\_v Q(v)ℓ(v)。这不同于把所有序列 token 合并后的池化分布，除非各序列长度等情况使两者恰好相等。
+
+\begin{equation}H_2(Q)=-\sum_vQ(v)\log_2Q(v),\quad D_{\mathrm{KL}}(Q\Vert R)=\sum_vQ(v)\log_2\frac{Q(v)}{R(v)}\tag{C17}\end{equation}
+\begin{equation}6\overline{b}_{d,k}=H_2(Q_{d,k})+D_{\mathrm{KL}}(Q_{d,k}\Vert R_{\ell_{d,k}})\tag{C18}\end{equation}
+推导：把 R\_ℓ(v)=2\textasciicircum{}(−ℓ(v)) 代入 KL 定义，再与 H(Q) 相加，Q 的对数项抵消，只剩 ΣQ(v)ℓ(v)。这是本项目每折、序列等权指标的精确恒等式。0 log 0 取 0；R\_ℓ 对所有词为正，故 KL 有限。
+
+\subsection*{训练分布下，整数编码冗余小于 1 bit/token}
+\begin{equation}H_2(P)\leq\sum_vP(v)\ell^*(v)<H_2(P)+1\tag{C19}\end{equation}
+下界由 C18 与 KL 非负得到。上界可构造 Shannon 码长 ceil(−log₂P(v))：它满足 Kraft 条件，且每个码长小于 −log₂P(v)+1；Huffman 最优平均长度不大于该可行码的平均长度，因此小于 H(P)+1。
+
+\begin{equation}\frac{H_2(P)}{6}\leq b_{P}<\frac{H_2(P)+1}{6}\tag{C20}\end{equation}
+C19–C20 仅指按同一个平滑训练分布 P 计分；不能把 P 换成 held-out Q 后仍沿用训练码本、却未经说明声称上界同样成立。测试分布变化、预算、add-one 平滑和整数码长冗余都会影响实测分数。当前测试编码代价应使用精确式 C18，而不是简单等同于 H(Q)/6。
+
+\clearpage
+\section*{5  数值核验、方向与解释边界}
+\subsection*{真实数据集的代入核验}
+与可学习性文档使用同一任务 3UTR/001\_com\_SW480\_Set3。三个 outer-test 折的序列等权 bit/nt 分别是 1.959007020、1.956148098、1.958939085。
+
+\begin{equation}\overline{b}_d=1.958031401,\quad\mathrm{CR}_d=\frac{1.958031401}{2}=0.979015700\tag{C21}\end{equation}
+\begin{equation}C_d=1-0.979015700=0.020984300\ \simeq\ 2.0984\%\tag{C22}\end{equation}
+这个百分数表示相对 2 bit/nt 固定编码参考的 token 负载节省，不是测得的 ZIP 文件节省比例。若所有码长均为 12，则 b=2、CR=1、C=0。若测试 token 更集中在长码词上，CR 可以大于 1，C 可以为负；不可预先把 C 截断到 [0,1]。
+
+\subsection*{与可学习性相关分析时，先统一指标方向}
+\begin{equation}\operatorname{Spearman}(L,C)=-\operatorname{Spearman}(L,\overline{b})\tag{C23}\end{equation}
+C=1−b̄/2 是严格递减仿射变换。同一批有效数据集内，即使存在并列值，平均秩也满足 rank(C)=N+1−rank(b̄)，所以两个秩相关只相差一个负号；常数导致的未定义情况除外。比较时必须使用相同队列，不能混入覆盖不同的暂定最大值。
+
+\subsection*{不能从无标签压缩性唯一推出监督可学习性}
+同一个序列分布 P(X) 可以配上可由 X 确定的标签，也可以配上与 X 独立的噪声标签。前者可能有高测试可预测性，后者没有总体预测信号，但序列压缩性完全相同。有限样本和模型取最大仍可能让无信号任务得到偏正的观测分数。因此 L 与 C 的关系应由实测关联分析检验，不能声称 L=g(C) 是普遍定理。
+
+\subsection*{代码与理论依据}
+实现：pilot/compression.py 中 tokenize、unique\_train、fit\_counts、huffman\_lengths、compress\_one；协议 huffman6-heldout-v1-20261021。Huffman, D. A. (1952), A Method for the Construction of Minimum-Redundancy Codes, Proceedings of the IRE 40(9), 1098–1101。C18 的等式已在文中直接代数推导；add-one、预算和汇总顺序为本项目工程定义，不冒称与其他 benchmark 完全相同。
+
+\end{document}

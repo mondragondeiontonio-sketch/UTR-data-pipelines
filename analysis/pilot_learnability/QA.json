@@ -1,0 +1,155 @@
+{
+  "snapshot_utc": "2026-10-22T17:28:25+00:00",
+  "analysis_completed_utc": "2026-10-22T17:38:29.591802+00:00",
+  "raw_fold_rows": 4264,
+  "datasets": 102,
+  "full_8_model_datasets": 97,
+  "provisional_datasets": 5,
+  "primary_datasets": 95,
+  "registry_excluded": 2,
+  "completed_models": {
+    "CNN_BiLSTM_Lite": 99,
+    "FM_3UTRBERT_6": 102,
+    "FM_ERNIE_RNA": 102,
+    "FM_ORTHRUS": 102,
+    "FM_RINALMO_GIGA": 102,
+    "FM_RNABERT": 102,
+    "FM_UTR_LM": 102,
+    "Transformer_Lite": 97
+  },
+  "metadata_validated": 102,
+  "known_shared_tasks": 9,
+  "known_exact_library_groups": 2,
+  "preexisting_summary_discrepancies": [],
+  "original_result_files_modified": false,
+  "primary_correlations_finite": true,
+  "source_data_tables": true,
+  "all_figures_backend": "Python/matplotlib",
+  "statistical_warning": "Nominal permutation p/q assume dataset exchangeability; family clusters approximate dependence.",
+  "figure_exports": [
+    {
+      "file": "figures/01_learnability_compressibility.svg",
+      "bytes": 76316
+    },
+    {
+      "file": "figures/01_learnability_compressibility.pdf",
+      "bytes": 32208
+    },
+    {
+      "file": "figures/01_learnability_compressibility.png",
+      "bytes": 255120
+    },
+    {
+      "file": "figures/01_learnability_compressibility.tiff",
+      "bytes": 1333898
+    },
+    {
+      "file": "figures/02_model_profiles.svg",
+      "bytes": 80481
+    },
+    {
+      "file": "figures/02_model_profiles.pdf",
+      "bytes": 31917
+    },
+    {
+      "file": "figures/02_model_profiles.png",
+      "bytes": 472451
+    },
+    {
+      "file": "figures/02_model_profiles.tiff",
+      "bytes": 6297014
+    },
+    {
+      "file": "figures/03_category_scatter.svg",
+      "bytes": 62432
+    },
+    {
+      "file": "figures/03_category_scatter.pdf",
+      "bytes": 23441
+    },
+    {
+      "file": "figures/03_category_scatter.png",
+      "bytes": 221314
+    },
+    {
+      "file": "figures/03_category_scatter.tiff",
+      "bytes": 1166510
+    }
+  ],
+  "figure_layout_checks": [
+    {
+      "figure": "01_learnability_compressibility",
+      "text_outside_canvas": [],
+      "cross_panel_text_overlaps": [],
+      "checked_text_items": 74,
+      "canvas_pixels": [
+        720,
+        685
+      ]
+    },
+    {
+      "figure": "02_model_profiles",
+      "text_outside_canvas": [],
+      "cross_panel_text_overlaps": [],
+      "checked_text_items": 136,
+      "canvas_pixels": [
+        720,
+        937
+      ]
+    },
+    {
+      "figure": "03_category_scatter",
+      "text_outside_canvas": [],
+      "cross_panel_text_overlaps": [],
+      "checked_text_items": 107,
+      "canvas_pixels": [
+        720,
+        771
+      ]
+    }
+  ],
+  "manual_visual_review": "Unavailable in this session: the image-viewer sandbox lacks bwrap. Python renderer checks passed; no human preview claimed.",
+  "all_exports_nonempty": true,
+  "status": "PASS",
+  "export_integrity_checks": [
+    {
+      "figure": "01_learnability_compressibility",
+      "editable_svg_text_elements": 74,
+      "tiff_pixels": [
+        4322,
+        4110
+      ],
+      "tiff_dpi": [
+        600.0,
+        600.0
+      ]
+    },
+    {
+      "figure": "02_model_profiles",
+      "editable_svg_text_elements": 136,
+      "tiff_pixels": [
+        4322,
+        5622
+      ],
+      "tiff_dpi": [
+        600.0,
+        600.0
+      ]
+    },
+    {
+      "figure": "03_category_scatter",
+      "editable_svg_text_elements": 107,
+      "tiff_pixels": [
+        4322,
+        4629
+      ],
+      "tiff_dpi": [
+        600.0,
+        600.0
+      ]
+    }
+  ],
+  "unit_tests_passed": 14,
+  "same_snapshot_reanalysis_identical": true,
+  "snapshot_time_source": "UTC snapshot directory creation stamp; approximate start of input capture"
+}

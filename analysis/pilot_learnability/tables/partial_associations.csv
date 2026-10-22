@@ -1,0 +1,5 @@
+scope,score,n_datasets,n_families,partial_rank_r,controls,family_cluster_ci_low,family_cluster_ci_high,n_valid_bootstraps
+primary_category_adjusted,L_complete,95,13,-0.27135095417848204,category,-0.8409327598099525,0.31037689414214226,2000
+primary_category_size_length_adjusted,L_complete,95,13,-0.23363572755814288,category;n_sequences;length_median,-0.7079926220453369,0.1870893325549749,2000
+context_clean_category_size_length_adjusted,L_complete,94,12,-0.1885878625299429,category;n_sequences;length_median,-0.6949588348824848,0.2042650598968899,2000
+FM_all_eligible_category_size_length_adjusted,L_FM,100,14,-0.2485503755797016,category;n_sequences;length_median,-0.6702579141172751,0.19320701056359083,2000

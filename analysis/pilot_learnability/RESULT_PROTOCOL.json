@@ -1,0 +1,27 @@
+{
+  "snapshot_utc": "2026-10-22T17:28:25+00:00",
+  "protocol_version": "utr-pilot-v2.1-20261021",
+  "protocol_hash": "0b135d31a6f365e96e9757ca95a01fe031219427b3708c160968d9efc19dba56",
+  "folds": [
+    0,
+    3,
+    7
+  ],
+  "seed": 20261021,
+  "main_models": [
+    "CNN_BiLSTM_Lite",
+    "Transformer_Lite",
+    "FM_RNABERT",
+    "FM_ERNIE_RNA",
+    "FM_UTR_LM",
+    "FM_3UTRBERT_6",
+    "FM_RINALMO_GIGA",
+    "FM_ORTHRUS"
+  ],
+  "n_datasets": 102,
+  "n_complete_8_models": 97,
+  "n_provisional": 5,
+  "n_main_eligible_complete": 95,
+  "definition": "max over main models of three-fold mean Spearman; incomplete results are flagged available-model lower bounds",
+  "purpose": "Human-readable derived documentation, not a pilot-results re-import package"
+}

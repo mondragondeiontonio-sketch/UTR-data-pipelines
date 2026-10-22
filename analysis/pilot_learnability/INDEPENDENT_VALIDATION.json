@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "unit_tests_passed": 14,
+  "dataset_rows": 102,
+  "model_rows": 816,
+  "compression_fold_rows": 306,
+  "compression_protocol_verified": true,
+  "all_FM_scores_complete": true,
+  "missing_models_not_zero_filled": true,
+  "raw_label_variants_in_shared_sequence_groups": {
+    "verified_exact:089d410053f9281c9a4e078ea10fda37c8052fee8f3643d3b3ef91ad767a8c97": 5,
+    "verified_exact:30864fea51094b74b42f3e88c58beb68ebe452985601e80ac0fbb03a1225051c": 4
+  }
+}
