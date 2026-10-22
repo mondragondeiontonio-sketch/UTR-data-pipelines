@@ -1,0 +1,245 @@
+{
+  "status": "UPLOADED",
+  "uploaded": true,
+  "upload_commit": "0cb3b32d06247aeaa3c7de2f9b4f9b11d3598545",
+  "verified_remote_ref": "0cb3b32d06247aeaa3c7de2f9b4f9b11d3598545",
+  "snapshot_utc": "2026-10-22T19:36:48Z",
+  "method": "GitHub Git Data API (blobs + tree + commit + ref); git transport to github.com unavailable in this environment",
+  "target": {
+    "repository": "mondragondeiontonio-sketch/UTR-data-pipelines",
+    "branch": "main",
+    "directory": "analysis/pilot_learnability/",
+    "root_docs_updated": [
+      "README.md",
+      "README_ZH.md"
+    ]
+  },
+  "note": "Root README already contained the 87-version catalog; it was updated additively (link + pilot section), not replaced.",
+  "scope": "Derived summaries, Markdown/LaTeX formula documentation, figures and result tables only; no raw sequences, labels, per-sequence predictions, weights, credentials or private paths.",
+  "n_files": 37,
+  "total_bytes": 4212225,
+  "files": [
+    {
+      "file": "FIGURE_LEGENDS.zh-CN.md",
+      "repo_path": "analysis/pilot_learnability/FIGURE_LEGENDS.zh-CN.md",
+      "bytes": 3543,
+      "sha256": "aec8d7ca3a8cf5d8ecc977ffbac7b7fa520aff9642b587d984a452a4b78a9299"
+    },
+    {
+      "file": "INDEPENDENT_VALIDATION.json",
+      "repo_path": "analysis/pilot_learnability/INDEPENDENT_VALIDATION.json",
+      "bytes": 479,
+      "sha256": "8cb289dab4344e9f0c9d1899da41e59fc6ee00f264842d922f69153b7635176d"
+    },
+    {
+      "file": "QA.json",
+      "repo_path": "analysis/pilot_learnability/QA.json",
+      "bytes": 3728,
+      "sha256": "51614d208511e442acdb0f44a0d0892d26778996bbf276ab739089aeedd6c837"
+    },
+    {
+      "file": "README.md",
+      "repo_path": "analysis/pilot_learnability/README.md",
+      "bytes": 48231,
+      "sha256": "0399efeedbb6c5e0bff7c16ec2ea993fd1dfa34b40d134e3322ed3e2824388eb"
+    },
+    {
+      "file": "REGION_COMPARISON_LEGENDS.zh-CN.md",
+      "repo_path": "analysis/pilot_learnability/REGION_COMPARISON_LEGENDS.zh-CN.md",
+      "bytes": 2668,
+      "sha256": "e738f2aeb9ddfc77bf5d2da65bde15ff264f10e50c169c438dd31bdb650f0e2b"
+    },
+    {
+      "file": "RESULT_PROTOCOL.json",
+      "repo_path": "analysis/pilot_learnability/RESULT_PROTOCOL.json",
+      "bytes": 758,
+      "sha256": "4e0480952f79cd501e9aeaa54feabb518c2f8a41c8dd4f539dde2ddb78136de0"
+    },
+    {
+      "file": "compressibility_formula_derivation.pdf",
+      "repo_path": "analysis/pilot_learnability/compressibility_formula_derivation.pdf",
+      "bytes": 142673,
+      "sha256": "867dc8e625d18a8e34decb8b8e91eed70fadc379a6fa284bf8768cea5ed51e7a"
+    },
+    {
+      "file": "compressibility_formula_derivation.tex",
+      "repo_path": "analysis/pilot_learnability/compressibility_formula_derivation.tex",
+      "bytes": 10141,
+      "sha256": "b951447bf62c775275d1e4bb29695722826d41cfba4015ea6d88645dfc9e8392"
+    },
+    {
+      "file": "datasets_learnability.csv",
+      "repo_path": "analysis/pilot_learnability/datasets_learnability.csv",
+      "bytes": 26745,
+      "sha256": "1f6cce5aaa627cf057663d0c7d0991ff2a394d73bde54f716bb1cdbb0334148e"
+    },
+    {
+      "file": "datasets_learnability.md",
+      "repo_path": "analysis/pilot_learnability/datasets_learnability.md",
+      "bytes": 13251,
+      "sha256": "254613a58aada9d5c1c9eccfccad058b0ffc46d9bc88065ae272b6bdc1b6b105"
+    },
+    {
+      "file": "figures/01_learnability_compressibility.pdf",
+      "repo_path": "analysis/pilot_learnability/figures/01_learnability_compressibility.pdf",
+      "bytes": 32208,
+      "sha256": "7ef19d074e17956cbd4b7c0e90c336f57eb8d55d0963ac57f4a2dc19c989ad27"
+    },
+    {
+      "file": "figures/01_learnability_compressibility.png",
+      "repo_path": "analysis/pilot_learnability/figures/01_learnability_compressibility.png",
+      "bytes": 255120,
+      "sha256": "862fba5baeb122b7a242ae29875c5e017529755de8c1623d893f2c4bc2f460d8"
+    },
+    {
+      "file": "figures/01_learnability_compressibility.svg",
+      "repo_path": "analysis/pilot_learnability/figures/01_learnability_compressibility.svg",
+      "bytes": 76316,
+      "sha256": "fc64eda5c0a9076febd08bf3f22d5ef8215bc14b4f6c6b8b0ed1ef638d4fe59b"
+    },
+    {
+      "file": "figures/02_model_profiles.pdf",
+      "repo_path": "analysis/pilot_learnability/figures/02_model_profiles.pdf",
+      "bytes": 31917,
+      "sha256": "29a148deb044ca8903249c7dcc7c271dbb4e8ae1e012815b03e573ac0f9cecd9"
+    },
+    {
+      "file": "figures/02_model_profiles.png",
+      "repo_path": "analysis/pilot_learnability/figures/02_model_profiles.png",
+      "bytes": 472451,
+      "sha256": "e54241daacf153afb419aee8ab861baaa8964c0c30ef86f70b8cbd0532ab108a"
+    },
+    {
+      "file": "figures/02_model_profiles.svg",
+      "repo_path": "analysis/pilot_learnability/figures/02_model_profiles.svg",
+      "bytes": 80481,
+      "sha256": "e2df7d998f94fa370ae0443f0c2e5a8ac2e82163b4a41d4c9fe761ca11668ad5"
+    },
+    {
+      "file": "figures/03_category_scatter.pdf",
+      "repo_path": "analysis/pilot_learnability/figures/03_category_scatter.pdf",
+      "bytes": 23441,
+      "sha256": "b7653fb6d3298895f3e42395e7ef27e6db290119f2c75c285e5ab39c0994997e"
+    },
+    {
+      "file": "figures/03_category_scatter.png",
+      "repo_path": "analysis/pilot_learnability/figures/03_category_scatter.png",
+      "bytes": 221314,
+      "sha256": "afedb3aa0f65ea1cf9683e6d753331a7a71597cfd801c46a676d766035d4dad3"
+    },
+    {
+      "file": "figures/03_category_scatter.svg",
+      "repo_path": "analysis/pilot_learnability/figures/03_category_scatter.svg",
+      "bytes": 62432,
+      "sha256": "b4cb414dc0b5fb71c26afb38a0010c115f0e8ca96dbdc105f49e0db6055fd5fa"
+    },
+    {
+      "file": "figures/04_learnability_by_region_heatmap.pdf",
+      "repo_path": "analysis/pilot_learnability/figures/04_learnability_by_region_heatmap.pdf",
+      "bytes": 44387,
+      "sha256": "951fa9fd493a6de19368be67820e6691af752e3ddcac09f6bd9169429ebb3424"
+    },
+    {
+      "file": "figures/04_learnability_by_region_heatmap.png",
+      "repo_path": "analysis/pilot_learnability/figures/04_learnability_by_region_heatmap.png",
+      "bytes": 943426,
+      "sha256": "6a681b594950f4e72a50bdc6bad1951af67d13e6d47588400b79778acf50b869"
+    },
+    {
+      "file": "figures/04_learnability_by_region_heatmap.svg",
+      "repo_path": "analysis/pilot_learnability/figures/04_learnability_by_region_heatmap.svg",
+      "bytes": 95387,
+      "sha256": "7c7711cab67ffc8214f77f1ef042b7a972bafef27e5910c22c4b10caead86445"
+    },
+    {
+      "file": "figures/05_learnability_by_region_forest.pdf",
+      "repo_path": "analysis/pilot_learnability/figures/05_learnability_by_region_forest.pdf",
+      "bytes": 61141,
+      "sha256": "2b2b172f3d9dc70e9aa8ed976ecd33cdad9bdbf0d2d6d9a1fc7a5f9122c20bd0"
+    },
+    {
+      "file": "figures/05_learnability_by_region_forest.png",
+      "repo_path": "analysis/pilot_learnability/figures/05_learnability_by_region_forest.png",
+      "bytes": 977578,
+      "sha256": "714eafceb5e23a20d1dd4e520bfb8f639af0ce471f8fb20384b8099b44de93e4"
+    },
+    {
+      "file": "figures/05_learnability_by_region_forest.svg",
+      "repo_path": "analysis/pilot_learnability/figures/05_learnability_by_region_forest.svg",
+      "bytes": 195647,
+      "sha256": "141e2d58f6e17ec112f22f1c656791bf5e5ac4fa5f729257d2c3f2ea0a2f37b3"
+    },
+    {
+      "file": "formulas.md",
+      "repo_path": "analysis/pilot_learnability/formulas.md",
+      "bytes": 16351,
+      "sha256": "1d49e18d12b3834be1a91c8158f17968ad9b91c41a1c9c6c92f60bb5f12a4d80"
+    },
+    {
+      "file": "learnability_formula_derivation.pdf",
+      "repo_path": "analysis/pilot_learnability/learnability_formula_derivation.pdf",
+      "bytes": 127230,
+      "sha256": "d65f65dbd736a158e5d22e8d3d2e9a18d03bd6ddcdb8bef90c3f045f06fd633d"
+    },
+    {
+      "file": "learnability_formula_derivation.tex",
+      "repo_path": "analysis/pilot_learnability/learnability_formula_derivation.tex",
+      "bytes": 8223,
+      "sha256": "1c929541ec64eb3fb2ae0fdf732b0a65f44c27e9d7d364f358bc7c88f4d93cd8"
+    },
+    {
+      "file": "provenance.json",
+      "repo_path": "analysis/pilot_learnability/provenance.json",
+      "bytes": 14774,
+      "sha256": "3ae3e6e2401ed5b86a14636f1c02c67af507d927d34d569dd52707106b6eea3e"
+    },
+    {
+      "file": "tables/associations.csv",
+      "repo_path": "analysis/pilot_learnability/tables/associations.csv",
+      "bytes": 1615,
+      "sha256": "bb9e1990c46f36b2dad87d130e09a5c096a0355c8dae314b1d3ad501c79c933e"
+    },
+    {
+      "file": "tables/category_associations.csv",
+      "repo_path": "analysis/pilot_learnability/tables/category_associations.csv",
+      "bytes": 1303,
+      "sha256": "97b3b35d9162fc847a2561af26ee538366db34580124d14954260c30afa7546b"
+    },
+    {
+      "file": "tables/dataset_learnability_compression.csv",
+      "repo_path": "analysis/pilot_learnability/tables/dataset_learnability_compression.csv",
+      "bytes": 74883,
+      "sha256": "deb53772708d10a628fe65d5dc4ab59ca01fdf18cf24e5c3e1cf63e742ab0e26"
+    },
+    {
+      "file": "tables/leave_one_family_out.csv",
+      "repo_path": "analysis/pilot_learnability/tables/leave_one_family_out.csv",
+      "bytes": 706,
+      "sha256": "65f18da8d0cc3825dddbbe5760196e4a1d1c8acd9b135cac6e6d7958819f0ce4"
+    },
+    {
+      "file": "tables/model_associations.csv",
+      "repo_path": "analysis/pilot_learnability/tables/model_associations.csv",
+      "bytes": 1275,
+      "sha256": "407ad734fe9652b57c757945115c3dd9a5da71d208ee53b357f7e9eb0819a9c1"
+    },
+    {
+      "file": "tables/model_summary.csv",
+      "repo_path": "analysis/pilot_learnability/tables/model_summary.csv",
+      "bytes": 138076,
+      "sha256": "7e8328437c92b08a85654ec4ce3e602e7bfe1d9d0af7ac1ab9311de20279fd4e"
+    },
+    {
+      "file": "tables/partial_associations.csv",
+      "repo_path": "analysis/pilot_learnability/tables/partial_associations.csv",
+      "bytes": 713,
+      "sha256": "080c5992f80553ffdbb5524b46cd724dfd00ad10e11bd6199b94c1d09c93126e"
+    },
+    {
+      "file": "tables/shared_sequence_libraries.csv",
+      "repo_path": "analysis/pilot_learnability/tables/shared_sequence_libraries.csv",
+      "bytes": 1613,
+      "sha256": "dee00f405649e29a9174c786a3854228068a2d99f9e97742ef1dae3bbc49a29f"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "repository": "mondragondeiontonio-sketch/UTR-data-pipelines",
+  "branch": "main",
+  "directory": "analysis/pilot_learnability/",
+  "status": "UPLOADED",
+  "uploaded": true,
+  "commit": "0cb3b32d06247aeaa3c7de2f9b4f9b11d3598545",
+  "url": "https://github.com/mondragondeiontonio-sketch/UTR-data-pipelines/tree/main/analysis/pilot_learnability",
+  "root_readme": "https://github.com/mondragondeiontonio-sketch/UTR-data-pipelines/blob/main/README.md",
+  "integration": "Root catalog README kept; a pilot section and a header link were added to README.md and README_ZH.md. No catalog value, label or split changed.",
+  "upload_scope": "Derived summaries, Markdown/LaTeX formula documentation, figures and result tables only."
+}
