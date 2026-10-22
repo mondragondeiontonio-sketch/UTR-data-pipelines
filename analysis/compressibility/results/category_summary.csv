@@ -1,0 +1,11 @@
+category,datasets,heldout_folds,compression_bits_per_nt,compression_ratio,valid_sequence_evaluations,token_budget,averaging
+3UTR::RNA_decay_rate,30,90,1.9376855994427018,0.9688427997213509,206244,685640,dataset macro mean of three-fold sequence means
+3UTR::RNA_half_life,5,15,1.894520923377125,0.9472604616885625,47806,45175,dataset macro mean of three-fold sequence means
+3UTR::RNA_retention_ratio_4h_0h,2,6,1.9116752849069951,0.9558376424534976,10789,169213,dataset macro mean of three-fold sequence means
+3UTR::single_allele_ln_RNA_DNA_activity,6,18,1.9512219025347108,0.9756109512673554,21762,213948,dataset macro mean of three-fold sequence means
+3UTR::single_allele_log2_RNA_DNA_activity,6,18,1.9416841011182537,0.9708420505591269,53662,428681,dataset macro mean of three-fold sequence means
+3UTR::viral_genome_proxy,2,6,1.6740072248219846,0.8370036124109923,2314,87552,dataset macro mean of three-fold sequence means
+5UTR::MRL,12,36,1.9791631952078625,0.9895815976039313,509253,371062,dataset macro mean of three-fold sequence means
+5UTR::growth_enrichment,1,3,1.9974383535983107,0.9987191767991553,146805,1000000,dataset macro mean of three-fold sequence means
+5UTR::normalized_YFP_reporter_expression,1,3,1.8057312641051328,0.9028656320525664,2814,80779,dataset macro mean of three-fold sequence means
+5UTR::reporter_RNA_expression_24h,16,48,1.8734715751646287,0.9367357875823143,95183,128096,dataset macro mean of three-fold sequence means

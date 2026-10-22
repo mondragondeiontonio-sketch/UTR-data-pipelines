@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "validated_at_utc": "2026-10-22",
+  "environment": {
+    "python": "3.10.20",
+    "numpy": "1.26.4",
+    "hardware": "CPU"
+  },
+  "unit_tests": {
+    "original": 75,
+    "new_compressibility_and_export": 13,
+    "total": 88,
+    "failures": 0,
+    "errors": 0
+  },
+  "source_snapshot_all_files_unchanged": true,
+  "original_catalog_and_scientific_source_changed": false,
+  "original_87_rows_first_five_readme_cells_unchanged": true,
+  "source_equivalence": {
+    "fixtures": 4,
+    "numeric_max_abs": 0.0,
+    "scope": "synthetic fixed-kernel engineering check, not real FM or biological validation"
+  },
+  "export": {
+    "non_com_tasks": 81,
+    "folds": 243,
+    "current_catalog_rows": 87,
+    "cohort_count_difference_flags": 18,
+    "unmeasured_supplementary_views": 6,
+    "learnability": "NOT_PUBLISHED"
+  },
+  "limitations": [
+    "Pilot references are not verified current-release cohort scores",
+    "No new train/SLURM/Benchmark run",
+    "No row-level scientific data or model weights included",
+    "Privacy checks do not establish third-party rights"
+  ]
+}

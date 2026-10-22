@@ -15,6 +15,9 @@ import re
 import sys
 
 R = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(R))
+from analysis.compressibility.catalog import INTRO as CHARACTERISTIC_INTRO, cells as characteristic_cells, load_characteristics
+CHARACTERISTICS = load_characteristics(R)
 rows = list(csv.DictReader(open(R / 'metadata/dataset_catalog_87.csv', newline='', encoding='utf-8')))
 
 FAMILY_ORDER = ['castillo', 'danio', 'david', 'geisberg', 'maputr', 'penta', 'rabani',
@@ -135,8 +138,8 @@ NOTES = {
 }
 
 TABLE = {
-    'en': ['Task', 'N_samples', 'Length (nt)', 'CV / protected', 'Reproduction'],
-    'zh': ['任务', 'N_samples', '长度 (nt)', 'CV / protected', '复现'],
+    'en': ['Task', 'N_samples', 'Length (nt)', 'CV / protected', 'Reproduction', 'b₆ pilot (bit/nt)', 'R₆ pilot', 'N_pilot'],
+    'zh': ['任务', 'N_samples', '长度 (nt)', 'CV / protected', '复现', 'b₆ pilot (bit/nt)', 'R₆ pilot', 'N_pilot'],
 }
 
 REPRO = {'en': {'public': 'Public', 'bundled': 'Bundled'},
@@ -260,12 +263,14 @@ def family_section(fam, lang):
         f'**{"单位" if lang == "zh" else "Unit"}** {m["unit"]}',
         '',
         '| ' + ' | '.join(table) + ' |',
-        '|---|---:|---:|---:|---|',
+        '|---|---:|---:|---:|---|---:|---:|---:|',
     ]
     for r in fr:
         repro = REPRO[lang]['public' if public(r) else 'bundled']
+        metric = characteristic_cells(r, CHARACTERISTICS.get(r['task_id']), lang)
         out.append(f'| {task_name(r, lang)} | {fmt_int(r["N_samples"])} | {fmt_len(r)} | '
-                   f'{fmt_int(r["N_CV"])} / {fmt_int(r["N_protected"])} | {repro} |')
+                   f'{fmt_int(r["N_CV"])} / {fmt_int(r["N_protected"])} | {repro} | '
+                   + ' | '.join(metric) + ' |')
     out.append('')
     if fam in notes:
         out.extend([notes[fam], ''])
@@ -364,7 +369,8 @@ been performed. Seventeen existing-task versions differ from historical
 cohort/labels and remain explicitly versioned. Original registries and official
 historical splits are unchanged.
 
-The current regression suite passed 75 tests, including four merge-specific checks.
+The original reconstruction suite has 75 checks, including four merge-specific
+checks; 13 additional compressibility/export checks bring the validated total to 88.
 The Sample merge does not constitute a new raw-data reconstruction. Data tables are
 distributed in the separate data candidate; `data_bundle_relative_path` in the
 catalog resolves inside that bundle, not inside this code repository. This README
@@ -395,7 +401,7 @@ bash current/castillo/run.sh /path/to/new/castillo_output
 
 Random 10-fold IID 将相同 canonical sequence 保持在同一折；Group-OOD 结果是独立协议。87 个版本均通过精确跨折重复检查（0 失败）。受保护成员（Penta lockbox 与 Sample varying-length 的 8 条）保持不变。源/QC 验证与训练资格分开；未进行模型训练或自动科学准入。17 个既有任务版本与历史队列/标签不同，均有显式版本记录。原始注册表与正式历史 split 未改变。
 
-当前回归套件 75 项测试通过，其中 4 项为合并专用检查。Sample 合并不构成新的 raw-data 重建。数据表在独立数据候选中分发；catalog 中的 `data_bundle_relative_path` 解析到该数据包，而不是本代码仓库。本 README 不声称数据包已作为 Release 托管或已有 GitHub 下载 URL。
+原有重建回归套件包含 75 项检查，其中 4 项为合并专用检查；新增 13 项可压缩性与导出边界检查，本次验证共 88 项通过。Sample 合并不构成新的 raw-data 重建。数据表在独立数据候选中分发；catalog 中的 `data_bundle_relative_path` 解析到该数据包，而不是本代码仓库。本 README 不声称数据包已作为 Release 托管或已有 GitHub 下载 URL。
 
 ## 引用与许可
 
@@ -410,7 +416,10 @@ def main():
         lang = sys.argv[sys.argv.index('--lang') + 1]
     if lang not in ('en', 'zh'):
         raise SystemExit('--lang must be en or zh')
-    text = (HEADER[lang] + '\n'.join(family_section(f, lang) for f in FAMILY_ORDER)
+    header = HEADER[lang]
+    boundary = header.rfind('\n## ') + 1
+    header = header[:boundary] + CHARACTERISTIC_INTRO[lang] + header[boundary:]
+    text = (header + '\n'.join(family_section(f, lang) for f in FAMILY_ORDER)
             + '\n' + FOOTER[lang])
     target = R / ('README_ZH.md' if lang == 'zh' else 'README.md')
     if '--check' in sys.argv:

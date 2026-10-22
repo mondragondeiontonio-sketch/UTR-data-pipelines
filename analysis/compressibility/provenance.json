@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "analysis_id": "heldout_huffman6_pilot_20261021",
+  "target_catalog_csv": "metadata/dataset_catalog_87.csv",
+  "target_catalog_sha256": "1a359efbd42bae34fe6267281a9a6e0c79f0e3dac991384356110cbce79df70c",
+  "target_registry_sha256": "72b19285a7527cd770d28f102ac62441f905fb74003d1bcb8be82e8165dda483",
+  "source_snapshot": {
+    "local_task_summaries": 102,
+    "local_fold_results": 306,
+    "all_fold_aggregates_verified": true,
+    "source_summary_sha256": "4f66a36c4490cfae047fe1a08a21b733aa32589aca9d6e120e3d02f383ab12f1",
+    "source_folds_sha256": "2e3ceac9aa77b699aa1df688f9be1637fd718faf4fa914c22e1fde1df056a9b5",
+    "source_category_table_task_count": 102,
+    "source_category_table_reused": false,
+    "category_rollup_reason": "Source rollup covers 102 tasks including CoM; published table recomputed for the 81-task non-CoM scope"
+  },
+  "published_scope": {
+    "non_com_pilot_datasets": 81,
+    "fold_records": 243,
+    "current_catalog_rows": 87,
+    "mapped_existing_handles": 81,
+    "pilot_cv_count_matches_only": 63,
+    "pilot_cv_count_differences": 18,
+    "unmeasured_supplementary_views": 6,
+    "withheld_com_datasets": 21,
+    "raw_sequences_labels_row_arrays_or_weights_included": false
+  },
+  "identity_rule": "Exact original task_uid -> dataset_registry.task_id -> catalog.legacy_task_id; supplementary views are not inherited by name or sample count",
+  "identity_limit": "Count equality is not sequence/split byte identity. All scores remain pilot-cohort references, not current-release measurements. Eighteen count differences compare a different baseline from the existing release-version QC notes.",
+  "category_caveat": "Inherited grouping keys are retained solely for frozen budget/scoring reproducibility; viral_genome_proxy is not a new biological-source assertion for Virus197.",
+  "learnability_status": "NOT_PUBLISHED; no provisional pilot score is imported",
+  "scientific_catalog_labels_cohorts_admission_and_splits_changed": false
+}

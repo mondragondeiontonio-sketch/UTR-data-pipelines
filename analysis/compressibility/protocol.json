@@ -1,0 +1,16 @@
+{
+  "T_to_U": true,
+  "alphabet": "ACGU",
+  "budget_cap": 1000000,
+  "budget_rule": "minimum unique-sequence training token capacity over all tasks and K3 folds within category, capped",
+  "discard_trailing": true,
+  "frame": 0,
+  "k": 6,
+  "reference_caveat": "Add-one smoothing and fixed budget are engineering definitions; no claim of identical mRNABench implementation",
+  "seed": 20261021,
+  "smoothing": 1,
+  "statistic": "sequence-level mean",
+  "stride": 6,
+  "tie_break": "(weight, minimum numeric leaf ID, insertion ID); A C G U numeric base4 order",
+  "version": "huffman6-heldout-v1-20261021"
+}

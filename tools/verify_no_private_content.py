@@ -6,7 +6,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]));from runtime.core im
 PATTERNS={
  'machine_path':re.compile(rb'/(?:mnt/[cdg]|public/home)/|[CDG]:\\'),
  'private_artifact':re.compile(rb'(?:private_resources|PARADE_COM_QC|PENTA_FIXED_SPLITS|lockbox[_-](?:labels|identities|members)|[35]UTR_CoM)/',re.I),
- 'secret':re.compile(rb'ghp_[A-Za-z0-9]{20,}|sk-proj-[A-Za-z0-9_-]{20,}|-----BEGIN (?:RSA |OPENSSH )?PRIVATE KEY-----')}
+ 'secret':re.compile(rb'gh(?:p|o|u|s|r)_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-proj-[A-Za-z0-9_-]{20,}|-----BEGIN (?:RSA |OPENSSH )?PRIVATE KEY-----')}
 METADATA_SCHEMAS=json.loads((Path(__file__).resolve().parents[1]/'metadata/allowed_metadata_schemas.json').read_text())
 def metadata_csv_allowed(name,data):
  if name not in METADATA_SCHEMAS:return False

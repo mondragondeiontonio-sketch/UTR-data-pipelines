@@ -1,0 +1,18 @@
+{
+  "budgets": {
+    "3UTR::RNA_decay_rate": 685640,
+    "3UTR::RNA_half_life": 45175,
+    "3UTR::RNA_retention_ratio_4h_0h": 169213,
+    "3UTR::single_allele_ln_RNA_DNA_activity": 213948,
+    "3UTR::single_allele_log2_RNA_DNA_activity": 428681,
+    "3UTR::viral_genome_proxy": 87552,
+    "5UTR::MRL": 371062,
+    "5UTR::growth_enrichment": 1000000,
+    "5UTR::normalized_YFP_reporter_expression": 80779,
+    "5UTR::reporter_RNA_expression_24h": 128096
+  },
+  "cap": 1000000,
+  "rule": "minimum available unique-sequence tokens across all admitted tasks and K3 folds in category, capped; no replacement",
+  "protocol_version": "huffman6-heldout-v1-20261021",
+  "source_dataset_scope": "non-CoM subset; the omitted CoM endpoint categories do not share these budgets"
+}

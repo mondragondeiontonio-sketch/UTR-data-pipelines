@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "scope": "four synthetic fixtures compared with the actual unmodified source compress_one wrapper; no real dataset recomputed",
+  "fixtures": [
+    {
+      "fixture": "uniform",
+      "numeric_max_abs": 0.0,
+      "all_fold_fields_equal": true,
+      "summary_status_equal": true
+    },
+    {
+      "fixture": "tails",
+      "numeric_max_abs": 0.0,
+      "all_fold_fields_equal": true,
+      "summary_status_equal": true
+    },
+    {
+      "fixture": "skew-heldout",
+      "numeric_max_abs": 0.0,
+      "all_fold_fields_equal": true,
+      "summary_status_equal": true
+    },
+    {
+      "fixture": "short-selected",
+      "numeric_max_abs": 0.0,
+      "all_fold_fields_equal": true,
+      "summary_status_equal": true
+    }
+  ],
+  "source_code_sha256": "6650b91441c3d8bcf47e9dcad0329479c59dde865c702baeb859a1f81399113a",
+  "python": "3.10.20",
+  "numpy": "1.26.4",
+  "row_level_files_created_only_in_temporary_synthetic_test": true
+}
